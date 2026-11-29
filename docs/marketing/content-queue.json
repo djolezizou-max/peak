@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "kettlebell-snatch-test-timer",
-      "theme": "Kettlebell snatch test timer: five or ten minutes, and a cue to switch hands",
-      "hook": "The snatch test is a rep race against a fixed clock, and the hand switch has to land on a minute or the pace you were counting is gone.",
-      "query": "kettlebell snatch test timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). Kettlebell Monster describes the common standards as 100 snatches in 5 minutes or 200 in 10, with a hand switch on a plan such as every full minute. A StrongFirst forum thread says people ran Seconds Pro during the snatch test so the pace stayed honest. Interval Timer's kettlebell page uses one minute of snatches and one minute of rest as pacing practice so the hands stay on the bell.",
-      "pain_quotes": [
-        "I lose the minute once I am snatching, and the hand switch happens whenever my grip gives up",
-        "The test is a total against the clock, not a set every minute, and an EMOM keeps stopping me",
-        "I needed a beep for the hand change because looking at a clock breaks the pace"
-      ],
-      "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour is the queued beep-test-timer at 0.26, a 20m shuttle whose beeps get closer every level. This answers the kettlebell snatch test: as many snatches as possible in 5 or 10 minutes, with a cue to switch hands. kettlebell-swing-emom paces 100 swings across ten one-minute windows. Retired kettlebell-hiit-workouts at 0.15 was generic kettlebell editorial and stays retired. The queued armor-building complex is 2 cleans, 1 press and 3 squats on the minute.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). No impressions or keyword volume. Pain signal from kettlebell.monster, the StrongFirst custom-timer thread, and intervaltimer.com kettlebell workouts.",
-      "imagePrompt": "A person locking out a kettlebell overhead in a garage gym, the other arm free, chalk on the hand, bumper plates behind, warm side light, no clocks or readable screens"
-    },
-    {
       "slug": "galaxy-watch-timer-vibration",
       "theme": "Galaxy Watch timer that goes silent when the interval ends",
       "hook": "After a Galaxy Watch update the timer still finishes and no longer vibrates, so the cue the workout was built around is gone.",
