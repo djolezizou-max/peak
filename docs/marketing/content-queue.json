@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "galaxy-watch-timer-vibration",
-      "theme": "Galaxy Watch timer that goes silent when the interval ends",
-      "hook": "After a Galaxy Watch update the timer still finishes and no longer vibrates, so the cue the workout was built around is gone.",
-      "query": "galaxy watch timer vibration",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). A Samsung Community thread says the Galaxy Watch timer stopped vibrating after a software update and now finishes in silence, including during workouts. A public Pixel Watch thread asks how to get a timer that buzzes without a sound. A Wear OS interval-timer project lists separate watch controls for vibration and sound because the stock countdown is not enough to run a session.",
-      "pain_quotes": [
-        "My Galaxy Watch timer still ends, it just does not buzz anymore, and I miss the change while I am moving",
-        "I cannot find a vibration-only timer on the watch, so the cue is either a beep or nothing",
-        "The stock watch timer is one countdown, not a work and rest pair, and the buzz disappeared in an update"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "Closest scored neighbour is silent-interval-timer-vibration-only at 0.22, which is how to choose an Apple Watch haptic-only session on purpose: mute the Watch, turn Prominent Haptic on, and let one tap mark each boundary. This answers a Galaxy Watch whose stock timer vibration stopped after an update, and a Wear OS watch whose stock timer is a single countdown rather than work and rest. apple-watch-interval-haptics-weak is an Apple Watch tap that is too faint to feel. The queued fitbit-interval-notifications theme is a Fitbit that never alerts unless a saved Exercise-app timer fires.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). No impressions or keyword volume. Pain signal from the Samsung Community Galaxy Watch timer thread (3363337), a public r/PixelWatch vibration-timer thread, and Wear OS interval-timer notes.",
-      "imagePrompt": "A person mid squat in a small apartment gym glancing at a round smartwatch, the watch face turned away from the camera, a dumbbell on the floor, soft daylight, no readable screens"
-    },
-    {
       "slug": "30-15-intermittent-fitness-test-timer",
       "theme": "30-15 intermittent fitness test timer: 30 seconds out, 15 seconds walking, faster every stage",
       "hook": "A repeating 30/15 timer holds one speed. The 30-15 test speeds up every stage, and the beeps inside the 30 seconds are what set the pace.",
