@@ -143,6 +143,118 @@
       "distinctFrom": "Closest scored neighbour is best-emom-timer at 0.12, a one-minute window you start at the top of. interval-timer-repeating-sets at 0.10 shows how to nest a block so a session is not thirty separate rows, and mentions a pyramid in one line as durations that step up and back down. This answers the pyramid itself: a 1-2-3-4-3-2-1 minute ladder, including the rower version where the rest matches the piece just done. The queued mona-fartlek-timer is a fixed 20-minute run of 90, 60, 30 and 15 second efforts that only get shorter. Retired hiit-ladder-workouts was generic ladder editorial and stays retired.",
       "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from polar.com's pyramid running routine, milebymileblog.com's time-based pyramid, and getwatta.com's 1-2-3-4-3-2-1 rower pyramid.",
       "imagePrompt": "A rower at the catch on an indoor rowing machine, the monitor turned away, a gym floor stretching behind, side light, no clocks or readable screens"
+    },
+    {
+      "slug": "seiler-4x8-interval-timer",
+      "theme": "Seiler 4x8 interval timer: eight minutes hard and two minutes easy, four times",
+      "hook": "A 4x4 timer ends the hard block at four minutes and hands back three. This session is still going, and the two minutes off is supposed to feel too short.",
+      "query": "seiler 4x8 interval timer",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Polarized.cc, BikeTips and Fit File Forge describe the Seiler 4x8 as four efforts of eight minutes at the highest power you can repeat across all four, with about two minutes of easy spinning between them. The two minutes is short on purpose so the next eight starts before you have recovered. A Norwegian 4x4 clock cuts the work in half and lengthens the rest.",
+      "pain_quotes": [
+        "I started a 4x4 and the hard block ended when I still had four minutes to ride",
+        "Two minutes easy is not a recovery, and I keep adding a minute because the timer lets me",
+        "Each eight is long enough that I lose which of the four I am in"
+      ],
+      "category": "Specialized HIIT Training",
+      "distinctFrom": "Closest scored neighbour is norwegian-4x4-interval-timer at 0.39. That post is four minutes hard and three minutes easy, four times, and the pain is losing your place inside those blocks. This answers the Seiler 4x8: eight minutes at the highest effort you can hold four times, with two minutes easy kept short on purpose. bouldering-4x4-timer is four boulder problems and a timed rest between sets. The cruise-interval timer queued with this batch is threshold pace with about one easy minute per five minutes run, not eight minutes above threshold.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from polarized.cc, biketips.com and fitfileforge.com on the 8-minute / 2-minute pair.",
+      "imagePrompt": "A cyclist on an indoor trainer still turning the pedals in a short easy spin, sweat on the arms, a fan on the floor, the bike computer turned away, dim garage light, no clocks or readable screens"
+    },
+    {
+      "slug": "hill-repeat-timer",
+      "theme": "Hill repeat timer: time the climb, and let the jog down be the rest",
+      "hook": "A fixed rest beeps while you are still coming down, or it leaves you standing at the bottom waiting for a cue you do not need.",
+      "query": "hill repeat timer",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Outside's hill-repeat progression, adapted from Pete Magill, uses climbs of about 30 to 90 seconds and a jog or walk back that is meant to run longer than the climb: if you reach the bottom early you walk or stand. The Timer Lab says the descent itself is the recovery and it lasts as long as the hill takes. TextFit's 8 x 1 minute session uses a 2-minute jog down and tells you to keep jogging on the flat if you arrive early, which is the fixed-rest mismatch.",
+      "pain_quotes": [
+        "The beep for the next climb hits while I am still halfway down",
+        "I reach the bottom with rest left and just stand there",
+        "I set the rest equal to the climb, and a steep hill gives that rest back too fast"
+      ],
+      "category": "Specialized HIIT Training",
+      "distinctFrom": "Closest scored neighbour is how-to-run-an-amrap-workout at 0.08, which fixes the clock and scores rounds plus reps. This answers hill repeats: the climb is a timed effort of about 30 to 90 seconds, and the rest is the jog or walk down, which has no target time of its own. interval-timer-with-set-counter starts a timed rest when you tap after a set you finished by reps. yasso-800s-timer makes the jog match the 800 you just ran, on purpose. The strides timer queued with this batch is about 20 seconds smooth on the flat with a full minute or more before the next one.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from run.outsideonline.com's hill-repeat progression, thetimerlab.com and textfit.app.",
+      "imagePrompt": "A runner walking slowly back down a quiet road hill, hands on hips, early light, trees along the curb, no clocks or readable screens"
+    },
+    {
+      "slug": "cruise-interval-timer",
+      "theme": "Cruise interval timer: one minute easy for every five minutes at threshold",
+      "hook": "A tempo run is one unbroken block. Cruise intervals use the same pace, and the jog is about a fifth of the rep, not a walk you can take.",
+      "query": "cruise interval timer",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). A LetsRun thread quotes Daniels' Running Formula: cruise intervals are threshold repeats of about 3 to 15 minutes, with one minute of recovery for each five minutes of running, so a mile gets about a minute and a two-mile rep gets about two. Run-R and PaceRunner use that same one-for-five rule. A 4x4 or a 4x8 is a harder effort with a rest that does not scale off the rep.",
+      "pain_quotes": [
+        "I had no cue for the one minute jog, so the tempo just kept going",
+        "I rested three minutes after a mile and the next one felt like a fresh interval",
+        "The timer has one rest length, and a 10-minute rep is supposed to get twice the jog of a 5-minute rep"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "Closest scored neighbour is best-emom-timer at 0.16, a one-minute window you start at the top of. This answers cruise intervals: threshold pace held for about 5 to 15 minutes, with one easy minute for every five minutes just run. norwegian-4x4-interval-timer is four minutes harder than threshold and three minutes easy. The Seiler 4x8 queued with this batch is eight minutes above threshold and two minutes easy, four times.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from letsrun.com quoting Daniels' Running Formula, run-r.org and pacerunner.app on the one-minute-per-five-minutes rest.",
+      "imagePrompt": "A runner on an empty path easing from a hard stride into a short jog, morning light, a watch on the wrist turned so the face is hidden, no clocks or readable screens"
+    },
+    {
+      "slug": "running-strides-timer",
+      "theme": "Running strides timer: about 20 seconds smooth, then a full minute or more",
+      "hook": "A 20/10 timer starts the next stride while you are still settling. Strides only count if the next one begins fresh.",
+      "query": "running strides timer",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Threads in r/Marathon_Training, r/XXRunning and r/CrossCountry describe strides as about 20 seconds, quick but not a max sprint, with 60 to 120 seconds so every rep starts fresh. Runners say a short rest turns the set into a hard interval session. A Tabata clock is 20 seconds on and 10 off for eight rounds, which starts the next stride on the wrong cue.",
+      "pain_quotes": [
+        "I used a 20/10 timer and the next stride started before I had my breath",
+        "I only need about 20 seconds fast, and the preset wants eight hard rounds",
+        "If I am not fresh at the start of the next one, it stopped being a stride"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "Closest scored neighbour is 10-20-30-running-timer at 0.16, which packs 30 seconds easy, 20 moderate and 10 all-out into one minute, five times, then a walk. This answers strides: about 20 seconds smooth and fast, then 60 to 120 seconds so the next rep starts fresh, usually a handful of times at the end of an easy run. The queued timmons-protocol-timer is three 20-second all-out efforts with about two minutes easy. best-tabata-timer is 20 seconds on and 10 off for eight rounds. The hill-repeat timer queued with this batch times a climb and uses the jog down as the rest.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from reddit.com/r/Marathon_Training, r/XXRunning and r/CrossCountry threads on stride length and full recovery.",
+      "imagePrompt": "A runner on a flat park path just finishing a short fast pickup, posture tall, another person jogging slowly well behind, late afternoon light, no clocks or readable screens"
+    },
+    {
+      "slug": "wingate-test-timer",
+      "theme": "Wingate test timer: one 30-second all-out, and the clock has to match when the load goes on",
+      "hook": "A repeating 30-second timer fires another sprint. The Wingate test is a single effort, and the unloaded spin-up is not the same 30 seconds as the loaded one.",
+      "query": "wingate test timer",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Brian Mac's Wingate page starts the watch on the go command, has the athlete spin unloaded, applies the load about 3 seconds later, and ends the effort when 30 seconds from the start have elapsed. A 2021 Applied Sciences review describes the common lab version as a short countdown, then the resistance, then 30 seconds all-out against about 7.5 percent of body mass. Either version is one effort. A repeating 30-second timer starts a second sprint.",
+      "pain_quotes": [
+        "I cannot tell whether the 30 seconds started when I spun up or when the load dropped",
+        "The timer treated it as the first of eight rounds",
+        "I only need one all-out effort and then an easy spin, and the preset keeps going"
+      ],
+      "category": "HIIT Fundamentals",
+      "distinctFrom": "Closest scored neighbours are the queued yo-yo-intermittent-recovery-test-timer and published beep-test-timer, both at 0.22. The yo-yo is a 20 metre out-and-back with 10 seconds to jog, repeated until two failures. The beep test shortens each 20 metre shuttle every level and never inserts a walk. This answers the Wingate test: one 30-second all-out cycling effort, timed around the moment the load goes on, then easy spinning, not another rep. gibala-sprint-interval-timer is about 30 seconds all-out and four minutes easy, four to six times. 30-second-interval-timer is a cue every 30 seconds for a whole session.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from brianmac.co.uk/want.htm and the Applied Sciences review of Wingate protocol variables (doi.org/10.3390/app11167417).",
+      "imagePrompt": "A person driving a stationary bike hard in a plain gym corner, gripping the bars, the flywheel a blur, the console turned away, overhead light, no clocks or readable screens"
+    },
+    {
+      "slug": "skierg-death-by-calories-timer",
+      "theme": "SkiErg death-by-calories timer: one minute on, a full minute off, one more calorie each time",
+      "hook": "Death by burpees spends whatever is left of the same minute. This one gives the whole next minute back, which is why the calories can keep climbing.",
+      "query": "skierg death by calories timer",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Concept2's Lucy Campbell workout is one minute of skiing and one full minute of rest, starting at 10 calories and adding one calorie each work minute until the calories do not fit in the minute. She notes that full rest minute is why it goes further than a traditional death-by EMOM, where the rest is only what the work minute has left.",
+      "pain_quotes": [
+        "I set an EMOM and the rest was whatever was left after the calories, not a full minute",
+        "The calorie target goes up every work minute, and I lost the count around the middle",
+        "A one-minute-on, one-minute-off timer never changes the target, so it is not death by"
+      ],
+      "category": "HIIT Fundamentals",
+      "distinctFrom": "Closest scored neighbour is death-by-burpees at 0.14. That post adds one burpee each minute and the rest is whatever is left of that same minute. This answers the SkiErg version: a full minute off after each work minute, with the calorie target starting at 10 and rising by 1 until the work minute is missed. The queued pyramid-interval-timer changes the length of each rep, including a rower pyramid whose rest matches the piece just done. air-bike-interval-timer is Assault and Echo calorie sprints, not an ascending SkiErg minute.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from concept2.com's Lucy Campbell SkiErg workouts, the death-by-calories session with a full minute of rest.",
+      "imagePrompt": "An athlete on a ski erg in a garage gym, arms extended overhead at the top of a pull, the monitor turned away, a fan on the floor, side light, no clocks or readable screens"
+    },
+    {
+      "slug": "400s-on-the-2-minute-timer",
+      "theme": "400s on the 2:00 timer: leave every two minutes, and the rest is whatever is left",
+      "hook": "A fixed rest starts when you finish, so a slow 400 buys more rest. On the 2:00 the next one leaves on time anyway.",
+      "query": "400s on the 2:00",
+      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). A Stack Exchange answer describes 8 x 400 on 2:00 as leaving at the two-minute mark for each rep, so a 1:45 effort leaves 15 seconds and a slower rep leaves less. A RunningAHEAD workout log writes the same shape as 400s on the 2:00. The leave time stays put. A fixed rest starts when you finish, which rewards slowing down.",
+      "pain_quotes": [
+        "I rested a fixed minute after every 400, and the slow ones got the same rest as the fast ones",
+        "I cannot count two minutes in my head once the rep is over",
+        "An EMOM is a one-minute window, and this leave time is two"
+      ],
+      "category": "Advanced HIIT Concepts",
+      "distinctFrom": "Closest scored neighbour is yasso-800s-timer at 0.21. That post makes the jog match the 800 you just ran, so a faster rep gets a shorter rest on purpose, and the rest is its own timed block. This answers 400s on the 2:00: you leave every two minutes measured from the start of the last rep, and the rest is whatever is left. swim-interval-timer is that same send-off idea in the pool, on the wrist, because a phone on the deck cannot be heard. emom-meaning is a 60-second window for a set of reps.",
+      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from fitness.stackexchange.com/questions/35843 on leaving each 400 at the 2:00 mark, and a RunningAHEAD log of 400s on the 2:00.",
+      "imagePrompt": "A runner walking the curve of an empty outdoor track after a hard lap, lane lines stretching ahead, low evening light, a watch turned so the face is hidden, no clocks or readable screens"
     }
   ],
   "retired": [
