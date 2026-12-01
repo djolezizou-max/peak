@@ -1,22 +1,6 @@
 {
   "themes": [
-    {
-      "slug": "30-15-intermittent-fitness-test-timer",
-      "theme": "30-15 intermittent fitness test timer: 30 seconds out, 15 seconds walking, faster every stage",
-      "hook": "A repeating 30/15 timer holds one speed. The 30-15 test speeds up every stage, and the beeps inside the 30 seconds are what set the pace.",
-      "query": "30-15 intermittent fitness test",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). Martin Buchheit describes the test as 30-second 40m shuttles with 15 seconds of walking, starting at 8 km/h and rising 0.5 km/h each stage. Topend Sports says a double beep ends the 30-second run, which may finish between the lines, and the athlete walks to the next line for the 15-second recovery.",
-      "pain_quotes": [
-        "I set 30 on and 15 off and it never got harder, so it was not the test",
-        "The beeps inside the 30 seconds are the pace, and one beep at the start does not tell me where I should be",
-        "The run ends on a double beep that is not always at a line, and I do not know which way to walk"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbour is the queued beep-test-timer at 0.23, which shortens the time for every 20m shuttle and never inserts a walk. This answers the 30-15 intermittent fitness test: 30 seconds of 40m shuttles, 15 seconds of walking, and 0.5 km/h faster each stage, with beeps inside the 30 seconds. 30-second-interval-timer is a cue every 30 seconds. Queued gibala-sprint-interval-timer is about 30 seconds all-out and four minutes easy.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). No impressions or keyword volume. Pain signal from martin-buchheit.net and topendsports.com 30-15 test instructions.",
-      "imagePrompt": "Athletes walking slowly across an indoor court between cones after a shuttle, one person still breathing hard, painted lines on the floor, gym lights, no screens or clocks"
-    },
-    {
+        {
       "slug": "little-method-interval-timer",
       "theme": "Little method interval timer: 60 seconds hard and 75 seconds easy",
       "hook": "The Little method is a minute hard and 75 seconds easy, eight to twelve times. A Tabata timer and a 30-second sprint timer both run the wrong pair.",
