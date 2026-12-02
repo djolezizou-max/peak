@@ -44,7 +44,7 @@
       "description": {{ description | jsonify }},
       "image": "https://www.peakintervalapp.com{{ featured_image }}",
       "datePublished": "{{ page.date | htmlDateString }}",
-      "dateModified": "{{ page.date | htmlDateString }}",
+      "dateModified": "{% if updated %}{{ updated }}{% else %}{{ page.date | htmlDateString }}{% endif %}",
       "author": {
         "@type": "Organization",
         "name": "Peak Interval",
@@ -67,6 +67,31 @@
       "inLanguage": "en"
     }
     </script>
+
+    {%- comment -%}
+      FAQ front matter: a list of {q, a} pairs. The same questions render
+      visibly at the end of the post (structured data must match what is on
+      the page), as self-contained question/answer passages that AI Overviews
+      and AI Mode can quote. Answers may contain inline HTML such as links;
+      the JSON-LD copy is stripped to plain text.
+    {%- endcomment -%}
+    {%- if faq %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for item in faq %}
+        {
+          "@type": "Question",
+          "name": {{ item.q | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | strip_html | jsonify }} }
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+    </script>
+    {%- endif %}
 
     <!-- Breadcrumb JSON-LD -->
     <script type="application/ld+json">
@@ -221,7 +246,7 @@
             <header class="blog-header">
                 <h1 class="blog-title">{{ title }}</h1>
                 {% if date %}
-                <div class="blog-meta">Published on {{ date | date: "%B %d, %Y" }} {% if readingTime %}• {{ readingTime }} min read{% endif %}</div>
+                <div class="blog-meta">{% if updated %}Updated {{ updated | date: "%B %d, %Y" }}{% else %}Published on {{ date | date: "%B %d, %Y" }}{% endif %} {% if readingTime %}• {{ readingTime }} min read{% endif %}</div>
                 {% endif %}
                 {% if featured_image %}
                 <img src="{{ featured_image }}" alt="{{ image_alt | default: title }}" class="featured-image">
@@ -230,6 +255,15 @@
 
             <div class="blog-content">
                 {{ content }}
+                {%- if faq %}
+                <section class="faq">
+                    <h2>Frequently asked questions</h2>
+                    {%- for item in faq %}
+                    <h3>{{ item.q }}</h3>
+                    <p>{{ item.a }}</p>
+                    {%- endfor %}
+                </section>
+                {%- endif %}
             </div>
         </article>
 

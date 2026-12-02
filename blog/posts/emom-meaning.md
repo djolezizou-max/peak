@@ -3,11 +3,23 @@ title: "EMOM Meaning: What 'Every Minute On The Minute' Actually Asks The Clock 
 seoTitle: "EMOM Meaning: Every Minute on the Minute, Explained"
 description: "EMOM means every minute on the minute: start a set at 0:00 and rest what is left. What E2MOM, E90S and alternating EMOM mean, and how each is set on a timer."
 date: "2026-10-21"
+updated: "2026-12-02"
 featured_image: "/assets/blog/emom-meaning.png"
 image_alt: "Shirtless athlete in a dim garage gym stepping back after setting down a kettlebell, chalk on his hand, a second kettlebell on the mat"
 layout: "post.liquid"
 tags: "posts"
 category: "HIIT Fundamentals"
+faq:
+  - q: "What does EMOM mean?"
+    a: "EMOM means every minute on the minute. You start a set at the top of each minute (0:00, 1:00, 2:00...) and rest for whatever is left of that minute. EMOM 16 means 16 minutes and 16 sets."
+  - q: "What does E2MOM mean?"
+    a: "E2MOM means every two minutes on the two minutes. A new set starts at 0:00, 2:00, 4:00 and so on, so a 20-minute E2MOM is 10 sets. The longer window suits heavier lifts or two movements paired together."
+  - q: "What does E3MOM mean?"
+    a: "E3MOM means every three minutes on the three minutes. A set starts at 0:00, 3:00, 6:00 and so on, and you rest for whatever is left of each three-minute window. A 15-minute E3MOM is 5 sets. It is used for heavy strength work or longer combinations."
+  - q: "What does E90S mean?"
+    a: "E90S means every 90 seconds. A new set starts every minute and a half, so a 15-minute E90S is 10 sets, not 15."
+  - q: "Is EMOM a type of HIIT?"
+    a: "It can be. An EMOM becomes HIIT when the work takes most of the minute and leaves little rest. With low reps and plenty of rest it is closer to strength or skill practice."
 ---
 
 You opened the workout of the day and it says "EMOM 16: 10 kettlebell swings." You know it is some kind of timed format, but not whether you rest a full minute after each set, do swings for the whole minute, or something else entirely. The class has already started, or the coach is busy, and you would rather not guess.

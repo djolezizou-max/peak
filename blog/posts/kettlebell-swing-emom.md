@@ -3,11 +3,21 @@ title: "Kettlebell Swing EMOM: Pace 100 Swings in 10 Minutes Without Rushing the
 seoTitle: "Kettlebell Swing EMOM: 100 Swings in 10 Minutes"
 description: "A kettlebell swing EMOM paces 100 swings in 10 minutes with the rest built in. How to pick reps per minute, set up the timer, and progress once 100 feels easy."
 date: "2026-11-05"
+updated: "2026-12-02"
 featured_image: "/assets/blog/kettlebell-swing-emom.png"
 image_alt: "A woman swinging a cast iron kettlebell in a sunlit brick-walled gym, arms extended and knees soft, with plates and a barbell on the floor behind her"
 layout: "post.liquid"
 tags: "posts"
 category: "Workout Guides"
+faq:
+  - q: "How many kettlebell swings should I do in an EMOM?"
+    a: "Start with 10 swings every minute for 10 minutes, which is 100 swings with about 40 seconds of rest each minute. Move to 15 per minute once that is easy, and keep at least 15 seconds of rest so every set stays crisp."
+  - q: "Is 100 kettlebell swings a day enough?"
+    a: "100 swings done as a 10-minute EMOM is a solid daily conditioning and posterior-chain session for most people. Progress by adding reps per minute or a heavier bell rather than simply adding minutes."
+  - q: "What weight kettlebell should I use for a swing EMOM?"
+    a: "Use a bell heavy enough that the tenth set feels like work but every rep still looks like the first. For most beginners that is 12 to 16 kg for women and 16 to 24 kg for men."
+  - q: "How do I time a kettlebell swing EMOM?"
+    a: "Set one 60-second interval and repeat it for as many minutes as the session, for example 10 rounds. Peak Interval is free to download and calls the start of every minute out loud, so you never watch the clock."
 ---
 
 You decided to do 100 kettlebell swings. The first 40 go fine. Somewhere around 60 your hips stop snapping, your arms start lifting the bell, and you take a long, unplanned break with your hands on your knees before grinding out the last sets with form you would not want filmed.
