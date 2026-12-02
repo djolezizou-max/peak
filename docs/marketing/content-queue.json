@@ -1,21 +1,5 @@
 {
   "themes": [
-        {
-      "slug": "little-method-interval-timer",
-      "theme": "Little method interval timer: 60 seconds hard and 75 seconds easy",
-      "hook": "The Little method is a minute hard and 75 seconds easy, eight to twelve times. A Tabata timer and a 30-second sprint timer both run the wrong pair.",
-      "query": "little method hiit timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). Wikipedia's HIIT page and HIIT Academy describe 60 seconds near 95% of VO2max and 75 seconds of recovery, repeated 8 to 12 times after a short warm-up, often on a bike; writeups call that 60/75 prescription the Little method. Owayo and HiTONE list the same ratio. The 75-second rest is the part that gets shortened to a round minute.",
-      "pain_quotes": [
-        "I keep resting for a minute because 75 seconds is an awkward thing to count",
-        "A Tabata timer is 20 on and 10 off, and this session is a full minute hard",
-        "I lose which of the twelve rounds I am on once the rest is longer than the work"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbour is the queued gibala-sprint-interval-timer at 0.14, which is about 30 seconds all-out and four minutes easy. This answers the 60-second effort and 75-second recovery, repeated 8 to 12 times. best-tabata-timer is 20 seconds on and 10 off for eight rounds. norwegian-4x4-interval-timer is four minutes hard and three minutes easy, four times.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (cloud run, web search only). No impressions or keyword volume. Pain signal from the Wikipedia HIIT page (60/75 cycles, sometimes called the Little method), hiitacademy.com, owayo.co.uk and hitonefitness.com.",
-      "imagePrompt": "A person driving a hard minute on a stationary bike in a gym, sweat on the arms, the console turned away, a water bottle on the floor, overhead light, no readable screens"
-    },
     {
       "slug": "billat-30-30-interval-timer",
       "theme": "Billat 30/30 interval timer: 30 seconds at vVO2max and 30 seconds at half of that pace",
