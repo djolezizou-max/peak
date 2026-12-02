@@ -3,16 +3,30 @@ title: "Fitbit Interval Alerts That Never Fire"
 seoTitle: "Fitbit Interval Timer Notifications"
 description: "A Fitbit Charge can record the workout and stay silent at each interval. Start Interval Workout, check Do Not Disturb, or let Peak Interval call the changes."
 date: "2026-11-25"
+updated: "2026-12-02"
 featured_image: "/assets/blog/fitbit-interval-notifications.png"
 image_alt: "A runner on a park path looking down at a slim fitness band, a phone in his shorts pocket"
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
+faq:
+  - q: "Does Fitbit have a timer?"
+    a: "Yes. Most Fitbit devices, including the Charge 5 and Charge 6, have a Timers app with a stopwatch and a countdown timer. For work and rest intervals, use the Interval Workout exercise instead, which vibrates at each change."
+  - q: "Does Fitbit have an interval timer?"
+    a: "Yes, as the Interval Workout exercise. You set one move time, one rest time and the number of repeats, and the band vibrates every time it switches. If the exercise is missing, add it under Exercise Shortcuts in the app."
+  - q: "Why does my Fitbit not vibrate during interval workouts?"
+    a: "The most common causes are starting a regular exercise such as Run instead of Interval Workout, and having Do Not Disturb or Sleep Mode switched on. Turn both modes off, start Interval Workout, and wait one cycle for the buzz."
+  - q: "Can a Fitbit run a workout with different intervals?"
+    a: "No. Interval Workout repeats one move time and one rest time. For sessions with several different blocks or named exercises, keep the Fitbit recording and run an interval timer app on your phone. Peak Interval is free to download for iPhone and Android and calls each change out loud."
 ---
 
 The workout is already running. Heart rate shows up when you glance at the band. The hard minute ends, and the wrist stays quiet. The phone that usually calls your intervals is in a pocket, which is a poor place for a cue you have to look at.
 
 A Fitbit Charge will keep that exercise file either way. The vibration that marks the change from work to rest belongs to one exercise, Interval Workout. A plain Run stores the session. The per-cycle buzz is the other tool.
+
+## Does Fitbit have a timer?
+
+Yes. Most Fitbit devices, including the Charge 5 and Charge 6, have a Timers app with a stopwatch and a countdown timer; Google lists the models on its [Fitbit timer help page](https://support.google.com/googlehealth/answer/14236606). For intervals, the tool to use is the **Interval Workout** exercise, which lets you set one move time, one rest time and a number of repeats, and vibrates at each change. What a Fitbit cannot do is run a session with different blocks or named exercises; for that, run an interval timer app on your phone next to the band.
 
 ## Start Interval Workout
 
