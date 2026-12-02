@@ -3,12 +3,37 @@ title: "HIIT for Powerlifters: Building Power and Conditioning Without Sacrifice
 seoTitle: "HIIT for Powerlifters: Conditioning Without Losing Size"
 description: "Discover how powerlifters can strategically implement high-intensity interval training to enhance conditioning, recovery, and performance without compromising strength gains."
 date: "2023-07-05"
+updated: "2026-12-02"
 featured_image: "/assets/blog/hiit-powerlifters.jpg"
 image_alt: "Powerlifter performing HIIT conditioning workout with kettlebell while maintaining muscular physique, with dramatic lighting highlighting muscular development"
 layout: "post.liquid"
 tags: "posts"
 category: "Specialized HIIT Training"
+faq:
+  - q: "Is HIIT or deadlifting better?"
+    a: "They do different jobs. Deadlifts build maximal strength and muscle in the back, glutes and hamstrings with low reps and long rest. HIIT builds conditioning, raising your heart rate with hard efforts and short recoveries. Most people get the best results doing both: deadlifts first in a session, or on separate days, with 1 to 3 short HIIT sessions a week."
+  - q: "Do deadlifts count as HIIT?"
+    a: "Heavy deadlifts for low reps with long rest are strength training, not HIIT. Light deadlifts or kettlebell swings done for time with short rest, for example in an EMOM, can be part of a HIIT session, but keep loads moderate because form breaks down when you are out of breath."
+  - q: "Will HIIT hurt my deadlift and squat strength?"
+    a: "Not in normal amounts. The interference effect mostly appears with high volumes of endurance work. Two or three short, low-impact HIIT sessions a week, such as bike or sled intervals done after lifting or at least 6 hours apart, improve recovery between sets without costing strength."
+  - q: "What is the best HIIT for powerlifters?"
+    a: "Low-impact, low-eccentric options: air bike, rowing, sled pushes and incline walking. Short efforts of 10 to 30 seconds with full recovery train power without much soreness. Avoid long running intervals and high-rep jumping the day before heavy lower-body work."
 ---
+
+**HIIT and deadlifts are not either-or: deadlifts build strength, HIIT builds the conditioning that lets you recover between heavy sets.** For a powerlifter or anyone lifting heavy, two or three short, low-impact HIIT sessions a week (bike, rower or sled, 10 to 30 second efforts) done after lifting or on separate days improve work capacity without costing strength.
+
+## HIIT vs. deadlifts: which should you do?
+
+| | Deadlifts (strength training) | HIIT |
+|---|---|---|
+| Main result | Maximal strength, muscle in back, glutes and hamstrings | Heart and lung fitness, work capacity |
+| Typical session | 3–5 sets of 1–5 reps, 2–5 min rest | 10–25 min of hard efforts and short recoveries |
+| Heart rate | Spikes during sets, recovers in the rest | Stays high for the whole session |
+| Calories during the session | Lower | Higher per minute |
+| Fatigue cost | High for the lower back and nervous system | Low if you pick low-impact options |
+| How often | 1–2 heavy sessions a week | 1–3 short sessions a week |
+
+The rest of this guide explains how to add HIIT to a strength programme without it eating into your squat, bench and deadlift.
 
 ## The Conditioning Dilemma for Strength Athletes
 

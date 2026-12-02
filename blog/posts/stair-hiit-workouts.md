@@ -16,6 +16,8 @@ faq:
     a: "For most people, 10 to 20 hard climbs of one flight (10 to 20 steps) with easy walks down is a solid 20-minute workout. It is easier to plan by time than by flights: 30 to 40 seconds of climbing per interval, 8 to 15 intervals."
   - q: "How often should I do stair workouts?"
     a: "Two sessions a week is enough to start. Build to three a week over about two months, with at least one rest day between hard stair sessions, because the descents load the knees and quads."
+  - q: "Is stair climbing HIIT?"
+    a: "Steady stair climbing is cardio, not HIIT. It becomes HIIT when you alternate hard climbs (sprinting or taking two steps at a time for 20 to 40 seconds) with easy recovery such as walking back down. Done that way, stairs are one of the most effective HIIT tools because the climb raises your heart rate so quickly."
   - q: "Is stair climbing better than running?"
     a: "Stair climbing works the glutes and quads harder per minute and raises your heart rate faster than flat running, with less impact on the way up. Running is easier to do for long, steady sessions. Stairs suit short interval workouts; many people use both."
   - q: "How do I time stair intervals without looking at my phone?"

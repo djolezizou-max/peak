@@ -3,11 +3,21 @@ title: "12-3-30 Treadmill Workout: How to Build Up to It With a Staged Timer"
 seoTitle: "12-3-30 Treadmill Workout: How to Build Up to It"
 description: "The 12-3-30 treadmill workout is 12% incline, 3 mph, 30 minutes. Here is a staged plan to build up to it, with timed blocks that cue each incline change."
 date: "2026-11-04"
+updated: "2026-12-02"
 featured_image: "/assets/blog/12-3-30-treadmill-workout.png"
 image_alt: "A woman walking on a steeply inclined treadmill in a sunlit home gym, seen from the side, arms swinging and hands off the rails"
 layout: "post.liquid"
 tags: "posts"
 category: "Workout Guides"
+faq:
+  - q: "What is 12-3-30 in km/h?"
+    a: "12-3-30 is 12% incline, 3 miles per hour and 30 minutes. 3 mph is about 4.8 km/h, so on a treadmill set in kilometres use 12% incline, 4.8 km/h, 30 minutes."
+  - q: "Is the 12-3-30 workout good for beginners?"
+    a: "Not straight away. Thirty unbroken minutes at 12% is hard if you do not already walk steep hills. Start with blocks at 6 to 10% incline at 3 mph and add time at 12% each week; most people can do the full 30 minutes after about four weeks."
+  - q: "Can I hold the handrails during 12-3-30?"
+    a: "Try not to. Holding the rails takes a large share of the load off your legs and lowers your heart rate, so the session stops being what it is meant to be. Lower the incline instead of holding on."
+  - q: "How often should you do 12-3-30?"
+    a: "Three to five times a week is common once you can complete it. While you are building up, three sessions a week with a rest day between them gives your calves and Achilles time to adapt."
 ---
 
 The 12-3-30 workout sounds like the easiest thing on the internet: set the treadmill to 12% incline and 3 miles per hour, walk for 30 minutes, done. Then you try it, and somewhere around minute eight your calves are burning, you are grabbing the handrails, and you quietly drop the incline to 8 to get through the rest.
