@@ -1,7 +1,7 @@
 ---
 title: "Types of HIIT Workouts: 10 Formats Explained, With the Timer Setting for Each"
 seoTitle: "Types of HIIT Workouts: 10 Formats Explained"
-description: "The main HIIT workout formats are Tabata, EMOM, AMRAP, For Time, fixed work-rest intervals, circuits, ladders, pyramids, Death By and sprint intervals. What each means and how to time it."
+description: "The 10 main HIIT formats: Tabata, EMOM, AMRAP, For Time, intervals, circuits, ladders, pyramids, Death By and sprints. What each means and how to time it."
 date: "2026-12-02"
 featured_image: "/assets/blog/hiit-terminology-cover.jpg"
 image_alt: "A woman squatting under a barbell in a dim gym, seen from behind, with another athlete squatting in the background"
@@ -12,7 +12,7 @@ faq:
   - q: "What are the different types of HIIT workouts?"
     a: "The common HIIT formats are Tabata (20 seconds on, 10 off, 8 rounds), EMOM (a set every minute on the minute), AMRAP (as many rounds as possible in a time cap), For Time (fixed work, fastest time wins), fixed work-rest intervals such as 40/20 or 30/30, circuits, ladders, pyramids, Death By, and sprint intervals such as 4x4 or 30-second all-out efforts."
   - q: "Which type of HIIT is best for beginners?"
-    a: "Fixed work-rest intervals with generous rest, such as 30 seconds of work and 30 seconds of rest, or an EMOM with low reps. Both cap how long you work and guarantee recovery. Tabata and long AMRAPs are harder to pace and are better once you have a few weeks of training."
+    a: "Fixed work-rest intervals with generous rest, such as 30 seconds of work and 30 seconds of rest, or an EMOM with few enough reps that you finish with 20 to 30 seconds left in each minute. Both cap how long you work and build in recovery. Tabata and long AMRAPs are harder to pace and are better once you have a few weeks of training."
   - q: "What is the most effective type of HIIT?"
     a: "There is no single best format. Short all-out intervals such as Tabata and sprint intervals give the most intensity per minute; longer intervals such as the Norwegian 4x4 are well studied for raising VO2 max; EMOMs and AMRAPs add strength-endurance work. The best format is the one you will repeat consistently at the intended effort."
   - q: "How long should a HIIT workout be?"
@@ -21,7 +21,7 @@ faq:
     a: "Peak Interval is free to download for iPhone, Apple Watch and Android, and times every format on this page with voice cues and Apple Watch haptics. Peak Pro unlocks unlimited saved workouts and plays, monthly or annually."
 ---
 
-**There are about ten common types of HIIT workout, and they differ in one thing: what the clock controls.** Some fix the work and rest times (Tabata, 40/20 intervals, sprint intervals). Some fix when each set starts (EMOM). Some fix the total time and count your work (AMRAP), and some fix the work and time how fast you finish it (For Time). Circuits, ladders, pyramids and Death By change what you do from one round to the next. Every one of them can be run with a single countdown or one repeating interval.
+**There are about ten common types of HIIT workout, and they differ in one thing: what the clock controls.** Some fix the work and rest times (Tabata, 40/20 intervals, sprint intervals). Some fix when each set starts (EMOM). Some fix the total time and count your work (AMRAP), and some fix the work and time how fast you finish it (For Time). Circuits, ladders, pyramids and Death By change what you do from one round to the next. All but pyramids can be run with a single countdown or one repeating interval.
 
 ## All 10 HIIT formats at a glance
 
@@ -70,7 +70,7 @@ The differences between the three most popular of these are laid out side by sid
 
 ## Which type of HIIT to choose
 
-* **New to HIIT:** 30/30 fixed intervals or a low-rep EMOM. Both guarantee rest.
+* **New to HIIT:** 30/30 fixed intervals, or an EMOM with few enough reps to leave 20 to 30 seconds of rest each minute.
 * **Short on time:** one or two Tabata blocks.
 * **Want a score to beat:** AMRAP or For Time, repeated every four weeks.
 * **Strength and conditioning together:** EMOM or a circuit with kettlebells or dumbbells.
@@ -79,7 +79,7 @@ The differences between the three most popular of these are laid out side by sid
 
 ## How to time any HIIT format
 
-Every format on this page is either one countdown or one repeating interval, with a pyramid the only one that needs intervals of different lengths. You do not need a separate app for each.
+Every format on this page except the pyramid is one countdown or one repeating interval; a pyramid needs intervals of different lengths in one workout. You do not need a separate app for each.
 
 Peak Interval builds all of them: set the work, rest and rounds, or give each interval its own length and exercise name, and the app calls out every change by voice and on Apple Watch. If your workout is written on a whiteboard or in a screenshot, [turn the screenshot into a timer](/blog/posts/import-workout-from-screenshot) instead of typing it.
 

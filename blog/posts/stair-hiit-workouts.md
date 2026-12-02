@@ -1,7 +1,7 @@
 ---
 title: "Stair HIIT Workouts: Using Steps for Intense Interval Training"
 seoTitle: "Stair HIIT Workouts and an 8-Week Stair Climbing Plan"
-description: "A stair HIIT workout is 30 seconds of hard climbing and a walk back down, repeated 8 to 15 times. An 8-week stair climbing plan, the best stair exercises, and how to time it."
+description: "A stair HIIT workout is 30 seconds of hard climbing and a walk back down, repeated 8 to 15 times. Plus an 8-week stair climbing plan, the best moves and timing."
 date: "2025-05-11"
 updated: "2026-12-02"
 featured_image: "/assets/blog/stair-hiit-workouts.jpg"
@@ -15,7 +15,7 @@ faq:
   - q: "How many flights of stairs is a good workout?"
     a: "For most people, 10 to 20 hard climbs of one flight (10 to 20 steps) with easy walks down is a solid 20-minute workout. It is easier to plan by time than by flights: 30 to 40 seconds of climbing per interval, 8 to 15 intervals."
   - q: "How often should I do stair workouts?"
-    a: "Two sessions a week is enough to start. Build to three or four a week over about two months, with at least one rest day between hard stair sessions, because the descents load the knees and quads."
+    a: "Two sessions a week is enough to start. Build to three a week over about two months, with at least one rest day between hard stair sessions, because the descents load the knees and quads."
   - q: "Is stair climbing better than running?"
     a: "Stair climbing works the glutes and quads harder per minute and raises your heart rate faster than flat running, with less impact on the way up. Running is easier to do for long, steady sessions. Stairs suit short interval workouts; many people use both."
   - q: "How do I time stair intervals without looking at my phone?"
@@ -33,7 +33,7 @@ This plan takes you from your first stair session to sprinting and bounding in e
 | 1–2 | 2 | 30 s climb / 60 s walk down | 8–10 | One step at a time, steady pace |
 | 3–4 | 2–3 | 40 s climb / 60 s walk down | 10 | Add lateral climbs and double-steps |
 | 5–6 | 3 | 40 s climb / 40 s jog down | 10–12 | Add stair lunges and 1–2 plyometric moves |
-| 7–8 | 3–4 | 30 s sprint / 30 s jog down | 12–15 | Sprints, bounds, single-leg hops |
+| 7–8 | 3 | 30 s sprint / 30 s jog down | 12–15 | Sprints, bounds, single-leg hops |
 
 Every session starts with 5 minutes of easy stair walking and ends with 5 minutes of easy walking and calf, quad and hamstring stretches. The full beginner, intermediate and advanced sessions are further down this page.
 

@@ -19,7 +19,7 @@ faq:
   - q: "What does E90S mean?"
     a: "E90S means every 90 seconds. A new set starts every minute and a half, so a 15-minute E90S is 10 sets, not 15."
   - q: "Is EMOM a type of HIIT?"
-    a: "It can be. An EMOM becomes HIIT when the work takes most of the minute and leaves little rest. With low reps and plenty of rest it is closer to strength or skill practice."
+    a: "It can be. An EMOM is HIIT when each set is a hard, near-maximal effort followed by a short recovery before the next minute. With easy reps and plenty of rest it is closer to strength or skill practice, and if the work fills the whole minute there is no recovery at all."
 ---
 
 You opened the workout of the day and it says "EMOM 16: 10 kettlebell swings." You know it is some kind of timed format, but not whether you rest a full minute after each set, do swings for the whole minute, or something else entirely. The class has already started, or the coach is busy, and you would rather not guess.

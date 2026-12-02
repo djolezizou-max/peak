@@ -1,7 +1,7 @@
 ---
 title: "AMRAP vs. EMOM vs. Tabata: Different HIIT Formats Compared"
 seoTitle: "AMRAP vs EMOM vs Tabata: Which HIIT Format to Use"
-description: "AMRAP is a race for rounds, EMOM starts a set every minute, Tabata is 8 rounds of 20 seconds on and 10 off. How the three differ, which to pick, and how to time each."
+description: "AMRAP is a race for rounds, EMOM starts a set every minute, Tabata is 20 seconds on, 10 off for 8 rounds. How they differ, which to pick and how to time each."
 date: "2025-05-11"
 updated: "2026-12-02"
 featured_image: "/assets/blog/hiit-formats-compared.jpg"
@@ -17,7 +17,7 @@ faq:
   - q: "What is the difference between EMOM and Tabata?"
     a: "EMOM sets the start time of each set and lets the work length vary, so a fast set earns more rest. Tabata sets the work and rest to exactly 20 and 10 seconds, so effort is the only variable. EMOM sessions usually run 10 to 30 minutes at a sustainable pace; one Tabata block lasts 4 minutes at maximum effort."
   - q: "Is AMRAP the same as HIIT?"
-    a: "An AMRAP is one way to do HIIT, not a synonym for it. HIIT is any training that alternates hard work with recovery. An AMRAP becomes HIIT when it is short and hard enough that you are near your limit; a long, steady AMRAP is closer to circuit training."
+    a: "An AMRAP is one way to do HIIT, not a synonym for it. HIIT is any training that alternates hard work with recovery. An AMRAP counts as HIIT when it is short, the work is near your limit, and you take brief recoveries between hard efforts; a long, steady AMRAP with no real recovery is closer to circuit training."
   - q: "Can I do AMRAP, EMOM and Tabata workouts with a free timer?"
     a: "Yes. Each format needs only a countdown or a repeating interval, so a phone stopwatch or any free interval timer can run them. Peak Interval is free to download for iPhone, Apple Watch and Android and runs all three formats with voice cues; Peak Pro adds unlimited saved workouts and plays."
 ---
@@ -89,7 +89,7 @@ More on the original protocol is in the [ultimate Tabata guide](/blog/posts/ulti
 
 **EMOM vs. Tabata.** Choose an EMOM for a 10 to 30 minute session at a hard but repeatable pace. Choose Tabata when you have 4 to 15 minutes and want to go all-out. Tabata is the more intense of the two; EMOM builds more total volume.
 
-**AMRAP vs. HIIT.** HIIT is the umbrella term for alternating hard work with recovery. AMRAP, EMOM and Tabata are all formats of it, alongside others like For Time, ladders and fixed work-rest intervals. The [types of HIIT workouts](/blog/posts/types-of-hiit-workouts) guide lists every common format with the timer setting for each.
+**AMRAP vs. HIIT.** HIIT is the umbrella term for alternating hard work with recovery. Tabata is always HIIT; AMRAP and EMOM are HIIT when the work is hard and the rest is short but real. Other formats include For Time, ladders and fixed work-rest intervals. The [types of HIIT workouts](/blog/posts/types-of-hiit-workouts) guide lists every common format with the timer setting for each.
 
 ## How to time each format
 
