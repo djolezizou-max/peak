@@ -1,6 +1,6 @@
 ---
 title: "EMOM Meaning: What 'Every Minute On The Minute' Actually Asks The Clock To Do"
-seoTitle: "EMOM Meaning: Every Minute on the Minute, Explained"
+seoTitle: "What Does EMOM Mean? Every Minute on the Minute"
 description: "EMOM means every minute on the minute: start a set at 0:00 and rest what is left. What E2MOM, E90S and alternating EMOM mean, and how each is set on a timer."
 date: "2026-10-21"
 updated: "2026-12-02"
@@ -10,7 +10,7 @@ layout: "post.liquid"
 tags: "posts"
 category: "HIIT Fundamentals"
 faq:
-  - q: "What does EMOM mean?"
+  - q: "What does EMOM mean, and what does it stand for?"
     a: "EMOM means every minute on the minute. You start a set at the top of each minute (0:00, 1:00, 2:00...) and rest for whatever is left of that minute. EMOM 16 means 16 minutes and 16 sets."
   - q: "What does E2MOM mean?"
     a: "E2MOM means every two minutes on the two minutes. A new set starts at 0:00, 2:00, 4:00 and so on, so a 20-minute E2MOM is 10 sets. The longer window suits heavier lifts or two movements paired together."
@@ -21,6 +21,8 @@ faq:
   - q: "Is EMOM a type of HIIT?"
     a: "It can be. An EMOM is HIIT when each set is a hard, near-maximal effort followed by a short recovery before the next minute. With easy reps and plenty of rest it is closer to strength or skill practice, and if the work fills the whole minute there is no recovery at all."
 ---
+
+**EMOM stands for every minute on the minute: you start a set at the top of each minute and rest for whatever is left of it.** "EMOM 16" means 16 minutes and 16 sets. E2MOM and E3MOM stretch the window to two or three minutes.
 
 You opened the workout of the day and it says "EMOM 16: 10 kettlebell swings." You know it is some kind of timed format, but not whether you rest a full minute after each set, do swings for the whole minute, or something else entirely. The class has already started, or the coach is busy, and you would rather not guess.
 

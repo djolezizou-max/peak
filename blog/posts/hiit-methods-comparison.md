@@ -1,14 +1,26 @@
 ---
 title: "HIIT vs. HIIS vs. Tabata vs. SIT: Understanding Different Interval Methods"
 seoTitle: "HIIT vs HIIS vs Tabata vs SIT: Methods Compared"
-description: "Explore the key differences between popular interval training protocols and learn which method is best suited for your specific fitness goals and preferences."
+description: "HIIT alternates hard work and rest, Tabata is 20 s on, 10 s off for 4 minutes, SIT is all-out sprints with long rest. How the four differ and which to use."
 date: "2024-10-07"
+updated: "2026-12-02"
 featured_image: "/assets/blog/hiit-methods-comparison.jpg"
 image_alt: "Comparison of different interval training methods with timer displays"
 layout: "post.liquid"
 tags: "posts"
 category: "HIIT Fundamentals"
+faq:
+  - q: "What is the difference between HIIT and Tabata?"
+    a: "Tabata is one specific kind of HIIT. HIIT is any training that alternates hard efforts with recovery, with intervals from 20 seconds to 4 minutes. Tabata fixes the numbers at 20 seconds of all-out work and 10 seconds of rest, 8 times, for 4 minutes, which makes it shorter and more intense than most HIIT."
+  - q: "What is the difference between SIT and HIIT?"
+    a: "Sprint interval training (SIT) is all-out: efforts of 10 to 30 seconds at maximum with long recoveries of 2 to 4 minutes. HIIT works just below maximum, at about 80 to 95% of your capacity, with work and rest that are closer in length. SIT is harder per effort but uses fewer of them."
+  - q: "Are sprints the same as HIIT?"
+    a: "Sprint intervals are a form of HIIT, usually called SIT. A single sprint is not HIIT on its own; it becomes interval training when you repeat sprints with planned recovery, for example 6 to 8 sprints of 20 to 30 seconds with 2 to 4 minutes of easy movement between them."
+  - q: "Is Tabata better than HIIT?"
+    a: "Not better, just shorter and harder. Tabata suits people with only a few minutes who can tolerate maximum effort. Longer HIIT intervals, such as 4x4 minutes or 30/30, are easier to pace and build more aerobic fitness per session for most people."
 ---
+
+**Tabata and SIT are both types of HIIT.** HIIT is any training that alternates hard efforts (about 80 to 95% of your maximum) with recovery. Tabata is one fixed HIIT protocol: 20 seconds all-out, 10 seconds rest, 8 rounds, 4 minutes. SIT (sprint interval training) is all-out sprints of 10 to 30 seconds with long recoveries of 2 to 4 minutes. HIIS is a lower-intensity, step-based version that stays mostly aerobic.
 
 The world of interval training has evolved significantly over the years, spawning numerous variations that can confuse even seasoned fitness enthusiasts. From traditional HIIT to Tabata, SIT, and HIIS, each protocol offers unique benefits and challenges. Understanding the differences between these methods can help you choose the one that best aligns with your fitness goals, preferences, and current conditioning level.
 
