@@ -1,8 +1,9 @@
 ---
-title: "Turn an Instagram or TikTok Workout Into a Follow-Along Timer"
-seoTitle: "Instagram and TikTok Follow-Along Timer"
-description: "Share an Instagram or TikTok workout into Peak Interval, or paste the link. The app builds a follow-along timer from the creator's own video. Review the times."
+title: "Follow Along Workouts From Instagram and TikTok, Without Pausing the Reel"
+seoTitle: "Follow Along Workout From Instagram or TikTok"
+description: "Turn any Instagram or TikTok workout into a follow along workout. Peak Interval times each move and plays the creator's clip, so you never pause the reel."
 date: "2026-11-22"
+updated: "2026-12-02"
 featured_image: "/assets/blog/import-instagram-tiktok-workout.jpg"
 image_alt: "A woman in a black tank top holding a squat on a blue mat in a sunlit living room, with a phone lying face-down beside her"
 layout: "post.liquid"
@@ -12,7 +13,13 @@ category: "App Features"
 
 You open a workout on Instagram or TikTok, start moving, and then you are back in the app, scrubbing the reel to see what comes next. The set stops so you can read the caption. That pause is the whole problem. The point of the import is that you stop pausing the reel mid-workout.
 
-Peak Interval turns that post into a timer, on iPhone and Android. For each move, a short loop of the creator's own video plays while you work. You can share the post in, or paste the link. A photo of a whiteboard is a different path, covered in [how to turn a workout screenshot into an interval timer](/blog/posts/import-workout-from-screenshot).
+Peak Interval turns that post into a follow along workout, on iPhone and Android. For each move, a short loop of the creator's own video plays while the timer runs the work and rest. You can share the post in, or paste the link. A photo of a whiteboard is a different path, covered in [how to turn a workout screenshot into an interval timer](/blog/posts/import-workout-from-screenshot).
+
+## Why a reel is a bad follow along workout
+
+A follow along workout on YouTube is built for it: one long video, the instructor counts you through every interval, and you just press play. Instagram and TikTok workouts are made for the feed instead. A 30-second reel shows six moves at speed, the timing lives in the caption, and the video loops back to the start before you have finished the first set.
+
+So you end up doing the timing yourself. You read "40 on, 20 off, 3 rounds", count in your head, and pick up the phone between moves to check what comes next. The workout is fine. The format is what breaks it, and that is the part the import replaces: the timer keeps the work and rest, and the creator's clip shows the move.
 
 ## Share the post, or paste the link
 
@@ -50,7 +57,7 @@ The free plan includes 2 follow-along imports, and 1 saved workout. Premium is u
 
 If you would rather describe the session than import a post, [speak your workout](/blog/posts/speak-your-workout) builds the timer while you talk. Building by voice has no free-plan cap. Saving is still limited to 1 workout on the free plan.
 
-Share the post, or paste the link, then read the times the caption never stated. The timer plays the creator's clip for each move, muted, and your music stays on. You are not pausing the reel between exercises.
+Share the post, or paste the link, then read the times the caption never stated. From there it runs like any follow along workout: the timer plays the creator's clip for each move, muted, and your music stays on. You are not pausing the reel between exercises.
 
 <div class="cta-box">
     <h3>Turn the post into the workout</h3>
