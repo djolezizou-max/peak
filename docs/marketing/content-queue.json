@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "billat-30-30-interval-timer",
-      "theme": "Billat 30/30 interval timer: 30 seconds at vVO2max and 30 seconds at half of that pace",
-      "hook": "The Billat 30/30 is two equal halves, and how long you keep going comes from your time to exhaustion at that pace, not from eight Tabata rounds",
-      "query": "billat 30/30 interval timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. LW Coaching programs the Billat 30-30 as 30 seconds at 100% of vVO2max and 30 seconds at 50%, repeated until the work plus the recoveries add up to about two to two-and-a-half times your time to exhaustion at that pace. Middaugh Coaching notes most athletes can hold VO2max pace for only about 5 to 9 minutes, which is why the short pair exists. A 20/10 Tabata clock and a 30-seconds-on, four-minutes-easy sprint clock both run a different session.",
-      "pain_quotes": [
-        "I started an eight-round timer because that is the preset, and the 30/30 ended before the pace was supposed to accumulate",
-        "The easy 30 seconds has to stay near half of vVO2max, and a full stop turns the next one into a fresh sprint",
-        "I cannot type a round count until I know how long I can hold the pace, so a fixed-round timer is a guess"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbour is best-tabata-timer at 0.13, which is 20 seconds on and 10 off for eight rounds. This answers Billat's 30/30: equal 30-second halves at vVO2max and at half of that pace, continued for about 2 to 2.5 times your time to exhaustion at vVO2max. gibala-sprint-interval-timer is 30 seconds all-out and about four minutes easy. The queued little-method-interval-timer is 60 seconds hard and 75 seconds easy. The Ronnestad 30/15 queued with this batch is 30 seconds hard and 15 seconds easy, in sets, with a few minutes between the sets.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from lwcoaching.com Billat 30-30 sessions and middaughcoaching.com on Billat intervals.",
-      "imagePrompt": "A runner on an outdoor track settling from a hard stride into an easier jog, empty lanes, early light, a watch on the wrist turned so the face is hidden, no clocks or readable screens"
-    },
-    {
       "slug": "timmons-protocol-timer",
       "theme": "Timmons protocol timer: 20 seconds flat-out, about two minutes easy, three efforts",
       "hook": "Three 20-second sprints separated by about two minutes easy is not a Tabata, and a 20/10 timer starts the next sprint while you are still catching your breath",
