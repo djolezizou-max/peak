@@ -8,13 +8,27 @@ image_alt: "A woman in a black tank top holding a squat on a blue mat in a sunli
 layout: "post.liquid"
 tags: "posts"
 category: "App Features"
+updated: "2026-12-03"
+faq:
+  - q: "How do I save workouts from Instagram?"
+    a: "Tapping the bookmark on a post saves it to your Instagram Saved folder or a Collection, which keeps the post but not a workout you can run. To turn it into a timer, tap Share on the post and choose Peak Intervals, or copy the link and paste it into Import in Peak Interval. The app reads the caption, on-screen text and video and saves the workout with its rounds, work and rest."
+  - q: "How do I save TikTok workouts?"
+    a: "In TikTok, tap Share on the video or photo post and choose Peak Intervals, or copy the link and paste it into Import in Peak Interval. Short links with vm., vt. or /t/ work. The workout is saved as a timer you can run, edit and reuse, instead of a video you have to scrub through."
+  - q: "Can I follow along with an Instagram reel without pausing it?"
+    a: "Yes. Once the reel is imported, Peak Interval plays a muted loop of up to 8 seconds of the creator's own video for each move while the timer runs, shows the next move during rest, and calls out the changes. You never go back to Instagram mid-set."
+  - q: "Does it work with Instagram carousels and TikTok photo posts?"
+    a: "Yes. Instagram posts, Reels, TV links and carousels work, and so do TikTok videos and photo posts. YouTube links do not."
+  - q: "Is importing Instagram and TikTok workouts free?"
+    a: "Peak Interval is free to download on iPhone and Android. The free plan includes 2 follow-along imports and 1 saved workout. Peak Pro unlocks unlimited imports, saved workouts and plays."
 ---
+
+**To save an Instagram or TikTok workout as something you can actually do, share the post to Peak Interval or paste its link.** The app reads the caption, on-screen text and video, builds the rounds, work and rest, and plays a short clip of the creator's own video for each move while the timer runs. Saving the post in Instagram only keeps the video. This keeps the workout.
 
 You open a workout on Instagram or TikTok, start moving, and then you are back in the app, scrubbing the reel to see what comes next. The set stops so you can read the caption. That pause is the whole problem. The point of the import is that you stop pausing the reel mid-workout.
 
 Peak Interval turns that post into a timer, on iPhone and Android. For each move, a short loop of the creator's own video plays while you work. You can share the post in, or paste the link. A photo of a whiteboard is a different path, covered in [how to turn a workout screenshot into an interval timer](/blog/posts/import-workout-from-screenshot).
 
-## Share the post, or paste the link
+## Share the reel or TikTok, or paste the link
 
 In Instagram or TikTok, tap Share on the workout post and choose Peak Intervals. A share-sheet import lands in Saved.
 
@@ -47,6 +61,8 @@ Tap a move's work time when the loop is the wrong part of the video. You pick a 
 ## What the free plan includes
 
 The free plan includes 2 follow-along imports, and 1 saved workout. Premium is unlimited.
+
+For ready-made routines in this format, see [follow along workouts](/blog/posts/follow-along-workouts) and the [10-minute TikTok ab workout](/blog/posts/tiktok-ab-workout).
 
 If you would rather describe the session than import a post, [speak your workout](/blog/posts/speak-your-workout) builds the timer while you talk. Building by voice has no free-plan cap. Saving is still limited to 1 workout on the free plan.
 
