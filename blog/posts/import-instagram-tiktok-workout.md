@@ -17,7 +17,7 @@ faq:
   - q: "Can I follow along with an Instagram reel without pausing it?"
     a: "Yes. Once the reel is imported, Peak Interval plays a muted loop of up to 8 seconds of the creator's own video for each move while the timer runs, shows the next move during rest, and calls out the changes. You never go back to Instagram mid-set."
   - q: "Does it work with Instagram carousels and TikTok photo posts?"
-    a: "Yes. Instagram posts, Reels, TV links and carousels work, and so do TikTok videos and photo posts. YouTube links do not."
+    a: "Yes. Instagram posts, Reels, TV links and carousels work, and so do TikTok videos and photo posts. The workout is read from the images and caption either way; the creator's video clips during the timer come from video posts. YouTube links do not work."
   - q: "Is importing Instagram and TikTok workouts free?"
     a: "Peak Interval is free to download on iPhone and Android. The free plan includes 2 follow-along imports and 1 saved workout. Peak Pro unlocks unlimited imports, saved workouts and plays."
 ---

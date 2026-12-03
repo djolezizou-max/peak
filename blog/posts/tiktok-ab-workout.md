@@ -50,7 +50,7 @@ First, name every interval with the move, so the screen says "Russian twist", no
 
 ## Saved a different ab workout on TikTok?
 
-You do not have to type it in. In TikTok, tap Share on the video and choose Peak Intervals, or copy the link and paste it into Import in the app. Peak Interval reads the caption, on-screen text and video, builds the rounds, work and rest, and plays a muted loop of the creator's own clip for each move while the timer runs. Check any times the caption never stated, since gaps are filled with defaults rather than guessed. The details are in [turn an Instagram or TikTok workout into a follow-along timer](/blog/posts/import-instagram-tiktok-workout), and more routines in this format are in [follow along workouts](/blog/posts/follow-along-workouts).
+You do not have to type it in. In TikTok, tap Share on the video and choose Peak Intervals, or copy the link and paste it into Import in the app. Peak Interval reads the caption, on-screen text and video, builds the rounds, work and rest, and plays a muted loop of the creator's own clip for each move while the timer runs. Check any times the caption never stated: they fall back to defaults of 30 seconds of work and 15 seconds of rest, except that a post with reps and no time gets its work time estimated from the pace in the video. The details are in [turn an Instagram or TikTok workout into a follow-along timer](/blog/posts/import-instagram-tiktok-workout), and more routines in this format are in [follow along workouts](/blog/posts/follow-along-workouts).
 
 ## What to expect from it
 
