@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "timmons-protocol-timer",
-      "theme": "Timmons protocol timer: 20 seconds flat-out, about two minutes easy, three efforts",
-      "hook": "Three 20-second sprints separated by about two minutes easy is not a Tabata, and a 20/10 timer starts the next sprint while you are still catching your breath",
-      "query": "timmons protocol timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. Primary Care Notebook describes Jamie Timmons' protocol as three bursts of about two minutes of gentle pedalling followed by 20 seconds flat-out. Medical News Today walks the same shape from the BBC Horizon session: a short easy warm-up, 20 seconds as hard as possible, about two minutes easy, and that hard effort three times in all. A Tabata clock uses 10 seconds of rest and eight rounds, so it starts the next sprint on the wrong cue.",
-      "pain_quotes": [
-        "A Tabata timer gives me 10 seconds off, and the easy spinning here is supposed to last about two minutes",
-        "The session is only three hard efforts, and the preset wants eight rounds",
-        "I keep grabbing a 30-second sprint timer, and the hard part of this one is 20"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbour is gibala-sprint-interval-timer at 0.16, which is about 30 seconds all-out and four minutes easy, four to six times. This answers the Timmons protocol: 20 seconds flat-out and about two minutes easy between efforts, exactly three hard efforts. best-tabata-timer and ultimate-tabata-guide are 20 seconds on and 10 seconds off for eight rounds. The queued little-method-interval-timer is a full minute hard and 75 seconds easy.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from primarycarenotebook.com on the Timmons regime and medicalnewstoday.com on the three 20-second efforts.",
-      "imagePrompt": "A person slumped over the bars of a stationary bike after a short sprint, feet still clipped in, the console turned away, a water bottle on the floor, overhead gym light, no clocks or readable screens"
-    },
-    {
       "slug": "murph-workout-timer",
       "theme": "Murph timer: two miles on one clock, and a middle you partition instead of an AMRAP",
       "hook": "Murph is for time. Twenty rounds of 5, 10 and 15 use up 100, 200 and 300, and an AMRAP timer is still running after that work is done",
@@ -156,7 +140,7 @@
         "If I am not fresh at the start of the next one, it stopped being a stride"
       ],
       "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is 10-20-30-running-timer at 0.16, which packs 30 seconds easy, 20 moderate and 10 all-out into one minute, five times, then a walk. This answers strides: about 20 seconds smooth and fast, then 60 to 120 seconds so the next rep starts fresh, usually a handful of times at the end of an easy run. The queued timmons-protocol-timer is three 20-second all-out efforts with about two minutes easy. best-tabata-timer is 20 seconds on and 10 off for eight rounds. The hill-repeat timer queued with this batch times a climb and uses the jog down as the rest.",
+      "distinctFrom": "Closest scored neighbour is 10-20-30-running-timer at 0.16, which packs 30 seconds easy, 20 moderate and 10 all-out into one minute, five times, then a walk. This answers strides: about 20 seconds smooth and fast, then 60 to 120 seconds so the next rep starts fresh, usually a handful of times at the end of an easy run. timmons-protocol-timer is three 20-second all-out efforts with about two minutes easy. best-tabata-timer is 20 seconds on and 10 off for eight rounds. The hill-repeat timer queued with this batch times a climb and uses the jog down as the rest.",
       "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from reddit.com/r/Marathon_Training, r/XXRunning and r/CrossCountry threads on stride length and full recovery.",
       "imagePrompt": "A runner on a flat park path just finishing a short fast pickup, posture tall, another person jogging slowly well behind, late afternoon light, no clocks or readable screens"
     },
