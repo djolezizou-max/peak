@@ -17,7 +17,7 @@ faq:
   - q: "Which interval timer app works best on Apple Watch?"
     a: "Seconds Pro, SmartWOD, Intervals Pro and Peak Interval all have Apple Watch apps. Intervals Pro and Peak Interval both run workouts on the Watch without the phone. Peak Interval taps your wrist with a distinct haptic at every phase change and shows live heart rate zones."
   - q: "Which interval timer app has no subscription?"
-    a: "Seconds Pro costs $7.99 once with nothing else to unlock. Box Timer is free with no purchases. SmartWOD and Intervals Pro offer lifetime purchases alongside subscriptions, and Peak Interval offers a one-time purchase as well as a monthly plan."
+    a: "Seconds Pro costs $7.99 once with nothing else to unlock. Box Timer is free with no purchases. SmartWOD and Intervals Pro offer lifetime purchases alongside subscriptions. Peak Interval is subscription only, monthly or annual, with a free one-week trial on the annual plan."
   - q: "Who makes Peak Interval?"
     a: "We do. This guide is published by the team behind Peak Interval, so we have tried to be specific about where other apps are the better pick."
 ---
@@ -36,7 +36,7 @@ A note before the list: we make Peak Interval. We have included it because leavi
 | Box Timer | A free WOD clock with no upsell | Free, no purchases | No | None found |
 | GymNext Flex Timer | Gyms with a Flex wall clock | Free; Pro $8.99/mo or $79.99/yr | Yes | Yes |
 | Gymboss | A clip-on timer with no phone | Hardware, sold separately | n/a | n/a |
-| Peak Interval | Importing workouts and running them from your wrist | Free to download; monthly plan or one-time purchase | Yes, standalone | Yes |
+| Peak Interval | Importing workouts and running them from your wrist | Free to download; Pro is monthly or annual (1-week free trial) | Yes, standalone | Yes |
 
 ## Seconds Pro: the pay-once power tool
 
@@ -82,7 +82,7 @@ Peak Interval is our app, for iPhone, Apple Watch and Android. You build a worko
 
 What makes it different is how workouts get in. You can [import a screenshot or photo](/blog/posts/import-workout-from-screenshot) of a workout, share an [Instagram or TikTok post](/blog/posts/import-instagram-tiktok-workout) straight into the app, or [say the workout out loud](/blog/posts/speak-your-workout), and Peak turns it into a timer you can edit and save.
 
-It is free to download, and the free version lets you save one workout and run a few sessions. Peak Pro unlocks unlimited saved workouts and plays, with a monthly plan or a one-time purchase.
+It is free to download, and the free version lets you save one workout and run a few sessions. Peak Pro unlocks unlimited saved workouts and plays, monthly or annually, and the annual plan starts with a free one-week trial. There is no one-time purchase, so if paying once matters most to you, Seconds Pro is the better fit.
 
 **Pick it if** your workouts come from coaches, creators or your notes app and you are tired of typing them into a timer, or if you want structured sessions on your Apple Watch.
 
