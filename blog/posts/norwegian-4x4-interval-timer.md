@@ -8,7 +8,24 @@ image_alt: "Cyclist on an indoor trainer in a garage at a hard sustained effort 
 layout: "post.liquid"
 tags: "posts"
 category: "Specialized HIIT Training"
+updated: "2026-12-04"
+faq:
+  - q: "What are the timer settings for the Norwegian 4x4?"
+    a: "4 minutes of work at about 85 to 95 percent of maximum heart rate, 3 minutes of active recovery, 4 rounds. Add a 10-minute easy warm-up before and a cooldown after. The intervals take 25 to 28 minutes depending on whether you keep the final recovery."
+  - q: "Is there a Norwegian 4x4 timer app?"
+    a: "Yes. There are dedicated 4x4 apps, and any interval timer that lets you set a 4:00 work phase, a 3:00 recovery and 4 rounds will run it. Peak Interval saves it with a warm-up and cooldown, cues each phase change with sound and a haptic on Apple Watch, and shows live heart rate zones on the Watch so you can check you are in the 85 to 95 percent range."
+  - q: "Can I do the Norwegian 4x4 on Apple Watch?"
+    a: "Yes. Build it once on the iPhone in an interval timer app such as Peak Interval, then start it from the Watch. The Watch taps your wrist at the start of each 4-minute block and each recovery, so you do not have to count."
 ---
+
+**The Norwegian 4x4 timer setting is 4 minutes hard, 3 minutes easy, 4 rounds**, with a warm-up before and a cooldown after. Set it in any interval timer as a 4:00 work phase, a 3:00 recovery phase and a round count of 4, add a 30-second prep, and let the timer cue every change so you never have to work out where you are mid-block.
+
+| Phase | Duration | Effort |
+|---|---|---|
+| Warm-up | 10:00 | Easy |
+| Work × 4 | 4:00 each | About 85 to 95% of max heart rate |
+| Recovery × 3 or 4 | 3:00 each | Easy, keep moving |
+| Cooldown | 5:00 | Easy |
 
 The Norwegian 4x4 is the easiest famous protocol to explain and the hardest one to run off a stopwatch. Four minutes hard, three minutes easy, repeated four times. That is the whole session, and you can hold it in your head for about the first ten minutes.
 
