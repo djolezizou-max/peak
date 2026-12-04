@@ -13,6 +13,8 @@ The best interval timer for HIIT is not the one with the longest feature list. I
 
 HIIT is simple in theory. Work, rest, repeat. But in practice, the app matters a lot. If creating the workout is annoying, if the rounds are hard to follow, or if reusing old workouts feels messy, the timer gets in the way of the workout.
 
+If you want to compare specific apps, our [Best Interval Timer Apps in 2026](/blog/posts/best-interval-timer-apps) guide puts seven of them side by side.
+
 ## What the best HIIT timer should do
 
 A good HIIT timer should make it easy to:

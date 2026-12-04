@@ -44,7 +44,7 @@ Finally, build your real week in the first session — every workout you actuall
 
 ## Where Peak Interval sits
 
-Peak Interval is free to download, and it offers both a monthly subscription with a free trial and a one-time purchase, so you can choose the model that fits rather than being pushed into a recurring charge.
+Peak Interval is free to download, and Peak Pro is a subscription, monthly or annual, with a free one-week trial on the annual plan. There is no one-time purchase, so if paying once is your priority, it is not the right pick; the free version is enough to test whether the workflow suits you before you pay anything.
 
 Run the same checks on it that you would on any other timer. The features worth testing are the ones that matter once training has shape: saved workouts built from multiple phases, prep and rest blocks, distinct audio and haptic cues per phase, and the Apple Watch flow that lets the phone stay in your bag.
 
