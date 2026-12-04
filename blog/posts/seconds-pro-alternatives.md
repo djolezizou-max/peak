@@ -13,6 +13,8 @@ If you are searching for Seconds Pro alternatives, you are probably not looking 
 
 Seconds Pro has been one of the best-known names in the category for a long time. For some users, that depth is exactly the appeal. But for other people, especially those who care about speed, modern UX, Apple Watch flow, or getting workouts into the app faster, it can make sense to look elsewhere.
 
+For a side-by-side table of seven timers, including prices and Apple Watch support, see [Best Interval Timer Apps in 2026](/blog/posts/best-interval-timer-apps).
+
 ## Why people look for alternatives
 
 Most people switch for one of three reasons:
