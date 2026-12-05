@@ -1,7 +1,7 @@
 ---
 title: "Intervals Pro Alternatives (2026): 5 Options, Including Ours"
 seoTitle: "Intervals Pro Alternatives (2026): 5 Compared"
-description: "Intervals Pro alternatives: Seconds Pro, SmartWOD Timer, Box Timer, Apple's Workout app and Peak Interval compared on price, Apple Watch and Android."
+description: "Intervals Pro alternatives: Seconds Pro, SmartWOD Timer, Box Timer, Apple's Workout app and Peak Interval compared on price, Apple Watch and Android support."
 date: "2026-12-05"
 updated: "2026-12-05"
 featured_image: "/assets/blog/ai-seconds-pro-alternatives.png"
