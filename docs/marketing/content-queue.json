@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "murph-workout-timer",
-      "theme": "Murph timer: two miles on one clock, and a middle you partition instead of an AMRAP",
-      "hook": "Murph is for time. Twenty rounds of 5, 10 and 15 use up 100, 200 and 300, and an AMRAP timer is still running after that work is done",
-      "query": "murph workout timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. CrossFit's Murph benchmark is a one-mile run, 100 pull-ups, 200 push-ups, 300 squats and another mile, partitioned as needed, with an optional 20/14 lb vest. CrossFit Roots, SugarWOD and WOD Machine treat 20 rounds of 5/10/15 as the usual split, with 10 rounds of 10/20/30 and 5 rounds of 20/40/60 as the other common ones. Evox's Murph page counts up with no cap and keeps the straight chipper and the 20-round partition as separate timers, because one interval pair cannot hold both miles and the middle.",
-      "pain_quotes": [
-        "I started a 20-minute AMRAP and still had squats left when it hit zero",
-        "I lose which round of 5, 10 and 15 I am in, and the second mile starts late",
-        "The first mile and the last mile have to stay on the same clock as the pull-ups"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbours are apple-watch-workout-app-intervals-vs-timer-app and interval-running-workout-timer, both at 0.14. The Watch post is about where the stock Workout app is enough. The running post builds a run as a warm-up, equal repeats and a cool-down. This answers Murph: one running clock across two miles and a fixed middle of 100 pull-ups, 200 push-ups and 300 squats, usually split into 20 rounds of 5/10/15. for-time-workout-meaning explains that the clock is the score on a fixed amount of work. how-to-run-an-amrap and best-amrap-timer fix the clock and score the reps, which is the wrong direction once the partition is a set amount of work.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from crossfit.com/benchmark/murph, crossfitroots.com, sugarwod.com, wodmachine.com and getevox.fit.",
-      "imagePrompt": "An athlete at the bottom of a pull-up bar in a garage gym, a weight vest on the floor beside a chalk bowl, morning light through an open door, no clocks or readable screens"
-    },
-    {
       "slug": "yo-yo-intermittent-recovery-test-timer",
       "theme": "Yo-yo intermittent recovery test timer: 20 meters out and back, then 10 seconds to jog",
       "hook": "A beep-test timer never gives the 10-second jog, so the yo-yo turns into a continuous shuttle and the score stops meaning anything",
