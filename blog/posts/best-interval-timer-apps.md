@@ -96,7 +96,8 @@ It is free to download, and the free version lets you save one workout and run a
 - **Free, no catches, phone only?** Box Timer.
 - **Training in a box with a Flex clock?** GymNext.
 - **No phone, two intervals?** Gymboss.
-- **Workouts from screenshots or social posts, run from your wrist?** Peak Interval.
+- **Workouts from screenshots or social posts, run from your wrist?** Peak Interval. For every app that imports from Instagram or TikTok, see [Apps That Turn Instagram and TikTok Workouts Into Timers](/blog/posts/apps-that-turn-instagram-tiktok-workouts-into-timers).
+- **Leaving Intervals Pro?** See [Intervals Pro Alternatives](/blog/posts/intervals-pro-alternatives).
 
 <div class="cta-box">
     <h3>Turn any workout into a timer</h3>

@@ -68,6 +68,8 @@ If you would rather describe the session than import a post, [speak your workout
 
 Share the post, or paste the link, then read the times the caption never stated. The timer plays the creator's clip for each move, muted, and your music stays on. You are not pausing the reel between exercises.
 
+Comparing apps that do this? See [Apps That Turn Instagram and TikTok Workouts Into Timers](/blog/posts/apps-that-turn-instagram-tiktok-workouts-into-timers).
+
 <div class="cta-box">
     <h3>Turn the post into the workout</h3>
     <p>Share an Instagram or TikTok workout into Peak Interval, or paste the link. Review the times, then follow along with the creator's own video.</p>
