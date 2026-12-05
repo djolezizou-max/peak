@@ -1,11 +1,11 @@
 ---
 title: "Intervals Pro Alternatives (2026): 5 Options, Including Ours"
 seoTitle: "Intervals Pro Alternatives (2026): 5 Compared"
-description: "Looking for an Intervals Pro alternative? Seconds Pro, SmartWOD Timer, Box Timer, Apple's Workout app and Peak Interval compared on price, Apple Watch, Android and who each one suits."
+description: "Intervals Pro alternatives: Seconds Pro, SmartWOD Timer, Box Timer, Apple's Workout app and Peak Interval compared on price, Apple Watch and Android."
 date: "2026-12-05"
 updated: "2026-12-05"
 featured_image: "/assets/blog/ai-seconds-pro-alternatives.png"
-image_alt: "Comparison-style cover image for choosing between interval timer apps"
+image_alt: "Man on a gym bench wearing an Apple Watch, thinking it over, with a phone and a second watch beside him"
 layout: "post.liquid"
 tags: "posts"
 category: "Buying Guides"
@@ -45,7 +45,7 @@ If you run intervals by distance, there is a good chance you should stay.
 | SmartWOD Timer | CrossFit: AMRAP, EMOM, For Time | Free; Premium from $2.99/mo | Yes | Yes |
 | Box Timer | A free WOD clock, no upsell | Free, no purchases | No | None found |
 | Apple Workout app | Free custom intervals on the Watch | Free, built in | Yes | No |
-| Peak Interval | Importing workouts, iPhone + Watch + Android | Free; Pro $2.99/mo or $29.99/yr | Yes, standalone | Yes |
+| Peak Interval | Importing workouts, iPhone + Watch + Android | Free (1 saved workout, 3 plays); Pro $2.99/mo or $29.99/yr | Yes, standalone | Yes |
 
 ## Seconds Pro: pay once
 

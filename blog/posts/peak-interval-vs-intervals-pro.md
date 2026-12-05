@@ -40,7 +40,7 @@ We make Peak Interval. Details on Intervals Pro come from its App Store listing,
 | Standalone Apple Watch | Yes | Yes |
 | Android | Yes | None found |
 | App Store rating | 4.8 (about 360) | 4.8 (about 14,000) |
-| Price | Free; $2.99/mo or $29.99/yr, 1-week trial on yearly | Free; $2.99/mo or $19.99/yr |
+| Price | Free (1 saved workout, 3 plays); $2.99/mo or $29.99/yr, 1-week trial on yearly | Free; $2.99/mo or $19.99/yr |
 
 ## Where Intervals Pro wins
 
