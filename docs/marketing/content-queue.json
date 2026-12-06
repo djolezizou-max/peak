@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "yo-yo-intermittent-recovery-test-timer",
-      "theme": "Yo-yo intermittent recovery test timer: 20 meters out and back, then 10 seconds to jog",
-      "hook": "A beep-test timer never gives the 10-second jog, so the yo-yo turns into a continuous shuttle and the score stops meaning anything",
-      "query": "yo-yo intermittent recovery test timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. A systematic review of the yo-yo tests describes the intermittent recovery test as repeated 2 × 20 m runs at rising speed with 10 seconds of active recovery over 2 × 5 m, stopped after two failures, scored as distance. Pabau's protocol guide separates that from the beep test, which is continuous shuttle running with no recovery. FC Barcelona's notes put a 10-second pause between each out-and-back and a start at 10 km/h. The two tests need different audio.",
-      "pain_quotes": [
-        "I played a beep test and there was nowhere to jog the 10 seconds",
-        "One beep does not tell me whether I am late to the turn or late coming out of the recovery",
-        "Level 1 and level 2 do not start at the same speed, and a single shuttle timer cannot change the audio"
-      ],
-      "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour on the queue audit is the queued 30-15-intermittent-fitness-test-timer at 0.32: 30 seconds of 40 m shuttles and 15 seconds of walking, faster every stage, with the pace beeps inside the 30 seconds. This answers the yo-yo intermittent recovery test: 20 m out and 20 m back, then 10 seconds to jog 5 m and back, with the running speed rising by stage and the score in meters. The check against theme, hook and query also scored the queued beep-test-timer at 0.33, a continuous 20 m shuttle whose gap shrinks every level and which has no jog between shuttles.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from the yo-yo intermittent tests review (PMC6041409), pabau.com's protocol comparison with the beep test, and barcainnovationhub.fcbarcelona.com.",
-      "imagePrompt": "Athletes jogging slowly between two cones on a grass pitch after a shuttle, one person still breathing hard, a coach at the sideline, late afternoon light, no clocks or readable screens"
-    },
-    {
       "slug": "ronnestad-30-15-interval-timer",
       "theme": "Ronnestad 30/15 timer: about thirteen hard efforts, a few minutes off, then the next set",
       "hook": "Thirty seconds hard and 15 seconds easy is only the inner loop. The session is three blocks of about 13, with a few minutes between the blocks",
