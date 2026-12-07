@@ -143,6 +143,118 @@
       "distinctFrom": "Closest scored neighbour is yasso-800s-timer at 0.21. That post makes the jog match the 800 you just ran, so a faster rep gets a shorter rest on purpose, and the rest is its own timed block. This answers 400s on the 2:00: you leave every two minutes measured from the start of the last rep, and the rest is whatever is left. swim-interval-timer is that same send-off idea in the pool, on the wrist, because a phone on the deck cannot be heard. emom-meaning is a 60-second window for a set of reps.",
       "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from fitness.stackexchange.com/questions/35843 on leaving each 400 at the 2:00 mark, and a RunningAHEAD log of 400s on the 2:00.",
       "imagePrompt": "A runner walking the curve of an empty outdoor track after a hard lap, lane lines stretching ahead, low evening light, a watch turned so the face is hidden, no clocks or readable screens"
+    },
+    {
+      "slug": "peak-interval-vs-peak-timer",
+      "theme": "Peak Interval vs Peak Timer: the other iPhone app the query finds",
+      "hook": "Search peak timer and a different app comes up, with a monthly plan and a lifetime unlock. It is not this one, and it is not a saved multi-phase workout.",
+      "query": "peak timer",
+      "evidence": "Reddit scrape MISSING (Apify trudax/reddit-scraper-lite timed out, 0 items). Web search fallback. The App Store listing for Workout Interval Timer: Peak (Joaquin Arino) sells itself as Peak Timer, with monthly, annual and lifetime premium. Search Console shows the query with no blog post attached.",
+      "pain_quotes": [
+        "I searched peak timer and the result was a different app",
+        "The one I found wants a monthly plan or a one-time unlock before it feels finished",
+        "I wanted a workout I can save and run again, and the name sent me to a single customizable countdown"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "Closest scored neighbour is peak-interval-vs-gymnext at 0.25, with the other peak-interval-vs posts (Tabata Stopwatch Pro, Gymboss, SmartWOD, Seconds Pro) just behind. Those are the same series and a different competitor each time. This one is the iPhone app whose own name is Peak Timer, which is what the query is finding. GymNext is the wall clock. Peak Timer is not.",
+      "searchEvidence": "peak timer, 21 impressions, position 5.9",
+      "imagePrompt": "A person in a gym pausing between two phones lying face down on a bench, neither screen visible, chalk on the floor, overhead light, no clocks or readable screens"
+    },
+    {
+      "slug": "alarm-clock-vs-weight-bench",
+      "theme": "Alarm clock vs the weight bench: one beep for one rest, and nothing after it",
+      "hook": "A loud clock on the bench can end a single rest. The next set, the station change and a 30/10 circuit never get a cue, because you have to set it again.",
+      "query": "alarm clock vs weight bench",
+      "evidence": "Reddit scrape MISSING. Web search fallback. Home-gym threads describe a phone already busy with music and logging, so rest is a kitchen timer or a voice assistant from the bench. Garage-timer reviews describe a magnetic box stuck to the bench that beeps about as loud as an alarm clock, and only for the one rest you typed.",
+      "pain_quotes": [
+        "My phone is playing music and logging the set, so the rest is a kitchen timer on the bench",
+        "It beeps when that rest ends, and I have to set it again for the next one",
+        "A loud beep is enough for one rest, and it has no idea the next station is different"
+      ],
+      "category": "Buying Guides",
+      "distinctFrom": "gym-wall-timer-vs-timer-app answers whether a few-hundred-dollar wall clock is worth buying. rest-timer-between-sets is rest that drifts when you do not time it at all. This answers the cheap alarm clock on the bench: it can beep once for a single rest, and it cannot run a circuit or name the next station. Search Console is already showing our comparisons page for this query.",
+      "searchEvidence": "alarm clock vs weight bench, 6 impressions, position 8.5",
+      "imagePrompt": "A person sitting on a weight bench beside a loaded barbell, a small dark box turned to the wall on the bench pad, chalk dust on the floor, no clocks or readable screens"
+    },
+    {
+      "slug": "how-to-use-gymnext-flex-timer",
+      "theme": "How to use a GymNext Flex Timer: which mode is the workout you wrote",
+      "hook": "The review tells you whether to buy the wall clock. Once it is up, a countdown, an EMOM, a Tabata and a mixed block like 2-2-2-3 are different modes, and the presets are not the mixed one.",
+      "query": "how to use gymnext flex timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback. In r/crossfit, people point at the Flex Timer for an up/down clock, AMRAP, Tabata, rounds and a custom block such as 2-2-2-3, and one long-time user could not get the screen to show the time of day once the timer stopped. The buying question is already a post.",
+      "pain_quotes": [
+        "I have the clock on the wall and I still pick the wrong mode for the workout I wrote",
+        "A block of two, two, two and three is not the Tabata preset",
+        "When the session is over I want the clock to be a clock again, and I cannot find that"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "Closest scored neighbour is peak-interval-vs-gymnext at 0.42. That post answers whether to buy the Flex wall clock or train on a phone and Watch, including the account prompt long-time users hit. This answers a different question: you already have the Flex, and you need the mode that matches the session — a single countdown, an EMOM, a Tabata, or a mixed interval that is none of those. gym-wall-timer-vs-timer-app is whether any wall clock is worth buying. The review query stays on the comparison page.",
+      "searchEvidence": "gymnext flex timer, 320/mo, competition HIGH",
+      "imagePrompt": "An athlete resting hands on knees in a brick gym, a plain black rectangle high on the wall with no digits, afternoon light through a high window, no clocks or readable screens"
+    },
+    {
+      "slug": "exercise-timer-clock",
+      "theme": "Exercise timer clock: one countdown you can read from the bench",
+      "hook": "A timer that lists the exercise names answers which move. A clock answers how long is left, in one number big enough to read while you are under the bar.",
+      "query": "exercise timer clock",
+      "evidence": "Reddit scrape MISSING. Web search fallback. Gym-clock buying guides split the job: a powerlifting rest needs the time of day plus one countdown, and a circuit needs work and rest you set. A r/crossfit user wanted the timer to show the time of day whenever a workout was not running. Keyword Planner puts the head term at high competition, so the post has to answer what the clock should show.",
+      "pain_quotes": [
+        "I need one number big enough to read from the bench, not a list of exercise names",
+        "Between sets I want the time of day, and during the interval I want the countdown",
+        "The screen that names the next move does not answer how long is left"
+      ],
+      "category": "App Features",
+      "distinctFrom": "Closest scored neighbour is the queued 7-minute-workout-timer at 0.37, which is the specific twelve-station 30/10 circuit and why that clock reads 7:50. This is not that workout. interval-timer-that-shows-exercise-names answers which move is on the screen. gym-wall-timer-vs-timer-app answers whether to buy a wall display. This answers one countdown for the interval you are in, large enough to read from the bench, on whatever session you brought.",
+      "searchEvidence": "exercise timer clock, 320/mo, competition HIGH",
+      "imagePrompt": "A lifter standing up from a squat in a garage gym, looking toward the far wall, a plain dark rectangle there turned so no face shows, plates on the floor, side light, no clocks or readable screens"
+    },
+    {
+      "slug": "youtube-gym-countdown-ads",
+      "theme": "YouTube gym countdown vs an interval timer: the ad lands in the middle of the set",
+      "hook": "A countdown video has the right work and rest until an advertisement starts while you are still in the work interval.",
+      "query": "youtube hiit timer ad",
+      "evidence": "Reddit scrape MISSING (0 items). Web search fallback, not last-month: an April 2026 r/crossfit thread on gym countdown videos. The poster could not find a YouTube timing video that did not play an ad in the middle of a set, and editing one out was more work than the session. They built a work/rest timer instead.",
+      "pain_quotes": [
+        "The countdown was right until an ad started in the middle of the work interval",
+        "Cutting the ad out of the video was more work than the workout",
+        "I wanted the same work and rest without a video that can be interrupted"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "online-interval-timer is a browser page that stalls when the tab sleeps or the screen locks. tabata-song-vs-timer is a track with the 20/10 cues baked into the music. psychology-of-countdown-timers is about how a ticking countdown changes effort. This answers a YouTube countdown that plays an advertisement in the middle of a work interval.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/crossfit/comments/1sva18a (April 2026) on countdown videos that play an ad mid-set.",
+      "imagePrompt": "A phone propped against a water bottle with the screen turned away, a person mid-burpee on a mat in a living room, afternoon light, no clocks or readable screens"
+    },
+    {
+      "slug": "interval-cues-over-audiobook",
+      "theme": "Interval cues over an audiobook: one line at the change, then your book",
+      "hook": "A guided run talks the whole time. A beep disappears under narration. You want one short cue when the fast part starts, and the book the rest of the way.",
+      "query": "interval timer audiobook cues",
+      "evidence": "Reddit scrape MISSING. Web search fallback, not last-month: a May 2023 r/running thread, 51 points, asked for interval or fartlek cues that are not a guided run, so an audiobook can stay on. They wanted a short prompt such as two minutes fast, not a coach talking the session, and the built-in plans they found were walk-to-run rather than speed work.",
+      "pain_quotes": [
+        "Guided runs talk the whole time, and I want my own audiobook",
+        "I only need a cue that the fast part is two minutes, not a voice in my ear for the whole run",
+        "The plans I found start from walking, and I wanted speed work with a beep"
+      ],
+      "category": "App Features",
+      "distinctFrom": "Closest scored neighbour is silent-interval-timer-vibration-only, which is a session with no sound at all because someone is asleep next door. interval-timer-with-voice-coach is what those few words should say when you can hear them. interval-timer-with-music is a beep buried under a playlist. This answers a run where one short cue marks the change and an audiobook plays the rest of the time.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/running/comments/13rj720 (May 2023) on interval cues that leave an audiobook playing.",
+      "imagePrompt": "A runner on a quiet path with one earbud in, a watch turned so the face is hidden, morning light, trees along the curb, no clocks or readable screens"
+    },
+    {
+      "slug": "7-minute-workout-timer",
+      "theme": "7-minute workout timer: twelve stations of 30 seconds, and why the clock says 7:50",
+      "hook": "A 7:00 countdown ends before the last station. Twelve 30-second efforts and eleven 10-second changes run 7 minutes 50 seconds.",
+      "query": "7 minute workout timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback. The 2013 ACSM Health & Fitness Journal circuit (Klika and Jordan) is 12 exercises of 30 seconds with 10 seconds to change. Timer pages in 2026 disagree on the length: twelve efforts and eleven changes are 7:50, and a timer that also rests after the last station calls it 8:00. A flat 7:00 countdown never cues the stations.",
+      "pain_quotes": [
+        "I set seven minutes and the last station never got its own cue",
+        "One timer calls it 7:50 and another adds a last rest and calls it eight",
+        "A single countdown does not tell me which of the twelve moves I am on"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "Closest scored neighbour is the queued exercise-timer-clock at 0.37, which is one readable countdown for whatever session you are already doing. circuit-training-timer at 0.25 builds one lap of unequal stations, a 2-minute row next to a 45-second plank, and repeats the lap. This answers the 7-minute workout only: twelve stations that are all 30 seconds, with 10 seconds to change, and why a 7:00 countdown ends before the last station. 40-20-interval-timer is a different ratio. 30-second-interval-timer is one cue every 30 seconds, with no 10-second change.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Setup mismatch from the Klika and Jordan 12 x 30/10 circuit, and from 7minchallenge.app, gointervals.com and simplified.tools on 7:50 versus 7:00.",
+      "imagePrompt": "A person moving from a wall sit toward the floor in a living room, a sturdy chair against the wall, a phone lying face down on the chair, morning light, no clocks or readable screens"
     }
   ],
   "retired": [
