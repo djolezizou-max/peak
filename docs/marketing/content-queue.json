@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "ronnestad-30-15-interval-timer",
-      "theme": "Ronnestad 30/15 timer: about thirteen hard efforts, a few minutes off, then the next set",
-      "hook": "Thirty seconds hard and 15 seconds easy is only the inner loop. The session is three blocks of about 13, with a few minutes between the blocks",
-      "query": "ronnestad 30/15 intervals",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. The Wattkg write-up of the Rønnestad workout says riders repeated 30 seconds hard and 15 seconds easy for 13 cycles, about 9.5 minutes, then took a 3-minute break. Road Cycling Academy programs 3 sets of about 12 reps with 3 to 5 minutes between sets. TrainingPeaks says the 15 seconds should stay near tempo rather than drop to a stop. A single repeating 30/15 with no set break is a different workout, and so is the 30-15 shuttle test.",
-      "pain_quotes": [
-        "I set 30 on and 15 off and it never stopped for the few minutes between sets",
-        "Thirteen reps is most of ten minutes, and I lost the count around the eighth",
-        "I treated the 15 seconds as a full stop, and the next 30 never got back to the same power"
-      ],
-      "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour is the queued little-method-interval-timer at 0.14, which is 60 seconds hard and 75 seconds easy for 8 to 12 rounds. This answers the Rønnestad 30/15: about 13 repeats of 30 seconds hard and 15 seconds still pedaling, done as three sets, with about three minutes between sets. 40-20-interval-timer is about whether a station change fits inside 20 seconds of rest, and when 45/15 helps that transition. The queued 30-15-intermittent-fitness-test-timer is a 40 m shuttle that gets faster every stage, with 15 seconds of walking. The Billat 30/30 queued with this batch uses equal 30-second halves and no set break.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from the Wattkg 30/15 short-interval PDF, roadcyclingacademy.com and trainingpeaks.com on Rønnestad 30/15s.",
-      "imagePrompt": "A cyclist on an indoor trainer driving a short hard effort, sweat on the arms, the bike computer turned away from the camera, a fan on the floor, dim garage light, no clocks or readable screens"
-    },
-    {
       "slug": "japanese-interval-walking-timer",
       "theme": "Japanese interval walking timer: 3 minutes brisk and 3 minutes easy",
       "hook": "Interval walking is five or more pairs of 3 minutes fast and 3 minutes slow, and a walk-run plan is a different clock because it asks you to run",
