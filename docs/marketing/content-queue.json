@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "japanese-interval-walking-timer",
-      "theme": "Japanese interval walking timer: 3 minutes brisk and 3 minutes easy",
-      "hook": "Interval walking is five or more pairs of 3 minutes fast and 3 minutes slow, and a walk-run plan is a different clock because it asks you to run",
-      "query": "japanese interval walking timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. Get Fit Craft and Daily Burn describe the Shinshu University interval walking protocol as 3 minutes near 70% of peak aerobic capacity and 3 minutes near 40%, five or more cycles. japaneseintervalwalking.com is a timer with separate fast and slow fields and a 30-minute session of five sets, because one countdown does not call the pace change. Daily Burn also separates that 3/3 pair from the 6-6-6 step-count trend.",
-      "pain_quotes": [
-        "I tell myself three minutes and the brisk walk turns into five",
-        "A running interval app wants a jog, and this session never leaves a walk",
-        "Nothing marks the switch from fast to slow unless I keep looking at the phone"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is walk-run-interval-timer at 0.09, which saves a new run-to-walk ratio each week on the way to continuous running. This answers Japanese interval walking: a fixed pair of 3 minutes brisk and 3 minutes easy, five or more times, with no running. 12-3-30-treadmill-workout is 30 minutes at one incline and one speed, not alternating paces.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from getfitcraft.com and dailyburn.com on the Shinshu University 3/3 protocol, and japaneseintervalwalking.com as a dedicated fast/slow timer.",
-      "imagePrompt": "Two people walking a park path at different paces, the nearer one striding briskly and the other a few steps behind at an easy stroll, morning light, no clocks or readable screens"
-    },
-    {
       "slug": "pyramid-interval-timer",
       "theme": "Pyramid interval timer: each rep is a different length, up and then back down",
       "hook": "A 1-2-3-4-3-2-1 pyramid changes the work every rep. One work-and-rest pair holds a single length, so the long middle rep never happens",
