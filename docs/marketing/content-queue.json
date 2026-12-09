@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "pyramid-interval-timer",
-      "theme": "Pyramid interval timer: each rep is a different length, up and then back down",
-      "hook": "A 1-2-3-4-3-2-1 pyramid changes the work every rep. One work-and-rest pair holds a single length, so the long middle rep never happens",
-      "query": "pyramid interval timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. Polar's running journal climbs from 1 minute to 4 and back down, with a jog between each rep. Mile By Mile's time pyramid steps 2, 3 and 4 minutes hard and back down, with one minute easy between. Watta's rower pyramid is 1-2-3-4-3-2-1 minutes and sets the rest equal to the piece just rowed. A timer with one work length and one rest length cannot climb and descend.",
-      "pain_quotes": [
-        "I can set one work time, and the pyramid needs a different length every rep",
-        "On the rower the rest is supposed to match the piece I just finished, and a fixed rest starts the next one early",
-        "Halfway through I cannot tell whether I am still going up or already coming down"
-      ],
-      "category": "App Features",
-      "distinctFrom": "Closest scored neighbour is best-emom-timer at 0.12, a one-minute window you start at the top of. interval-timer-repeating-sets at 0.10 shows how to nest a block so a session is not thirty separate rows, and mentions a pyramid in one line as durations that step up and back down. This answers the pyramid itself: a 1-2-3-4-3-2-1 minute ladder, including the rower version where the rest matches the piece just done. The queued mona-fartlek-timer is a fixed 20-minute run of 90, 60, 30 and 15 second efforts that only get shorter. Retired hiit-ladder-workouts was generic ladder editorial and stays retired.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (not available in this cloud environment); web search only. No impressions or keyword volume. Pain signal from polar.com's pyramid running routine, milebymileblog.com's time-based pyramid, and getwatta.com's 1-2-3-4-3-2-1 rower pyramid.",
-      "imagePrompt": "A rower at the catch on an indoor rowing machine, the monitor turned away, a gym floor stretching behind, side light, no clocks or readable screens"
-    },
-    {
       "slug": "seiler-4x8-interval-timer",
       "theme": "Seiler 4x8 interval timer: eight minutes hard and two minutes easy, four times",
       "hook": "A 4x4 timer ends the hard block at four minutes and hands back three. This session is still going, and the two minutes off is supposed to feel too short.",
