@@ -3,7 +3,7 @@ title: "Best Interval Timer Apps in 2026: 7 Options Compared, Including Ours"
 seoTitle: "Best Interval Timer Apps (2026): 7 Compared"
 description: "Seconds Pro, SmartWOD, Intervals Pro, Box Timer, GymNext, Gymboss and Peak Interval compared on price, Apple Watch and Android support, and who each one suits."
 date: "2026-12-04"
-updated: "2026-12-04"
+updated: "2026-12-11"
 featured_image: "/assets/blog/ai-best-interval-timer-for-hiit.png"
 image_alt: "Well-designed interval timer interface for HIIT workouts"
 layout: "post.liquid"
@@ -98,6 +98,8 @@ It is free to download, and the free version lets you save one workout and run a
 - **No phone, two intervals?** Gymboss.
 - **Workouts from screenshots or social posts, run from your wrist?** Peak Interval. For every app that imports from Instagram or TikTok, see [Apps That Turn Instagram and TikTok Workouts Into Timers](/blog/posts/apps-that-turn-instagram-tiktok-workouts-into-timers).
 - **Leaving Intervals Pro?** See [Intervals Pro Alternatives](/blog/posts/intervals-pro-alternatives).
+- **Leaving Seconds Pro, SmartWOD or GymNext?** See [Seconds Pro Alternatives](/blog/posts/seconds-pro-alternatives), [SmartWOD Alternatives](/blog/posts/smartwod-alternatives) or [GymNext Flex Timer Alternatives](/blog/posts/gymnext-flex-timer-alternatives).
+- **Want it free?** See [Best Free Interval Timer Apps](/blog/posts/best-free-interval-timer-apps).
 
 <div class="cta-box">
     <h3>Turn any workout into a timer</h3>
