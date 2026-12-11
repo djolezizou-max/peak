@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "seiler-4x8-interval-timer",
-      "theme": "Seiler 4x8 interval timer: eight minutes hard and two minutes easy, four times",
-      "hook": "A 4x4 timer ends the hard block at four minutes and hands back three. This session is still going, and the two minutes off is supposed to feel too short.",
-      "query": "seiler 4x8 interval timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Polarized.cc, BikeTips and Fit File Forge describe the Seiler 4x8 as four efforts of eight minutes at the highest power you can repeat across all four, with about two minutes of easy spinning between them. The two minutes is short on purpose so the next eight starts before you have recovered. A Norwegian 4x4 clock cuts the work in half and lengthens the rest.",
-      "pain_quotes": [
-        "I started a 4x4 and the hard block ended when I still had four minutes to ride",
-        "Two minutes easy is not a recovery, and I keep adding a minute because the timer lets me",
-        "Each eight is long enough that I lose which of the four I am in"
-      ],
-      "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour is norwegian-4x4-interval-timer at 0.39. That post is four minutes hard and three minutes easy, four times, and the pain is losing your place inside those blocks. This answers the Seiler 4x8: eight minutes at the highest effort you can hold four times, with two minutes easy kept short on purpose. bouldering-4x4-timer is four boulder problems and a timed rest between sets. The cruise-interval timer queued with this batch is threshold pace with about one easy minute per five minutes run, not eight minutes above threshold.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from polarized.cc, biketips.com and fitfileforge.com on the 8-minute / 2-minute pair.",
-      "imagePrompt": "A cyclist on an indoor trainer still turning the pedals in a short easy spin, sweat on the arms, a fan on the floor, the bike computer turned away, dim garage light, no clocks or readable screens"
-    },
-    {
       "slug": "hill-repeat-timer",
       "theme": "Hill repeat timer: time the climb, and let the jog down be the rest",
       "hook": "A fixed rest beeps while you are still coming down, or it leaves you standing at the bottom waiting for a cue you do not need.",
