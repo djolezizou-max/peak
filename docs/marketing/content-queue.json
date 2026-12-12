@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "hill-repeat-timer",
-      "theme": "Hill repeat timer: time the climb, and let the jog down be the rest",
-      "hook": "A fixed rest beeps while you are still coming down, or it leaves you standing at the bottom waiting for a cue you do not need.",
-      "query": "hill repeat timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Outside's hill-repeat progression, adapted from Pete Magill, uses climbs of about 30 to 90 seconds and a jog or walk back that is meant to run longer than the climb: if you reach the bottom early you walk or stand. The Timer Lab says the descent itself is the recovery and it lasts as long as the hill takes. TextFit's 8 x 1 minute session uses a 2-minute jog down and tells you to keep jogging on the flat if you arrive early, which is the fixed-rest mismatch.",
-      "pain_quotes": [
-        "The beep for the next climb hits while I am still halfway down",
-        "I reach the bottom with rest left and just stand there",
-        "I set the rest equal to the climb, and a steep hill gives that rest back too fast"
-      ],
-      "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour is how-to-run-an-amrap-workout at 0.08, which fixes the clock and scores rounds plus reps. This answers hill repeats: the climb is a timed effort of about 30 to 90 seconds, and the rest is the jog or walk down, which has no target time of its own. interval-timer-with-set-counter starts a timed rest when you tap after a set you finished by reps. yasso-800s-timer makes the jog match the 800 you just ran, on purpose. The strides timer queued with this batch is about 20 seconds smooth on the flat with a full minute or more before the next one.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from run.outsideonline.com's hill-repeat progression, thetimerlab.com and textfit.app.",
-      "imagePrompt": "A runner walking slowly back down a quiet road hill, hands on hips, early light, trees along the curb, no clocks or readable screens"
-    },
-    {
       "slug": "cruise-interval-timer",
       "theme": "Cruise interval timer: one minute easy for every five minutes at threshold",
       "hook": "A tempo run is one unbroken block. Cruise intervals use the same pace, and the jog is about a fifth of the rep, not a walk you can take.",
