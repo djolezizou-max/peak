@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "cruise-interval-timer",
-      "theme": "Cruise interval timer: one minute easy for every five minutes at threshold",
-      "hook": "A tempo run is one unbroken block. Cruise intervals use the same pace, and the jog is about a fifth of the rep, not a walk you can take.",
-      "query": "cruise interval timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). A LetsRun thread quotes Daniels' Running Formula: cruise intervals are threshold repeats of about 3 to 15 minutes, with one minute of recovery for each five minutes of running, so a mile gets about a minute and a two-mile rep gets about two. Run-R and PaceRunner use that same one-for-five rule. A 4x4 or a 4x8 is a harder effort with a rest that does not scale off the rep.",
-      "pain_quotes": [
-        "I had no cue for the one minute jog, so the tempo just kept going",
-        "I rested three minutes after a mile and the next one felt like a fresh interval",
-        "The timer has one rest length, and a 10-minute rep is supposed to get twice the jog of a 5-minute rep"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is best-emom-timer at 0.16, a one-minute window you start at the top of. This answers cruise intervals: threshold pace held for about 5 to 15 minutes, with one easy minute for every five minutes just run. norwegian-4x4-interval-timer is four minutes harder than threshold and three minutes easy. The Seiler 4x8 queued with this batch is eight minutes above threshold and two minutes easy, four times.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from letsrun.com quoting Daniels' Running Formula, run-r.org and pacerunner.app on the one-minute-per-five-minutes rest.",
-      "imagePrompt": "A runner on an empty path easing from a hard stride into a short jog, morning light, a watch on the wrist turned so the face is hidden, no clocks or readable screens"
-    },
-    {
       "slug": "running-strides-timer",
       "theme": "Running strides timer: about 20 seconds smooth, then a full minute or more",
       "hook": "A 20/10 timer starts the next stride while you are still settling. Strides only count if the next one begins fresh.",
