@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "running-strides-timer",
-      "theme": "Running strides timer: about 20 seconds smooth, then a full minute or more",
-      "hook": "A 20/10 timer starts the next stride while you are still settling. Strides only count if the next one begins fresh.",
-      "query": "running strides timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Threads in r/Marathon_Training, r/XXRunning and r/CrossCountry describe strides as about 20 seconds, quick but not a max sprint, with 60 to 120 seconds so every rep starts fresh. Runners say a short rest turns the set into a hard interval session. A Tabata clock is 20 seconds on and 10 off for eight rounds, which starts the next stride on the wrong cue.",
-      "pain_quotes": [
-        "I used a 20/10 timer and the next stride started before I had my breath",
-        "I only need about 20 seconds fast, and the preset wants eight hard rounds",
-        "If I am not fresh at the start of the next one, it stopped being a stride"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is 10-20-30-running-timer at 0.16, which packs 30 seconds easy, 20 moderate and 10 all-out into one minute, five times, then a walk. This answers strides: about 20 seconds smooth and fast, then 60 to 120 seconds so the next rep starts fresh, usually a handful of times at the end of an easy run. timmons-protocol-timer is three 20-second all-out efforts with about two minutes easy. best-tabata-timer is 20 seconds on and 10 off for eight rounds. The hill-repeat timer queued with this batch times a climb and uses the jog down as the rest.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from reddit.com/r/Marathon_Training, r/XXRunning and r/CrossCountry threads on stride length and full recovery.",
-      "imagePrompt": "A runner on a flat park path just finishing a short fast pickup, posture tall, another person jogging slowly well behind, late afternoon light, no clocks or readable screens"
-    },
-    {
       "slug": "wingate-test-timer",
       "theme": "Wingate test timer: one 30-second all-out, and the clock has to match when the load goes on",
       "hook": "A repeating 30-second timer fires another sprint. The Wingate test is a single effort, and the unloaded spin-up is not the same 30 seconds as the loaded one.",
