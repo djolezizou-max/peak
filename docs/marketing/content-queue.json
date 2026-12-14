@@ -159,6 +159,118 @@
       "distinctFrom": "Closest scored neighbour is the queued exercise-timer-clock at 0.37, which is one readable countdown for whatever session you are already doing. circuit-training-timer at 0.25 builds one lap of unequal stations, a 2-minute row next to a 45-second plank, and repeats the lap. This answers the 7-minute workout only: twelve stations that are all 30 seconds, with 10 seconds to change, and why a 7:00 countdown ends before the last station. 40-20-interval-timer is a different ratio. 30-second-interval-timer is one cue every 30 seconds, with no 10-second change.",
       "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Setup mismatch from the Klika and Jordan 12 x 30/10 circuit, and from 7minchallenge.app, gointervals.com and simplified.tools on 7:50 versus 7:00.",
       "imagePrompt": "A person moving from a wall sit toward the floor in a living room, a sturdy chair against the wall, a phone lying face down on the chair, morning light, no clocks or readable screens"
+    },
+    {
+      "slug": "30-15-interval-timer",
+      "theme": "30/15 interval timer: thirty seconds on, fifteen off, repeated at one pace",
+      "hook": "Ten rounds is 7:30 if you rest after the last effort and 7:15 if you do not. Neither number is the shuttle test.",
+      "query": "30/15 interval timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback. Dedicated 30/15 timers preset 30 seconds of work and 15 of rest for about ten rounds, and they disagree on the length: ten efforts plus a rest after the last one is 7:30, and ten efforts with only nine rests is 7:15. Search Console sends 30+15, 30/15 and 30-15 to the intermittent fitness test page, which speeds up every stage.",
+      "pain_quotes": [
+        "I asked for 30 on and 15 off and got a shuttle test that gets faster every stage",
+        "One timer called ten rounds 7:15 and another called the same workout 7:30",
+        "Fifteen seconds was over before I reached the next station"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "Closest scored neighbour is best-tabata-timer at 0.25, which is 20 seconds on and 10 off for eight rounds. best-interval-timer-for-hiit at 0.22 is which app to buy for HIIT in general. This is 30 on and 15 off, repeated, at one pace. 30-15-intermittent-fitness-test-timer is the 40m shuttle that rises 0.5 km/h every stage, which is the page currently taking the 30+15 impressions. ronnestad-30-15-interval-timer is that pair thirteen times, then a few minutes off, three times. The queued 7-minute-workout-timer is twelve stations of 30/10, not this ratio.",
+      "searchEvidence": "30+15, 342 impressions, position 8.0",
+      "imagePrompt": "A person mid air-squat in a small home gym, a phone face-down on a bench behind them, afternoon light, no clocks or readable screens"
+    },
+    {
+      "slug": "barre-vs-hiit",
+      "theme": "Barre vs HIIT: holds and pulses on one clock, hard efforts and short rests on the other",
+      "hook": "A barre cardio block is a minute of big movement, then 45-second holds. A HIIT clock is 30 hard and 15 easy, over and over. They are not the same timer.",
+      "query": "barre vs hiit",
+      "evidence": "Reddit scrape MISSING. Web search fallback, older than last month. In r/Purebarre people ask whether a barre cardio class counts as their HIIT. A barre-interval class outline times a 1-minute cardio piece and a 10-second break, then 45-second strength pieces and 10-second breaks, with pulses and holds inside the strength window. Search Console already shows the HIIT-methods page for this query, and that page never mentions barre.",
+      "pain_quotes": [
+        "I was not sure one barre cardio class a week counted as HIIT, or whether I still needed a separate session",
+        "The cardio parts were a few sprint blocks, with longer barre work and small pulses between them",
+        "A 30-on, 15-off timer did not match a class built from holds"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "hiit-methods-comparison at 0.24 answers how HIIT, Tabata, sprint intervals and stepping intervals differ from each other. It does not mention barre. This answers whether a barre clock, a minute of cardio then 45-second holds and pulses, is the same setup as a HIIT work-rest timer.",
+      "searchEvidence": "barre vs hiit, 25 impressions, position 7.0",
+      "imagePrompt": "A person holding a shallow squat at a ballet barre in a bright studio, one hand on the rail, a phone lying face down on the floor, no clocks or readable screens"
+    },
+    {
+      "slug": "fitness-timer-clock",
+      "theme": "Fitness timer clock: one countdown for the whole block, which cannot run rounds of work and rest",
+      "hook": "The clock on the box counts one number down and stops. A 30/15 or an eight-round circuit needs the next round to start on its own.",
+      "query": "fitness timer clock",
+      "evidence": "Reddit scrape MISSING. Web search fallback. Gym-timer guides split a single countdown, one block that then stops, from an interval timer that loops work and rest and starts the next round itself. Keyword Planner puts this head term at high competition, so the post has to answer which of those two clocks the search is asking for.",
+      "pain_quotes": [
+        "The fitness clock counted down once and then waited for me to start it again",
+        "I needed eight rounds, and the clock only knew the total time",
+        "Between stations I wanted the next interval to begin without walking back to press start"
+      ],
+      "category": "Buying Guides",
+      "distinctFrom": "The queued exercise-timer-clock scored 0.09 against this wording. That theme is one large countdown you can read during the rep you are already doing. gym-wall-timer-vs-timer-app is whether a wall display is worth buying. This answers the product called a fitness timer clock: it is often a single countdown, and that is the wrong tool once the session is rounds of work and rest.",
+      "searchEvidence": "fitness timer clock, 320/mo, competition HIGH",
+      "imagePrompt": "A person standing in a garage gym looking toward a plain dark rectangle high on the wall, a barbell on the floor, side light, the rectangle turned so no digits show, no clocks or readable screens"
+    },
+    {
+      "slug": "peak-interval-vs-timerplus",
+      "theme": "Peak Interval vs TimerPlus: the bootcamp timer that stopped being free",
+      "hook": "It ran the class for years. Then it would not start until someone paid monthly or bought a lifetime unlock.",
+      "query": "timerplus app no longer free",
+      "evidence": "Reddit scrape MISSING (Apify trudax/reddit-scraper-lite timed out, 0 items). Web search fallback. On 29 October 2026 in r/HIIT, a person who leads a weekly workplace bootcamp found TimerPlus would not open the class without a monthly fee or a lifetime purchase. Others who had used it for years said the same, and one had already left because the timer lagged. On X, someone asked for a free interval timer that does not start charging after a few uses.",
+      "pain_quotes": [
+        "I opened the timer I had used for years and it would not start the class unless I paid",
+        "The charge showed up with no warning after a couple of weeks away",
+        "I had already dropped it because a lag threw off the round"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "Closest scored neighbour is best-free-interval-timer-apps at 0.13, the roundup of what each free tier still allows. The queued peak-interval-vs-peak-timer is a different iPhone app that the query peak timer finds. interval-timer-no-subscription is the general pattern of free tiers that run out in week two. This is one named app, TimerPlus, that had been free and then blocked the timer behind a subscription or a lifetime unlock.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Pain signal from reddit.com/r/HIIT/comments/1xir72z (29 October 2026) and an X post asking for a free interval timer that does not charge after a few uses (337 impressions).",
+      "imagePrompt": "A small group resting between stations in a workplace gym, a phone face down on a chair, water bottles on the floor, overhead light, no clocks or readable screens"
+    },
+    {
+      "slug": "e90s-timer",
+      "theme": "E90S timer: a new station every 90 seconds, and the fifth one can be a full rest",
+      "hook": "Nine minutes is six starts, not nine. A one-minute EMOM preset walks you into the wrong station.",
+      "query": "e90s timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback. A WODconnect piece writes every 90 seconds for 9 minutes as six sets: a 200m row, then max wall balls in what is left. East Dallas CrossFit posts E90S as four work stations and a fifth window that is entirely rest, repeated for several sets. A 60-second EMOM preset cannot land those starts.",
+      "pain_quotes": [
+        "I set fifteen minutes and got fifteen starts, and the workout only had ten",
+        "The rest was a whole 90-second station, not whatever was left after the row",
+        "A one-minute beep put me on the next movement while the class was still in the window"
+      ],
+      "category": "HIIT Fundamentals",
+      "distinctFrom": "Closest scored neighbour is the queued 400s-on-the-2-minute-timer at 0.26. That is a track send-off every two minutes, and the rest is whatever the 400 leaves. emom-meaning at 0.25 defines E90S and shows that a 15-minute E90S is ten repeats of 1:30. It does not say what to do when the 90 seconds rotate through different stations and one of them is a full rest. e2mom-workout fills a two-minute window with one kind of work.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Pain signal from a WODconnect 6x90s row-and-wall-ball and East Dallas CrossFit E90S station workouts.",
+      "imagePrompt": "An athlete stepping away from a rower toward a wall ball in a garage gym, the rower monitor turned away, afternoon light through a high window, no clocks or readable screens"
+    },
+    {
+      "slug": "cindy-amrap-timer",
+      "theme": "Cindy timer: a 20-minute AMRAP of 5 pull-ups, 10 push-ups and 15 squats",
+      "hook": "The clock is one 20-minute countdown. The score is rounds plus the reps of the round you did not finish, and that count is the part people lose.",
+      "query": "cindy workout timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback. CrossFit.com posts Cindy as as many rounds as possible in 20 minutes of 5 pull-ups, 10 push-ups and 15 squats, scored as rounds and reps. Timers built for it exist because the round count disappears once you are mid-set.",
+      "pain_quotes": [
+        "I finished the 20 minutes and could not say whether I was on round 14 or 15",
+        "I remembered the squats and not how many pull-ups I had left in the broken round",
+        "A beep every minute does not match a 20-minute clock with no minute structure"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "murph-workout-timer at 0.27 uses 5, 10 and 15 as a way to split the middle of Murph between two miles. Cindy is only that triplet, for 20 minutes, and the score is rounds plus reps. best-amrap-timer is how to choose a countdown with checkpoints. This is the benchmark itself: one 20:00 cap and a score you can still write down.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Setup from crossfit.com/cindy, a 20-minute AMRAP of 5 pull-ups, 10 push-ups and 15 squats.",
+      "imagePrompt": "A person at the bottom of a push-up on a rubber gym floor, a pull-up bar out of focus behind them, chalk on their hands, a phone face down near the wall, no clocks or readable screens"
+    },
+    {
+      "slug": "cooper-test-timer",
+      "theme": "Cooper test timer: run for 12 minutes, and the score is how far you got",
+      "hook": "An interval timer splits the 12 minutes into efforts. The test is one block, and the result is the distance at the final signal.",
+      "query": "cooper test timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback. Kenneth Cooper's field test is 12 minutes of running as far as possible, usually on a 400m track, and the result is the distance. Timer pages built for it are a single 12:00 clock, a halfway cue, and a way to add the last partial lap. A repeating interval timer never produces that distance.",
+      "pain_quotes": [
+        "I used a lap interval and the test wants one 12-minute block",
+        "When the signal went I did not know how far past the line I was",
+        "A beep every 30 seconds is a different workout from a run that only ends at 12:00"
+      ],
+      "category": "Specialized HIIT Training",
+      "distinctFrom": "Closest scored neighbour is the queued wingate-test-timer at 0.28. That is one 30-second all-out bike sprint, timed around when the load goes on. beep-test-timer shortens every 20m shuttle until two failures. This is twelve minutes of running on a track, and the score is metres, not a level and not a sprint time.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Protocol is Cooper's 12-minute run: one 12:00 clock, and the score is the distance at the stop.",
+      "imagePrompt": "A runner stopped on an outdoor track lane just past a white line, hands on hips, early morning light, a watch turned so the face is hidden, no clocks or readable screens"
     }
   ],
   "retired": [
