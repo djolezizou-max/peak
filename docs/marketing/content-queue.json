@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "wingate-test-timer",
-      "theme": "Wingate test timer: one 30-second all-out, and the clock has to match when the load goes on",
-      "hook": "A repeating 30-second timer fires another sprint. The Wingate test is a single effort, and the unloaded spin-up is not the same 30 seconds as the loaded one.",
-      "query": "wingate test timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Brian Mac's Wingate page starts the watch on the go command, has the athlete spin unloaded, applies the load about 3 seconds later, and ends the effort when 30 seconds from the start have elapsed. A 2021 Applied Sciences review describes the common lab version as a short countdown, then the resistance, then 30 seconds all-out against about 7.5 percent of body mass. Either version is one effort. A repeating 30-second timer starts a second sprint.",
-      "pain_quotes": [
-        "I cannot tell whether the 30 seconds started when I spun up or when the load dropped",
-        "The timer treated it as the first of eight rounds",
-        "I only need one all-out effort and then an easy spin, and the preset keeps going"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbours are the queued yo-yo-intermittent-recovery-test-timer and published beep-test-timer, both at 0.22. The yo-yo is a 20 metre out-and-back with 10 seconds to jog, repeated until two failures. The beep test shortens each 20 metre shuttle every level and never inserts a walk. This answers the Wingate test: one 30-second all-out cycling effort, timed around the moment the load goes on, then easy spinning, not another rep. gibala-sprint-interval-timer is about 30 seconds all-out and four minutes easy, four to six times. 30-second-interval-timer is a cue every 30 seconds for a whole session.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from brianmac.co.uk/want.htm and the Applied Sciences review of Wingate protocol variables (doi.org/10.3390/app11167417).",
-      "imagePrompt": "A person driving a stationary bike hard in a plain gym corner, gripping the bars, the flywheel a blur, the console turned away, overhead light, no clocks or readable screens"
-    },
-    {
       "slug": "skierg-death-by-calories-timer",
       "theme": "SkiErg death-by-calories timer: one minute on, a full minute off, one more calorie each time",
       "hook": "Death by burpees spends whatever is left of the same minute. This one gives the whole next minute back, which is why the calories can keep climbing.",
@@ -268,7 +252,7 @@
         "A beep every 30 seconds is a different workout from a run that only ends at 12:00"
       ],
       "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour is the queued wingate-test-timer at 0.28. That is one 30-second all-out bike sprint, timed around when the load goes on. beep-test-timer shortens every 20m shuttle until two failures. This is twelve minutes of running on a track, and the score is metres, not a level and not a sprint time.",
+      "distinctFrom": "Closest scored neighbour is the published wingate-test-timer at 0.28. That is one 30-second all-out bike sprint, timed around when the load goes on. beep-test-timer shortens every 20m shuttle until two failures. This is twelve minutes of running on a track, and the score is metres, not a level and not a sprint time.",
       "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Protocol is Cooper's 12-minute run: one 12:00 clock, and the score is the distance at the stop.",
       "imagePrompt": "A runner stopped on an outdoor track lane just past a white line, hands on hips, early morning light, a watch turned so the face is hidden, no clocks or readable screens"
     }
