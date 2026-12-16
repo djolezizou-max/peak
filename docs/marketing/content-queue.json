@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "skierg-death-by-calories-timer",
-      "theme": "SkiErg death-by-calories timer: one minute on, a full minute off, one more calorie each time",
-      "hook": "Death by burpees spends whatever is left of the same minute. This one gives the whole next minute back, which is why the calories can keep climbing.",
-      "query": "skierg death by calories timer",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). Concept2's Lucy Campbell workout is one minute of skiing and one full minute of rest, starting at 10 calories and adding one calorie each work minute until the calories do not fit in the minute. She notes that full rest minute is why it goes further than a traditional death-by EMOM, where the rest is only what the work minute has left.",
-      "pain_quotes": [
-        "I set an EMOM and the rest was whatever was left after the calories, not a full minute",
-        "The calorie target goes up every work minute, and I lost the count around the middle",
-        "A one-minute-on, one-minute-off timer never changes the target, so it is not death by"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbour is death-by-burpees at 0.14. That post adds one burpee each minute and the rest is whatever is left of that same minute. This answers the SkiErg version: a full minute off after each work minute, with the calorie target starting at 10 and rising by 1 until the work minute is missed. The queued pyramid-interval-timer changes the length of each rep, including a rower pyramid whose rest matches the piece just done. air-bike-interval-timer is Assault and Echo calorie sprints, not an ascending SkiErg minute.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from concept2.com's Lucy Campbell SkiErg workouts, the death-by-calories session with a full minute of rest.",
-      "imagePrompt": "An athlete on a ski erg in a garage gym, arms extended overhead at the top of a pull, the monitor turned away, a fan on the floor, side light, no clocks or readable screens"
-    },
-    {
       "slug": "400s-on-the-2-minute-timer",
       "theme": "400s on the 2:00 timer: leave every two minutes, and the rest is whatever is left",
       "hook": "A fixed rest starts when you finish, so a slow 400 buys more rest. On the 2:00 the next one leaves on time anyway.",
