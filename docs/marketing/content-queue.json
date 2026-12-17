@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "400s-on-the-2-minute-timer",
-      "theme": "400s on the 2:00 timer: leave every two minutes, and the rest is whatever is left",
-      "hook": "A fixed rest starts when you finish, so a slow 400 buys more rest. On the 2:00 the next one leaves on time anyway.",
-      "query": "400s on the 2:00",
-      "evidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). A Stack Exchange answer describes 8 x 400 on 2:00 as leaving at the two-minute mark for each rep, so a 1:45 effort leaves 15 seconds and a slower rep leaves less. A RunningAHEAD workout log writes the same shape as 400s on the 2:00. The leave time stays put. A fixed rest starts when you finish, which rewards slowing down.",
-      "pain_quotes": [
-        "I rested a fixed minute after every 400, and the slow ones got the same rest as the fast ones",
-        "I cannot count two minutes in my head once the rep is over",
-        "An EMOM is a one-minute window, and this leave time is two"
-      ],
-      "category": "Advanced HIIT Concepts",
-      "distinctFrom": "Closest scored neighbour is yasso-800s-timer at 0.21. That post makes the jog match the 800 you just ran, so a faster rep gets a shorter rest on purpose, and the rest is its own timed block. This answers 400s on the 2:00: you leave every two minutes measured from the start of the last rep, and the rest is whatever is left. swim-interval-timer is that same send-off idea in the pool, on the wrist, because a phone on the deck cannot be heard. emom-meaning is a 60-second window for a set of reps.",
-      "searchEvidence": "Reddit OAuth, xpoz, Google Search Console and Keyword Planner skipped (web search only). No impressions or keyword volume. Pain signal from fitness.stackexchange.com/questions/35843 on leaving each 400 at the 2:00 mark, and a RunningAHEAD log of 400s on the 2:00.",
-      "imagePrompt": "A runner walking the curve of an empty outdoor track after a hard lap, lane lines stretching ahead, low evening light, a watch turned so the face is hidden, no clocks or readable screens"
-    },
-    {
       "slug": "peak-interval-vs-peak-timer",
       "theme": "Peak Interval vs Peak Timer: the other iPhone app the query finds",
       "hook": "Search peak timer and a different app comes up, with a monthly plan and a lifetime unlock. It is not this one, and it is not a saved multi-phase workout.",
