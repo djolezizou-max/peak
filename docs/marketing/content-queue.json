@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "peak-interval-vs-peak-timer",
-      "theme": "Peak Interval vs Peak Timer: the other iPhone app the query finds",
-      "hook": "Search peak timer and a different app comes up, with a monthly plan and a lifetime unlock. It is not this one, and it is not a saved multi-phase workout.",
-      "query": "peak timer",
-      "evidence": "Reddit scrape MISSING (Apify trudax/reddit-scraper-lite timed out, 0 items). Web search fallback. The App Store listing for Workout Interval Timer: Peak (Joaquin Arino) sells itself as Peak Timer, with monthly, annual and lifetime premium. Search Console shows the query with no blog post attached.",
-      "pain_quotes": [
-        "I searched peak timer and the result was a different app",
-        "The one I found wants a monthly plan or a one-time unlock before it feels finished",
-        "I wanted a workout I can save and run again, and the name sent me to a single customizable countdown"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "Closest scored neighbour is peak-interval-vs-gymnext at 0.25, with the other peak-interval-vs posts (Tabata Stopwatch Pro, Gymboss, SmartWOD, Seconds Pro) just behind. Those are the same series and a different competitor each time. This one is the iPhone app whose own name is Peak Timer, which is what the query is finding. GymNext is the wall clock. Peak Timer is not.",
-      "searchEvidence": "peak timer, 21 impressions, position 5.9",
-      "imagePrompt": "A person in a gym pausing between two phones lying face down on a bench, neither screen visible, chalk on the floor, overhead light, no clocks or readable screens"
-    },
-    {
       "slug": "alarm-clock-vs-weight-bench",
       "theme": "Alarm clock vs the weight bench: one beep for one rest, and nothing after it",
       "hook": "A loud clock on the bench can end a single rest. The next set, the station change and a 30/10 circuit never get a cue, because you have to set it again.",
