@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "how-to-use-gymnext-flex-timer",
-      "theme": "How to use a GymNext Flex Timer: which mode is the workout you wrote",
-      "hook": "The review tells you whether to buy the wall clock. Once it is up, a countdown, an EMOM, a Tabata and a mixed block like 2-2-2-3 are different modes, and the presets are not the mixed one.",
-      "query": "how to use gymnext flex timer",
-      "evidence": "Reddit scrape MISSING. Web search fallback. In r/crossfit, people point at the Flex Timer for an up/down clock, AMRAP, Tabata, rounds and a custom block such as 2-2-2-3, and one long-time user could not get the screen to show the time of day once the timer stopped. The buying question is already a post.",
-      "pain_quotes": [
-        "I have the clock on the wall and I still pick the wrong mode for the workout I wrote",
-        "A block of two, two, two and three is not the Tabata preset",
-        "When the session is over I want the clock to be a clock again, and I cannot find that"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is peak-interval-vs-gymnext at 0.42. That post answers whether to buy the Flex wall clock or train on a phone and Watch, including the account prompt long-time users hit. This answers a different question: you already have the Flex, and you need the mode that matches the session — a single countdown, an EMOM, a Tabata, or a mixed interval that is none of those. gym-wall-timer-vs-timer-app is whether any wall clock is worth buying. The review query stays on the comparison page.",
-      "searchEvidence": "gymnext flex timer, 320/mo, competition HIGH",
-      "imagePrompt": "An athlete resting hands on knees in a brick gym, a plain black rectangle high on the wall with no digits, afternoon light through a high window, no clocks or readable screens"
-    },
-    {
       "slug": "exercise-timer-clock",
       "theme": "Exercise timer clock: one countdown you can read from the bench",
       "hook": "A timer that lists the exercise names answers which move. A clock answers how long is left, in one number big enough to read while you are under the bar.",
