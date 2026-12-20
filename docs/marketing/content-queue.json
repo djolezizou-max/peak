@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "alarm-clock-vs-weight-bench",
-      "theme": "Alarm clock vs the weight bench: one beep for one rest, and nothing after it",
-      "hook": "A loud clock on the bench can end a single rest. The next set, the station change and a 30/10 circuit never get a cue, because you have to set it again.",
-      "query": "alarm clock vs weight bench",
-      "evidence": "Reddit scrape MISSING. Web search fallback. Home-gym threads describe a phone already busy with music and logging, so rest is a kitchen timer or a voice assistant from the bench. Garage-timer reviews describe a magnetic box stuck to the bench that beeps about as loud as an alarm clock, and only for the one rest you typed.",
-      "pain_quotes": [
-        "My phone is playing music and logging the set, so the rest is a kitchen timer on the bench",
-        "It beeps when that rest ends, and I have to set it again for the next one",
-        "A loud beep is enough for one rest, and it has no idea the next station is different"
-      ],
-      "category": "Buying Guides",
-      "distinctFrom": "gym-wall-timer-vs-timer-app answers whether a few-hundred-dollar wall clock is worth buying. rest-timer-between-sets is rest that drifts when you do not time it at all. This answers the cheap alarm clock on the bench: it can beep once for a single rest, and it cannot run a circuit or name the next station. Search Console is already showing our comparisons page for this query.",
-      "searchEvidence": "alarm clock vs weight bench, 6 impressions, position 8.5",
-      "imagePrompt": "A person sitting on a weight bench beside a loaded barbell, a small dark box turned to the wall on the bench pad, chalk dust on the floor, no clocks or readable screens"
-    },
-    {
       "slug": "how-to-use-gymnext-flex-timer",
       "theme": "How to use a GymNext Flex Timer: which mode is the workout you wrote",
       "hook": "The review tells you whether to buy the wall clock. Once it is up, a countdown, an EMOM, a Tabata and a mixed block like 2-2-2-3 are different modes, and the presets are not the mixed one.",
