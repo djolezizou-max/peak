@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "exercise-timer-clock",
-      "theme": "Exercise timer clock: one countdown you can read from the bench",
-      "hook": "A timer that lists the exercise names answers which move. A clock answers how long is left, in one number big enough to read while you are under the bar.",
-      "query": "exercise timer clock",
-      "evidence": "Reddit scrape MISSING. Web search fallback. Gym-clock buying guides split the job: a powerlifting rest needs the time of day plus one countdown, and a circuit needs work and rest you set. A r/crossfit user wanted the timer to show the time of day whenever a workout was not running. Keyword Planner puts the head term at high competition, so the post has to answer what the clock should show.",
-      "pain_quotes": [
-        "I need one number big enough to read from the bench, not a list of exercise names",
-        "Between sets I want the time of day, and during the interval I want the countdown",
-        "The screen that names the next move does not answer how long is left"
-      ],
-      "category": "App Features",
-      "distinctFrom": "Closest scored neighbour is the queued 7-minute-workout-timer at 0.37, which is the specific twelve-station 30/10 circuit and why that clock reads 7:50. This is not that workout. interval-timer-that-shows-exercise-names answers which move is on the screen. gym-wall-timer-vs-timer-app answers whether to buy a wall display. This answers one countdown for the interval you are in, large enough to read from the bench, on whatever session you brought.",
-      "searchEvidence": "exercise timer clock, 320/mo, competition HIGH",
-      "imagePrompt": "A lifter standing up from a squat in a garage gym, looking toward the far wall, a plain dark rectangle there turned so no face shows, plates on the floor, side light, no clocks or readable screens"
-    },
-    {
       "slug": "youtube-gym-countdown-ads",
       "theme": "YouTube gym countdown vs an interval timer: the ad lands in the middle of the set",
       "hook": "A countdown video has the right work and rest until an advertisement starts while you are still in the work interval.",
