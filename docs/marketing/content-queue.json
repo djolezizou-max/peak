@@ -159,6 +159,118 @@
       "distinctFrom": "Closest scored neighbour is the published wingate-test-timer at 0.28. That is one 30-second all-out bike sprint, timed around when the load goes on. beep-test-timer shortens every 20m shuttle until two failures. This is twelve minutes of running on a track, and the score is metres, not a level and not a sprint time.",
       "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Protocol is Cooper's 12-minute run: one 12:00 clock, and the score is the distance at the stop.",
       "imagePrompt": "A runner stopped on an outdoor track lane just past a white line, hands on hips, early morning light, a watch turned so the face is hidden, no clocks or readable screens"
+    },
+    {
+      "slug": "bench-press-vs-hiit",
+      "theme": "Bench press vs HIIT: heavy sets with minutes of rest, against short hard efforts on a repeating clock",
+      "hook": "A bench session is a few hard reps and a long sit. A HIIT clock starts the next effort whether you have finished sitting or not.",
+      "query": "bench press vs hiit",
+      "evidence": "Search Console near-miss: bench press vs hiit, 62 impressions, position 6.9, currently ranking on hiit-methods-comparison, which never mentions the bench. Reddit scrape MISSING this week. Web search fallback found the query treated as strength work versus conditioning, not as two names for the same session.",
+      "pain_quotes": [
+        "I was not sure a bench day counted as my hard session, or whether I still needed intervals",
+        "The bench rest ran three minutes, and a 30-on 15-off clock did not match that",
+        "I wanted one clock for the lift and a different one for the conditioning"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "Closest scored neighbour is alarm-clock-vs-weight-bench at 0.24, which is one beep that can end one rest on the bench. hiit-methods-comparison compares HIIT, Tabata, SIT and HIIS and never mentions the bench press. hiit-for-powerlifters is how a lifter adds conditioning without losing the squat, bench and deadlift. This answers whether a bench-press session, heavy sets with minutes of rest, is the same clock as HIIT.",
+      "searchEvidence": "bench press vs hiit, 62 impressions, position 6.9",
+      "imagePrompt": "A lifter sitting on a flat bench after a set, a loaded barbell on the rack behind, chalk on the floor, afternoon gym light, no clocks or readable screens"
+    },
+    {
+      "slug": "hiit-vs-dead-hangs",
+      "theme": "HIIT vs dead hangs: short hard efforts with planned rest, against one timed grip hold",
+      "hook": "A dead hang is one hold until the grip fails. HIIT is a clock that starts the next hard effort after a planned rest.",
+      "query": "hiit vs dead hangs",
+      "evidence": "Search Console near-miss: hiit vs dead hangs, 30 impressions, position 8.9, currently ranking on hiit-methods-comparison, which never mentions a hang. Reddit scrape MISSING this week. Web search fallback treated dead hangs as a timed grip hold for strength and mobility, not as an interval session.",
+      "pain_quotes": [
+        "I hung until my grip went and called it intervals, and the clock never asked for a second hard effort",
+        "A 30-on 15-off timer did not match one long hold",
+        "I wanted to know whether the hang was the conditioning, or a separate timed drill"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "hiit-methods-comparison at 0.14 compares HIIT, Tabata, SIT and HIIS and never mentions a dead hang. hangboard-repeaters-timer is 7 seconds on and 3 off, six times, on a hangboard. This answers whether a dead hang, one timed grip hold, is HIIT, and which clock each one needs. The queued bench-press-vs-hiit is a barbell strength set, not a hang.",
+      "searchEvidence": "hiit vs dead hangs, 30 impressions, position 8.9",
+      "imagePrompt": "A person hanging from a pull-up bar in a garage gym, feet off the floor, chalk on the hands, a mat below, side light, no clocks or readable screens"
+    },
+    {
+      "slug": "cross-fit-timer",
+      "theme": "CrossFit timer: a Tabata preset is not enough once the week also has an EMOM and an AMRAP",
+      "hook": "A clock that only knows 20 seconds on and 10 off cannot start a 12-minute AMRAP or a set every minute.",
+      "query": "cross fit timer",
+      "evidence": "Keyword Planner: cross fit timer, 480/mo, competition HIGH, in lane, closest existing slug best-tabata-timer at 0.41. Reddit scrape MISSING this week. Web search fallback, older than last month: an October 2025 r/crossfit thread said most timer apps work for one format and fall apart on an EMOM or an AMRAP.",
+      "pain_quotes": [
+        "The app ran Tabata and then had no way to start a 12-minute AMRAP",
+        "I needed a set every minute, and the preset only knew work and rest",
+        "One format worked, and the next WOD asked for a different clock"
+      ],
+      "category": "Buying Guides",
+      "distinctFrom": "best-tabata-timer is 20 seconds on and 10 off for eight rounds. crossfit-wod-timer is how to run For Time, AMRAP and EMOM on your own phone when the class clock is busy. best-emom-timer is which clock to buy for every minute on the minute. This answers the search cross fit timer: a clock that has to survive Tabata, EMOM and AMRAP in the same week.",
+      "searchEvidence": "cross fit timer, 480/mo",
+      "imagePrompt": "An athlete standing in a garage gym between a rower and a pull-up rig, chalk on the hands, afternoon light, no clocks or readable screens"
+    },
+    {
+      "slug": "wod-clock",
+      "theme": "WOD clock: the gym display that counts up, counts down, and beeps every minute",
+      "hook": "A single countdown is one number. A WOD asks the display to count up for For Time, down for an AMRAP, and start a new minute on its own.",
+      "query": "wod clock",
+      "evidence": "Keyword Planner: wod clock, 301000/mo, competition LOW, lane marked check, closest existing slug exercise-timer-clock at 0.41. Treated as in-lane after checking the query: a WOD clock is the CrossFit gym display, not a generic countdown. The 301000 figure is far above every other timer term in this brief, so it is directional only. Reddit scrape MISSING this week.",
+      "pain_quotes": [
+        "The wall showed one countdown, and the WOD needed the clock to count up",
+        "An AMRAP needed the minutes left, and the display only knew a total",
+        "Every minute had to start on its own, and the clock waited for me to press it again"
+      ],
+      "category": "Buying Guides",
+      "distinctFrom": "Closest scored neighbour is crossfit-wod-timer at 0.33, which is how to run For Time, AMRAP and EMOM on your own phone when the class clock is busy with someone else's WOD. gym-wall-timer-vs-timer-app is whether a wall unit is worth buying. exercise-timer-clock is one readable countdown from the bench. The queued cross-fit-timer is which app still works when the week mixes Tabata, EMOM and AMRAP. This answers the search wod clock: what the gym display itself has to do, and why one countdown cannot run a WOD.",
+      "searchEvidence": "wod clock, 301000/mo",
+      "imagePrompt": "A garage gym with a plain dark rectangle high on the far wall, a barbell on the floor, morning light, the rectangle turned so no digits show, no clocks or readable screens"
+    },
+    {
+      "slug": "apple-watch-split-alerts-interval-timer",
+      "theme": "Apple Watch split alerts vs an interval timer: the watch talks the mile and the work cue never arrives",
+      "hook": "The pace announcement takes the speaker. The run-walk cue that should have landed at the same moment is gone.",
+      "query": "apple watch interval timer split announcements",
+      "evidence": "Reddit scrape MISSING (Apify timed out, 0 items). Web search fallback: a September 2026 r/AppleWatchFitness thread said the watch had started announcing pace mid-workout, and each announcement stopped the interval timer from sending the run or walk cue. X this week was colour only: people asking for a timer that does not charge after a few uses, which existing free-tier posts already cover.",
+      "pain_quotes": [
+        "The watch started talking my pace, and the interval cue never arrived",
+        "I could live with a mile announcement until it swallowed the run-walk change",
+        "I wanted the timer to keep cueing even when the watch spoke"
+      ],
+      "category": "App Features",
+      "distinctFrom": "Closest scored neighbour is best-apple-watch-interval-timer at 0.23, a comparison of five Watch timers. apple-watch-interval-haptics-weak is a tap you cannot feel. apple-watch-workout-app-intervals-vs-timer-app is where the stock builder runs out. This answers a Watch that speaks the mile split and, while it talks, the interval cue never arrives.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/AppleWatchFitness/comments/1w8z578 (September 2026) on pace announcements interrupting an interval timer.",
+      "imagePrompt": "A runner on a quiet road with one earbud in, a watch turned so the face is hidden, early light, no clocks or readable screens"
+    },
+    {
+      "slug": "equal-work-rest-timer",
+      "theme": "Equal work-to-rest timer: the rest has to match the round you just finished",
+      "hook": "Eight rounds of equal work and rest means the break is as long as the work, and doing that math is what you lose as the heart rate climbs.",
+      "query": "equal work to rest timer",
+      "evidence": "Reddit scrape MISSING. Web search fallback, older than last month: an August 2025 r/crossfit thread on a For Time of 8 rounds with equal work and rest. The poster could not keep the rest equal to the work once the heart rate was up, and the timer they used would not start a rest that matched the round they had just finished.",
+      "pain_quotes": [
+        "The rest was supposed to match the round, and I lost the math as soon as I was breathing hard",
+        "I finished the work and then guessed how long the break should be",
+        "A fixed 60-second rest did not match a round that took 80 seconds"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "Closest scored neighbour is the retired perfect-hiit-work-rest-ratio at 0.23, generic advice on which ratio to pick, pruned as editorial. rest-timer-between-sets is a fixed rest after a strength set. how-to-use-gymnext-flex-timer mentions Sets with Rest as one Flex mode. This answers a For Time of equal work and rest, where the break has to match the round you just finished.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/crossfit/comments/1mvtmtr (August 2025) on a For Time of equal work and rest.",
+      "imagePrompt": "An athlete standing with hands on hips after a round in a garage gym, a barbell on the floor, afternoon light, no clocks or readable screens"
+    },
+    {
+      "slug": "apple-watch-interval-transition-screen",
+      "theme": "Apple Watch interval transition screen: the next pace stays up until you tap it away",
+      "hook": "At every change the watch covers the workout with a summary for about ten seconds, and the next interval is already running.",
+      "query": "apple watch interval transition screen",
+      "evidence": "Reddit scrape MISSING. Web search fallback, older than last month: a March 2025 r/AppleWatchFitness thread said the stock interval transition screen stayed up for about ten seconds, or until a tap, at every change from a hard segment to a recovery jog. A December 2025 follow-up said the native Workout app has no setting to shorten it.",
+      "pain_quotes": [
+        "The summary sat on the watch for about ten seconds, and the next interval was already running",
+        "I had to tap the watch at every change, and a glove made the tap miss",
+        "I wanted the next pace to show for a moment and then get out of the way"
+      ],
+      "category": "App Features",
+      "distinctFrom": "best-apple-watch-interval-timer at 0.20 compares five Watch timers. apple-watch-workout-app-intervals-vs-timer-app is where the stock builder runs out. apple-watch-interval-haptics-weak is a tap you cannot feel. The queued apple-watch-split-alerts-interval-timer is a spoken mile announcement that swallows the interval cue. This answers the summary screen that stays up for about ten seconds at every interval change until you tap it.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/AppleWatchFitness/comments/1j8q1x6 (March 2025) on an interval transition screen that stays up until a tap.",
+      "imagePrompt": "A runner glancing at a wrist with the watch face turned away, winter gloves in one hand, a path at dawn, no clocks or readable screens"
     }
   ],
   "retired": [
