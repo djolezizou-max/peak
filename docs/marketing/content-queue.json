@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "youtube-gym-countdown-ads",
-      "theme": "YouTube gym countdown vs an interval timer: the ad lands in the middle of the set",
-      "hook": "A countdown video has the right work and rest until an advertisement starts while you are still in the work interval.",
-      "query": "youtube hiit timer ad",
-      "evidence": "Reddit scrape MISSING (0 items). Web search fallback, not last-month: an April 2026 r/crossfit thread on gym countdown videos. The poster could not find a YouTube timing video that did not play an ad in the middle of a set, and editing one out was more work than the session. They built a work/rest timer instead.",
-      "pain_quotes": [
-        "The countdown was right until an ad started in the middle of the work interval",
-        "Cutting the ad out of the video was more work than the workout",
-        "I wanted the same work and rest without a video that can be interrupted"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "online-interval-timer is a browser page that stalls when the tab sleeps or the screen locks. tabata-song-vs-timer is a track with the 20/10 cues baked into the music. psychology-of-countdown-timers is about how a ticking countdown changes effort. This answers a YouTube countdown that plays an advertisement in the middle of a work interval.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/crossfit/comments/1sva18a (April 2026) on countdown videos that play an ad mid-set.",
-      "imagePrompt": "A phone propped against a water bottle with the screen turned away, a person mid-burpee on a mat in a living room, afternoon light, no clocks or readable screens"
-    },
-    {
       "slug": "interval-cues-over-audiobook",
       "theme": "Interval cues over an audiobook: one line at the change, then your book",
       "hook": "A guided run talks the whole time. A beep disappears under narration. You want one short cue when the fast part starts, and the book the rest of the way.",
