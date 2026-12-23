@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "interval-cues-over-audiobook",
-      "theme": "Interval cues over an audiobook: one line at the change, then your book",
-      "hook": "A guided run talks the whole time. A beep disappears under narration. You want one short cue when the fast part starts, and the book the rest of the way.",
-      "query": "interval timer audiobook cues",
-      "evidence": "Reddit scrape MISSING. Web search fallback, not last-month: a May 2023 r/running thread, 51 points, asked for interval or fartlek cues that are not a guided run, so an audiobook can stay on. They wanted a short prompt such as two minutes fast, not a coach talking the session, and the built-in plans they found were walk-to-run rather than speed work.",
-      "pain_quotes": [
-        "Guided runs talk the whole time, and I want my own audiobook",
-        "I only need a cue that the fast part is two minutes, not a voice in my ear for the whole run",
-        "The plans I found start from walking, and I wanted speed work with a beep"
-      ],
-      "category": "App Features",
-      "distinctFrom": "Closest scored neighbour is silent-interval-timer-vibration-only, which is a session with no sound at all because someone is asleep next door. interval-timer-with-voice-coach is what those few words should say when you can hear them. interval-timer-with-music is a beep buried under a playlist. This answers a run where one short cue marks the change and an audiobook plays the rest of the time.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/running/comments/13rj720 (May 2023) on interval cues that leave an audiobook playing.",
-      "imagePrompt": "A runner on a quiet path with one earbud in, a watch turned so the face is hidden, morning light, trees along the curb, no clocks or readable screens"
-    },
-    {
       "slug": "7-minute-workout-timer",
       "theme": "7-minute workout timer: twelve stations of 30 seconds, and why the clock says 7:50",
       "hook": "A 7:00 countdown ends before the last station. Twelve 30-second efforts and eleven 10-second changes run 7 minutes 50 seconds.",
