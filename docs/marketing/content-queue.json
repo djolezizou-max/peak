@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "7-minute-workout-timer",
-      "theme": "7-minute workout timer: twelve stations of 30 seconds, and why the clock says 7:50",
-      "hook": "A 7:00 countdown ends before the last station. Twelve 30-second efforts and eleven 10-second changes run 7 minutes 50 seconds.",
-      "query": "7 minute workout timer",
-      "evidence": "Reddit scrape MISSING. Web search fallback. The 2013 ACSM Health & Fitness Journal circuit (Klika and Jordan) is 12 exercises of 30 seconds with 10 seconds to change. Timer pages in 2026 disagree on the length: twelve efforts and eleven changes are 7:50, and a timer that also rests after the last station calls it 8:00. A flat 7:00 countdown never cues the stations.",
-      "pain_quotes": [
-        "I set seven minutes and the last station never got its own cue",
-        "One timer calls it 7:50 and another adds a last rest and calls it eight",
-        "A single countdown does not tell me which of the twelve moves I am on"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is the queued exercise-timer-clock at 0.37, which is one readable countdown for whatever session you are already doing. circuit-training-timer at 0.25 builds one lap of unequal stations, a 2-minute row next to a 45-second plank, and repeats the lap. This answers the 7-minute workout only: twelve stations that are all 30 seconds, with 10 seconds to change, and why a 7:00 countdown ends before the last station. 40-20-interval-timer is a different ratio. 30-second-interval-timer is one cue every 30 seconds, with no 10-second change.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Setup mismatch from the Klika and Jordan 12 x 30/10 circuit, and from 7minchallenge.app, gointervals.com and simplified.tools on 7:50 versus 7:00.",
-      "imagePrompt": "A person moving from a wall sit toward the floor in a living room, a sturdy chair against the wall, a phone lying face down on the chair, morning light, no clocks or readable screens"
-    },
-    {
       "slug": "30-15-interval-timer",
       "theme": "30/15 interval timer: thirty seconds on, fifteen off, repeated at one pace",
       "hook": "Ten rounds is 7:30 if you rest after the last effort and 7:15 if you do not. Neither number is the shuttle test.",
