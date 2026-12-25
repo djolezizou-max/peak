@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "30-15-interval-timer",
-      "theme": "30/15 interval timer: thirty seconds on, fifteen off, repeated at one pace",
-      "hook": "Ten rounds is 7:30 if you rest after the last effort and 7:15 if you do not. Neither number is the shuttle test.",
-      "query": "30/15 interval timer",
-      "evidence": "Reddit scrape MISSING. Web search fallback. Dedicated 30/15 timers preset 30 seconds of work and 15 of rest for about ten rounds, and they disagree on the length: ten efforts plus a rest after the last one is 7:30, and ten efforts with only nine rests is 7:15. Search Console sends 30+15, 30/15 and 30-15 to the intermittent fitness test page, which speeds up every stage.",
-      "pain_quotes": [
-        "I asked for 30 on and 15 off and got a shuttle test that gets faster every stage",
-        "One timer called ten rounds 7:15 and another called the same workout 7:30",
-        "Fifteen seconds was over before I reached the next station"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "Closest scored neighbour is best-tabata-timer at 0.25, which is 20 seconds on and 10 off for eight rounds. best-interval-timer-for-hiit at 0.22 is which app to buy for HIIT in general. This is 30 on and 15 off, repeated, at one pace. 30-15-intermittent-fitness-test-timer is the 40m shuttle that rises 0.5 km/h every stage, which is the page currently taking the 30+15 impressions. ronnestad-30-15-interval-timer is that pair thirteen times, then a few minutes off, three times. The queued 7-minute-workout-timer is twelve stations of 30/10, not this ratio.",
-      "searchEvidence": "30+15, 342 impressions, position 8.0",
-      "imagePrompt": "A person mid air-squat in a small home gym, a phone face-down on a bench behind them, afternoon light, no clocks or readable screens"
-    },
-    {
       "slug": "barre-vs-hiit",
       "theme": "Barre vs HIIT: holds and pulses on one clock, hard efforts and short rests on the other",
       "hook": "A barre cardio block is a minute of big movement, then 45-second holds. A HIIT clock is 30 hard and 15 easy, over and over. They are not the same timer.",
