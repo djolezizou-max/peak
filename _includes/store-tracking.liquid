@@ -1,0 +1,68 @@
+    <!-- GA4: App Store / Google Play download clicks. Safe if gtag is blocked. -->
+    <script>
+    (function () {
+      var APP_ID = "id6741055716";
+      var PLAY_ID = "com.roli.intervals";
+
+      function storeFromHref(href) {
+        if (!href) return null;
+        try {
+          var u = new URL(href, location.href);
+          var host = u.hostname.replace(/^www\./i, "");
+          if (/(^|\.)apps\.apple\.com$/i.test(host) && u.href.indexOf(APP_ID) !== -1) return "app_store";
+          if (/(^|\.)play\.google\.com$/i.test(host) && u.href.indexOf(PLAY_ID) !== -1) return "google_play";
+          // Blog CTAs and the header button go to /get, which Vercel sends
+          // straight to a store on phones. Count that as a download click
+          // when the device maps cleanly to one store.
+          if ((u.pathname === "/get" || u.pathname === "/get/") &&
+              (u.hostname === location.hostname || u.hostname === "")) {
+            var ua = navigator.userAgent || "";
+            if (/android/i.test(ua)) return "google_play";
+            if (/iphone|ipad|ipod/i.test(ua) ||
+                (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) return "app_store";
+          }
+        } catch (e) {}
+        return null;
+      }
+
+      function ctaLocation(a) {
+        var tagged = a.getAttribute("data-cta-location");
+        if (tagged) return tagged;
+        var host = a.closest("[data-cta-location]");
+        if (host) return host.getAttribute("data-cta-location");
+        if (a.closest(".cta-box")) return "blog_cta";
+        if (a.closest(".hero")) return "hero";
+        if (a.closest(".close")) return "close";
+        if (a.closest(".page-store")) return "store_page";
+        if (a.closest("nav, .topnav, .site-top")) return "nav";
+        if (a.closest("article, .blog-content")) return "blog_body";
+        return "link";
+      }
+
+      function linkText(a) {
+        return (a.innerText || a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100);
+      }
+
+      document.addEventListener("click", function (e) {
+        try {
+          var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+          if (!a) return;
+          var store = storeFromHref(a.href);
+          if (!store) return;
+          var payload = {
+            store: store,
+            page_path: location.pathname,
+            link_url: a.href,
+            cta_location: ctaLocation(a),
+            link_text: linkText(a)
+          };
+          if (typeof gtag === "function") {
+            gtag("event", "store_download_click", payload);
+          } else {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push(["event", "store_download_click", payload]);
+          }
+        } catch (err) {}
+      }, true);
+    })();
+    </script>

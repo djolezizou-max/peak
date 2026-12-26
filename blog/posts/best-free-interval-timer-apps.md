@@ -3,7 +3,7 @@ title: "Best Free Interval Timer Apps (2026): What's Actually Free in Each"
 seoTitle: "Best Free Interval Timer Apps (2026): 9 Compared"
 description: "The best free interval timer apps for iPhone, Apple Watch and Android, and exactly what each free version gives you: ads, saved timers, Watch support, limits."
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-26"
 featured_image: "/assets/blog/ai-best-tabata-timer.png"
 image_alt: "A sweating man mid push-up on a dark gym floor, a kettlebell and an orange medicine ball beside him under orange light"
 layout: "post.liquid"
@@ -39,6 +39,14 @@ A note first: we make Peak Interval, and its free version is limited, so we have
 | Seconds | iPhone, Watch | Each timer locks after one run; $7.99 to unlock | None listed | Yes |
 | Intervals Pro | iPhone, Watch | One free timer; from $2.99/mo | None listed | Yes |
 | Peak Interval | iPhone, Watch, Android | 1 saved workout, 3 plays; Pro $2.99/mo or $29.99/yr | No | Yes |
+
+## Peak Interval pricing
+
+| Plan | What you get | Price |
+|---|---|---|
+| Free | Download on iPhone, Apple Watch and Android. No ads. Save one workout and run three sessions. | $0 |
+| Peak Pro monthly | Unlimited saved workouts and plays | $2.99 a month |
+| Peak Pro annual | Unlimited saved workouts and plays. Free one-week trial for new subscribers. | $29.99 a year |
 
 ## Completely free
 

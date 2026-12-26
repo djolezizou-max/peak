@@ -8,6 +8,28 @@ eleventyExcludeFromCollections: true
 
 The Peak Interval app provides customizable interval timing, saved workouts, heart rate integration with Apple Watch, workout import from a photo, an Instagram or TikTok post, or by speaking, AI-powered coaching, and 25+ language support. The blog covers HIIT fundamentals, workout guides, specialized training for different populations and goals, advanced concepts, and case studies — all written to help athletes apply interval training intelligently.
 
+## Features
+- Platforms: iPhone, Apple Watch, and Android.
+- Workout modes: Simple (work, rest, exercises, rounds, rest between rounds) and Advanced (each interval has its own length and exercise name).
+- Import: photo or screenshot, Instagram or TikTok follow-along with the creator's video, speak the session, or ask AI Coach.
+- Cues: voice announcements over music; the timer keeps running with the screen locked.
+- Apple Watch: opens when the workout starts, taps the wrist at every change, and shows live heart rate zones.
+- History: calendar, streaks, and Apple Health (heart rate, calories, activity type).
+- Languages: 25+. No ads.
+
+## Pricing
+US prices as listed on peakintervalapp.com. Store prices can vary by region.
+- Free: download on iPhone, Apple Watch and Android. No ads. Save one workout and run three sessions.
+- Peak Pro monthly: $2.99 a month. Unlimited saved workouts and plays.
+- Peak Pro annual: $29.99 a year. Unlimited saved workouts and plays. Free one-week trial for new subscribers.
+
+## FAQ
+- Is Peak Interval free? Yes. It is free to download on iPhone, Apple Watch and Android, with no ads. The free version lets you save one workout and run three sessions. Peak Pro unlocks unlimited saved workouts and plays for $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan.
+- Does Peak Interval work on Apple Watch and Android? Yes. There is an iPhone app with an Apple Watch companion that opens when the workout starts, taps the wrist at every change and shows live heart rate zones, and a separate Android app.
+- Can it time Tabata, EMOM and AMRAP workouts? Yes. Tabata is 20 seconds of work and 10 of rest for 8 rounds, an EMOM is one 60-second interval repeated, and an AMRAP is a single countdown. Advanced mode gives each interval its own length and exercise name.
+- Can I turn a workout photo or screenshot into a timer? Yes. Import a photo or screenshot of a workout and Peak Interval builds the timer from it. You can also speak a workout, or import an Instagram or TikTok post and follow along with the creator's video.
+- How much does Peak Pro cost? $2.99 a month or $29.99 a year. The annual plan includes a free one-week trial for new subscribers.
+
 ## App
 - [Peak Interval - HIIT Timer for iPhone, Apple Watch, and Android](https://www.peakintervalapp.com): Advanced interval training timer with photo import, Instagram and TikTok follow-along, speak-your-workout, AI Coach, heart rate zones, workout history, iCloud sync, and 25+ languages.
 - [Download on the App Store](https://apps.apple.com/us/app/peak-interval-hiit-timer/id6741055716): Install the iOS and Apple Watch app.
@@ -29,9 +51,12 @@ The Peak Interval app provides customizable interval timing, saved workouts, hea
 - [Fitness + Nutrition](https://www.peakintervalapp.com/blog/fitness-nutrition): Nutrition and recovery strategies for interval athletes.
 - [HIIT Success Stories](https://www.peakintervalapp.com/blog/hiit-success-stories): Real-world stories and case studies from HIIT practitioners.
 - [Advanced HIIT Concepts](https://www.peakintervalapp.com/blog/advanced-hiit-concepts): Deeper science and advanced applications of interval training.
+- [Buying Guides](https://www.peakintervalapp.com/blog/buying-guides): How to choose an interval timer app, including free-tier limits and pricing.
+- [Comparisons](https://www.peakintervalapp.com/blog/comparisons): Peak Interval measured against other interval timer apps, feature by feature.
+- [App Features](https://www.peakintervalapp.com/blog/app-features): How Peak Interval works in practice: import, Watch flow, cues, and saved workouts.
 
 {% assign posts = collections.posts | sort: 'data.date' | reverse %}
-{% assign categories = "HIIT Fundamentals,Workout Guides,Specialized HIIT Training,Fitness + Nutrition,HIIT Success Stories,Advanced HIIT Concepts,App Features" | split: "," %}
+{% assign categories = "HIIT Fundamentals,Workout Guides,Specialized HIIT Training,Fitness + Nutrition,HIIT Success Stories,Advanced HIIT Concepts,App Features,Buying Guides,Comparisons" | split: "," %}
 {% for category in categories %}
 ## {{ category }} Posts
 {% for post in posts %}{% if post.data.category == category %}- [{{ post.data.title }}](https://www.peakintervalapp.com{{ post.url | stripTrailingSlash }}): {{ post.data.description }}

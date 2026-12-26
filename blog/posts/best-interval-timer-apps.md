@@ -3,7 +3,7 @@ title: "Best Interval Timer Apps in 2026: 7 Options Compared, Including Ours"
 seoTitle: "Best Interval Timer Apps (2026): 7 Compared"
 description: "Seconds Pro, SmartWOD, Intervals Pro, Box Timer, GymNext, Gymboss and Peak Interval compared on price, Apple Watch and Android support, and who each one suits."
 date: "2026-12-04"
-updated: "2026-12-11"
+updated: "2026-12-26"
 featured_image: "/assets/blog/ai-best-interval-timer-for-hiit.png"
 image_alt: "Well-designed interval timer interface for HIIT workouts"
 layout: "post.liquid"
@@ -17,7 +17,7 @@ faq:
   - q: "Which interval timer app works best on Apple Watch?"
     a: "Seconds Pro, SmartWOD, Intervals Pro and Peak Interval all have Apple Watch apps. Intervals Pro and Peak Interval both run workouts on the Watch without the phone. Peak Interval taps your wrist with a distinct haptic at every phase change and shows live heart rate zones."
   - q: "Which interval timer app has no subscription?"
-    a: "Seconds Pro costs $7.99 once with nothing else to unlock. Box Timer is free with no purchases. SmartWOD and Intervals Pro offer lifetime purchases alongside subscriptions. Peak Interval is subscription only, monthly or annual, with a free one-week trial on the annual plan."
+    a: "Seconds Pro costs $7.99 once with nothing else to unlock. Box Timer is free with no purchases. SmartWOD and Intervals Pro offer lifetime purchases alongside subscriptions. Peak Interval is subscription only: Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan."
   - q: "Who makes Peak Interval?"
     a: "We do. This guide is published by the team behind Peak Interval, so we have tried to be specific about where other apps are the better pick."
 ---
@@ -37,6 +37,14 @@ A note before the list: we make Peak Interval. We have included it because leavi
 | GymNext Flex Timer | Gyms with a Flex wall clock | Free; Pro $8.99/mo or $79.99/yr | Yes | Yes |
 | Gymboss | A clip-on timer with no phone | Hardware, sold separately | n/a | n/a |
 | Peak Interval | Importing workouts and running them from your wrist | Free; Pro $2.99/mo or $29.99/yr (1-week free trial on yearly) | Yes, standalone | Yes |
+
+## Peak Interval pricing
+
+| Plan | What you get | Price |
+|---|---|---|
+| Free | Download on iPhone, Apple Watch and Android. Save one workout and run three sessions. | $0 |
+| Peak Pro monthly | Unlimited saved workouts and plays | $2.99 a month |
+| Peak Pro annual | Unlimited saved workouts and plays. Free one-week trial for new subscribers. | $29.99 a year |
 
 ## Seconds Pro: the pay-once power tool
 
