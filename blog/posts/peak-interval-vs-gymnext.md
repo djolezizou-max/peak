@@ -8,11 +8,29 @@ image_alt: "An athlete resting hands on knees over a loaded barbell in a sunlit 
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
+updated: "2026-12-26"
+faq:
+  - q: "Is Peak Interval or GymNext better?"
+    a: "GymNext is better if you own or plan to buy a Flex LED wall clock, or you coach a class that needs one clock everyone can read. Peak Interval is better if you train alone, have no wall clock, and want a saved multi-phase workout on iPhone, Apple Watch or Android."
+  - q: "How much does GymNext cost compared with Peak Interval?"
+    a: "The GymNext app is free to download, with Pro at $8.99 a month or $79.99 a year, and the Flex display is extra hardware. Peak Interval is free to download (one saved workout, three plays). Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan. There is no hardware to buy."
+  - q: "Does Peak Interval replace a gym wall clock?"
+    a: "No. Peak Interval is a phone and Apple Watch timer for one person. If several people need to read the same clock, a wall unit such as the GymNext Flex is the right tool."
 ---
 
 If you have trained in a CrossFit box, you have probably seen a GymNext Flex Timer: the big LED clock on the wall, started from a coach's phone. The GymNext app is how that clock gets programmed, and it also runs as a standalone timer on your own phone, which is how a lot of people who never owned the hardware ended up using it for years.
 
 That history explains both what GymNext does very well and why some long-time users have soured on it. One user of eight years on r/crossfit described opening the app to an intro video and a sign-in prompt where there used to be none, and finding that switching the video off led to a subscription screen. So the real question is not which timer has more modes. It is whether you want a timer app or the remote control for a wall unit.
+
+## Side by side
+
+| | GymNext Flex Timer | Peak Interval |
+|---|---|---|
+| Built for | A wall clock and a class that needs one display | Solo training on a phone or Apple Watch |
+| Hardware | Flex LED display, sold separately | None |
+| Apple Watch | Yes | Yes, runs without the phone |
+| Android | Yes | Yes |
+| Price | App free; Pro $8.99/mo or $79.99/yr; Flex hardware extra | Free (1 saved workout, 3 plays); Pro $2.99/mo or $29.99/yr |
 
 ## What GymNext is built around
 

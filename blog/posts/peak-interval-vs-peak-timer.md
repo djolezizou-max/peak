@@ -8,11 +8,29 @@ image_alt: "A man in a black tank and grey shorts rests his hands on his knees i
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
+updated: "2026-12-26"
+faq:
+  - q: "Is Peak Timer the same app as Peak Interval?"
+    a: "No. Peak Timer is Workout Interval Timer: Peak, by Joaquin Arino. Peak Interval is Interval Timer HIIT Workout, by Roli LLC. The names sit next to each other in search. The store pages do not."
+  - q: "Which app has Apple Watch and Android?"
+    a: "Peak Interval lists iPhone, iPad and Apple Watch, and the site also links an Android app on Google Play. The Peak Timer listing says only for iPhone and does not list Apple Watch."
+  - q: "How much does Peak Interval cost?"
+    a: "This site says Peak Interval is free to download, and that Peak Pro unlocks unlimited saved workouts and plays, monthly or annual. The US App Store listing checked on 18 December 2026 showed monthly subscriptions at $1.99 and at $2.99, a yearly subscription at $29.99, and a one-time purchase at $19.99. The price in the app is the one to use."
 ---
 
 You searched peak timer and the result was a different app. The listing is [Workout Interval Timer: Peak](https://apps.apple.com/us/app/workout-interval-timer-peak/id6738699642), by Joaquin Arino. The description calls it Peak Timer, and the [developer's site](https://ajoaquin-dev.github.io/peaktimer/index.html) is titled Peak Timer too.
 
 We make Peak Interval, and it is not that app. On the US App Store it is [Interval Timer HIIT Workout](https://apps.apple.com/us/app/interval-timer-hiit-workout/id6741055716), by Roli LLC. The names sit next to each other in search. The store pages do not. The prices and features below are what those two US listings, and peakintervalapp.com, showed on 18 December 2026.
+
+## Side by side
+
+| | Peak Timer | Peak Interval |
+|---|---|---|
+| Developer | Joaquin Arino | Roli LLC |
+| Devices on the listing | iPhone | iPhone, iPad, Apple Watch; Android on Google Play |
+| Apple Watch | Not listed | Yes |
+| Import a photo, post or spoken workout | Not listed | Yes |
+| Price on 18 December 2026 | $1.99/mo, $9.90/yr or $29.99 lifetime | Site: free download, Peak Pro monthly or annual. Listing: $1.99 or $2.99/mo, $29.99/yr, $19.99 one-time |
 
 ## What the Peak Timer listing says
 

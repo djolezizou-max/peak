@@ -19,7 +19,7 @@ faq:
   - q: "Does it work with Instagram carousels and TikTok photo posts?"
     a: "Yes. Instagram posts, Reels, TV links and carousels work, and so do TikTok videos and photo posts. The workout is read from the images and caption either way; the creator's video clips during the timer come from video posts. YouTube links do not work."
   - q: "Is importing Instagram and TikTok workouts free?"
-    a: "Peak Interval is free to download on iPhone and Android. The free plan includes 2 follow-along imports and 1 saved workout. Peak Pro unlocks unlimited imports, saved workouts and plays."
+    a: "Peak Interval is free to download on iPhone and Android. The free plan includes 2 follow-along imports and 1 saved workout. Peak Pro unlocks unlimited imports, saved workouts and plays, for $2.99 a month or $29.99 a year."
 ---
 
 **To save an Instagram or TikTok workout as something you can actually do, share the post to Peak Interval or paste its link.** The app reads the caption, on-screen text and video, builds the rounds, work and rest, and plays a short clip of the creator's own video for each move while the timer runs. Saving the post in Instagram only keeps the video. This keeps the workout.
