@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "barre-vs-hiit",
-      "theme": "Barre vs HIIT: holds and pulses on one clock, hard efforts and short rests on the other",
-      "hook": "A barre cardio block is a minute of big movement, then 45-second holds. A HIIT clock is 30 hard and 15 easy, over and over. They are not the same timer.",
-      "query": "barre vs hiit",
-      "evidence": "Reddit scrape MISSING. Web search fallback, older than last month. In r/Purebarre people ask whether a barre cardio class counts as their HIIT. A barre-interval class outline times a 1-minute cardio piece and a 10-second break, then 45-second strength pieces and 10-second breaks, with pulses and holds inside the strength window. Search Console already shows the HIIT-methods page for this query, and that page never mentions barre.",
-      "pain_quotes": [
-        "I was not sure one barre cardio class a week counted as HIIT, or whether I still needed a separate session",
-        "The cardio parts were a few sprint blocks, with longer barre work and small pulses between them",
-        "A 30-on, 15-off timer did not match a class built from holds"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "hiit-methods-comparison at 0.24 answers how HIIT, Tabata, sprint intervals and stepping intervals differ from each other. It does not mention barre. This answers whether a barre clock, a minute of cardio then 45-second holds and pulses, is the same setup as a HIIT work-rest timer.",
-      "searchEvidence": "barre vs hiit, 25 impressions, position 7.0",
-      "imagePrompt": "A person holding a shallow squat at a ballet barre in a bright studio, one hand on the rail, a phone lying face down on the floor, no clocks or readable screens"
-    },
-    {
       "slug": "fitness-timer-clock",
       "theme": "Fitness timer clock: one countdown for the whole block, which cannot run rounds of work and rest",
       "hook": "The clock on the box counts one number down and stops. A 30/15 or an eight-round circuit needs the next round to start on its own.",
