@@ -8,7 +8,7 @@ image_alt: "A woman in a black tank top holding a squat on a blue mat in a sunli
 layout: "post.liquid"
 tags: "posts"
 category: "App Features"
-updated: "2026-12-03"
+updated: "2026-12-27"
 faq:
   - q: "How do I save workouts from Instagram?"
     a: "Tapping the bookmark on a post saves it to your Instagram Saved folder or a Collection, which keeps the post but not a workout you can run. To turn it into a timer, tap Share on the post and choose Peak Intervals, or copy the link and paste it into Import in Peak Interval. The app reads the caption, on-screen text and video and saves the workout with its rounds, work and rest."

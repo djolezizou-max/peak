@@ -8,12 +8,12 @@ image_alt: "An athlete resting hands on knees over a loaded barbell in a sunlit 
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
-updated: "2026-12-26"
+updated: "2026-12-27"
 faq:
   - q: "Is Peak Interval or GymNext better?"
     a: "GymNext is better if you own or plan to buy a Flex LED wall clock, or you coach a class that needs one clock everyone can read. Peak Interval is better if you train alone, have no wall clock, and want a saved multi-phase workout on iPhone, Apple Watch or Android."
   - q: "How much does GymNext cost compared with Peak Interval?"
-    a: "The GymNext app is free to download, with Pro at $8.99 a month or $79.99 a year, and the Flex display is extra hardware. Peak Interval is free to download (one saved workout, three plays). Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan. There is no hardware to buy."
+    a: "The GymNext app is free to download, with Pro at $8.99 a month or $79.99 a year, and the Flex display is extra hardware. Peak Interval is free to download (one saved workout, three plays). Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan for new subscribers. There is no hardware to buy."
   - q: "Does Peak Interval replace a gym wall clock?"
     a: "No. Peak Interval is a phone and Apple Watch timer for one person. If several people need to read the same clock, a wall unit such as the GymNext Flex is the right tool."
 ---
@@ -46,7 +46,7 @@ Peak Interval has no hardware to sell, so the whole product is the workout on yo
 
 The design bet is that, for one person training alone, the cues matter more than the digits. Each phase gets its own audio and haptic cue, so you hear and feel the change from work to rest without looking up. That covers the same problem the wall clock solves, from a device you already own, and it comes with you to the hotel gym or the track.
 
-Pricing is the other difference. Peak Interval is free to download, and Peak Pro is a monthly or annual subscription, with a free one-week trial on the annual plan. There is no hardware to buy on top.
+Pricing is the other difference. Peak Interval is free to download, and Peak Pro is a monthly or annual subscription, with a free one-week trial on the annual plan for new subscribers. There is no hardware to buy on top.
 
 ## Where each one wins
 

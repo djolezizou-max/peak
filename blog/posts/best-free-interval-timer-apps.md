@@ -3,7 +3,7 @@ title: "Best Free Interval Timer Apps (2026): What's Actually Free in Each"
 seoTitle: "Best Free Interval Timer Apps (2026): 9 Compared"
 description: "The best free interval timer apps for iPhone, Apple Watch and Android, and exactly what each free version gives you: ads, saved timers, Watch support, limits."
 date: "2026-12-11"
-updated: "2026-12-26"
+updated: "2026-12-27"
 featured_image: "/assets/blog/ai-best-tabata-timer.png"
 image_alt: "A sweating man mid push-up on a dark gym floor, a kettlebell and an orange medicine ball beside him under orange light"
 layout: "post.liquid"
@@ -17,7 +17,7 @@ faq:
   - q: "Is there a free interval timer for Apple Watch?"
     a: "Apple's own Workout app lets you build custom interval workouts on the Watch for free. Most third-party timers, including Seconds, SmartWOD, Intervals Pro and Peak Interval, have Apple Watch apps but put saved workouts or extra features behind a paid tier."
   - q: "Is Peak Interval free?"
-    a: "Peak Interval is free to download, with no ads. The free version lets you save one workout and run three sessions. Peak Pro unlocks unlimited saved workouts and plays for $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan."
+    a: "Peak Interval is free to download, with no ads. The free version lets you save one workout and run three sessions. Peak Pro unlocks unlimited saved workouts and plays for $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan for new subscribers."
   - q: "Is the Seconds interval timer app free?"
     a: "The Seconds app is free to download, but each timer locks after one run until you buy the $7.99 Advanced Version. Seconds Pro is the same app for $7.99 up front."
 ---
@@ -88,7 +88,7 @@ Free with one timer; the rest needs a subscription from $2.99 a month or $69.99 
 
 ### Peak Interval
 
-Peak Interval is our app, on iPhone, Apple Watch and Android, with no ads. The free version lets you save one workout and run three sessions, which is enough to see whether it fits. What it does that the free apps above don't is build the timer for you: [import a screenshot](/blog/posts/import-workout-from-screenshot), [share an Instagram or TikTok workout](/blog/posts/import-instagram-tiktok-workout) or [say it out loud](/blog/posts/speak-your-workout). Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on yearly.
+Peak Interval is our app, on iPhone, Apple Watch and Android, with no ads. The free version lets you save one workout and run three sessions, which is enough to see whether it fits. What it does that the free apps above don't is build the timer for you: [import a screenshot](/blog/posts/import-workout-from-screenshot), [share an Instagram or TikTok workout](/blog/posts/import-instagram-tiktok-workout) or [say it out loud](/blog/posts/speak-your-workout). Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on yearly for new subscribers.
 
 If you only ever run the same Tabata and want to pay nothing, use Box Timer or Hiitmi instead.
 

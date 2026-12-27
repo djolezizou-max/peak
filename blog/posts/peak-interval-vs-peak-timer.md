@@ -8,14 +8,14 @@ image_alt: "A man in a black tank and grey shorts rests his hands on his knees i
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
-updated: "2026-12-26"
+updated: "2026-12-27"
 faq:
   - q: "Is Peak Timer the same app as Peak Interval?"
     a: "No. Peak Timer is Workout Interval Timer: Peak, by Joaquin Arino. Peak Interval is Interval Timer HIIT Workout, by Roli LLC. The names sit next to each other in search. The store pages do not."
   - q: "Which app has Apple Watch and Android?"
     a: "Peak Interval lists iPhone, iPad and Apple Watch, and the site also links an Android app on Google Play. The Peak Timer listing says only for iPhone and does not list Apple Watch."
   - q: "How much does Peak Interval cost?"
-    a: "This site says Peak Interval is free to download, and that Peak Pro unlocks unlimited saved workouts and plays, monthly or annual. The US App Store listing checked on 18 December 2026 showed monthly subscriptions at $1.99 and at $2.99, a yearly subscription at $29.99, and a one-time purchase at $19.99. The price in the app is the one to use."
+    a: "This site says Peak Interval is free to download, and that Peak Pro unlocks unlimited saved workouts and plays, monthly or annual. The US App Store listing checked on 18 December 2026 showed monthly subscriptions at $1.99 and at $2.99, a yearly subscription at $29.99, and a one-time purchase at $19.99. The $1.99 plan and the one-time purchase are older options the app no longer offers."
 ---
 
 You searched peak timer and the result was a different app. The listing is [Workout Interval Timer: Peak](https://apps.apple.com/us/app/workout-interval-timer-peak/id6738699642), by Joaquin Arino. The description calls it Peak Timer, and the [developer's site](https://ajoaquin-dev.github.io/peaktimer/index.html) is titled Peak Timer too.
@@ -46,7 +46,7 @@ Peak Interval's store page lists iPhone, iPad and Apple Watch. The site also lin
 
 The listing describes custom work and rest, exercise names on the screen, voice cues while your music keeps playing, a timer that continues with the screen locked, Apple Health, and an Apple Watch that joins the workout, taps at each change, and shows heart rate zones. On the site, simple mode is five numbers: work, rest, exercises, rounds, and rest between rounds. Advanced mode gives each exercise its own work and rest. You can [photograph a whiteboard](/blog/posts/import-workout-from-screenshot), [share an Instagram or TikTok workout](/blog/posts/import-instagram-tiktok-workout), [say the session out loud](/blog/posts/speak-your-workout), or ask the app to write one.
 
-The same US listing shows monthly subscriptions at $1.99 and at $2.99, a yearly subscription at $29.99, and a one-time purchase at $19.99. The site says the download is free, and that Peak Pro unlocks unlimited saved workouts and plays, monthly or annual. The terms also say there is a one-time purchase, and a free trial for new subscribers. They do not say which of the two monthly prices the paywall leads with, so the price in the app is the one to use.
+The same US listing shows monthly subscriptions at $1.99 and at $2.99, a yearly subscription at $29.99, and a one-time purchase at $19.99. The site says the download is free, and that Peak Pro unlocks unlimited saved workouts and plays, monthly or annual. The free trial is for new subscribers, on the annual plan. The $1.99 plan and the one-time purchase are older options that the app no longer offers, and its monthly price is $2.99.
 
 ## Which listing you meant
 

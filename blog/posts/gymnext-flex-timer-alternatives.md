@@ -3,7 +3,7 @@ title: "GymNext Flex Timer Alternatives (2026): Wall Clocks and Apps Compared"
 seoTitle: "GymNext Flex Timer Alternatives (2026)"
 description: "GymNext Flex Timer alternatives: the Rogue Echo wall timer, SmartWOD, Box Timer, Seconds Pro and Peak Interval, for gyms with a wall clock and people without."
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-27"
 featured_image: "/assets/blog/peak-interval-vs-gymnext.png"
 image_alt: "An athlete resting hands on knees over a loaded barbell in a sunlit brick-walled gym, a blank black box mounted high on the wall behind him"
 layout: "post.liquid"
@@ -44,7 +44,7 @@ If a Flex is already on your wall, there is little reason to switch.
 | Rogue Echo Gym Timer 2.0 | A second brand of wall clock | Hardware; check Rogue | Yes, 5" digits | n/a | n/a |
 | SmartWOD Timer | CrossFit formats on a phone or TV | Free with ads; Premium from $2.99/mo | Chromecast to a TV | Yes | Yes |
 | Box Timer | A free WOD clock on iPhone | Free, no purchases | Phone or iPad | No | None found |
-| Seconds Pro | Deep custom timers, pay once | $7.99 once | Phone or iPad | Yes | Seconds (free version) |
+| Seconds Pro | Deep custom timers, pay once | $7.99 once | Phone or iPad | Yes | Yes |
 | Peak Interval | Solo multi-phase workouts on your wrist | Free (1 saved workout, 3 plays); Pro $2.99/mo or $29.99/yr | Phone | Yes, standalone | Yes |
 
 ## Rogue Echo Gym Timer 2.0: the other wall clock
@@ -75,7 +75,7 @@ Seconds Pro has compound timers, music per interval and standalone Apple Watch t
 
 Peak Interval is our app, on iPhone, Apple Watch and Android. You build a session from phases (prep, work, rest, cooldown), nest repeated rounds, and name every move, or [import it from a screenshot](/blog/posts/import-workout-from-screenshot), an [Instagram or TikTok post](/blog/posts/import-instagram-tiktok-workout) or your [voice](/blog/posts/speak-your-workout). On the Watch it runs without the phone, taps your wrist at every phase change and shows live heart rate, so you don't need to see a clock across the room.
 
-It does not drive a wall display, so for a class it is the wrong tool. It is free to download, with Peak Pro at $2.99 a month or $29.99 a year (one-week free trial on yearly).
+It does not drive a wall display, so for a class it is the wrong tool. It is free to download, with Peak Pro at $2.99 a month or $29.99 a year (one-week free trial on yearly for new subscribers).
 
 **Pick it if** you train alone and were using GymNext only as a phone timer. Head-to-head: [Peak Interval vs GymNext](/blog/posts/peak-interval-vs-gymnext).
 

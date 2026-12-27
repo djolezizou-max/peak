@@ -3,7 +3,7 @@ title: "Intervals Pro Alternatives (2026): 5 Options, Including Ours"
 seoTitle: "Intervals Pro Alternatives (2026): 5 Compared"
 description: "Intervals Pro alternatives: Seconds Pro, SmartWOD Timer, Box Timer, Apple's Workout app and Peak Interval compared on price, Apple Watch and Android support."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-27"
 featured_image: "/assets/blog/ai-seconds-pro-alternatives.png"
 image_alt: "Man on a gym bench wearing an Apple Watch, thinking it over, with a phone and a second watch beside him"
 layout: "post.liquid"
@@ -13,7 +13,7 @@ faq:
   - q: "What is the best alternative to Intervals Pro?"
     a: "It depends on why you're leaving. Seconds Pro is the best alternative if you want to pay once. SmartWOD Timer suits CrossFit-style workouts. Box Timer is free with no purchases. Apple's own Workout app on the Watch does custom intervals for free. Peak Interval is the alternative if you want Android support or want to import workouts from screenshots, Instagram or TikTok instead of building them by hand."
   - q: "Is there an Intervals Pro for Android?"
-    a: "We found no Android version of Intervals Pro. Peak Interval, SmartWOD Timer and the free Seconds app all have Android versions."
+    a: "We found no Android version of Intervals Pro. Peak Interval, SmartWOD Timer, Seconds and Seconds Pro all have Android versions."
   - q: "Is there a free alternative to Intervals Pro?"
     a: "Box Timer is free with no in-app purchases, but it has no Apple Watch app. Apple's Workout app on Apple Watch lets you build custom interval workouts for free."
   - q: "Which alternative is best for running intervals?"
@@ -41,7 +41,7 @@ If you run intervals by distance, there is a good chance you should stay.
 
 | App | Best for | Price | Apple Watch | Android |
 |---|---|---|---|---|
-| Seconds Pro | Deep custom timers, pay once | $7.99 once | Yes | Seconds (free version) |
+| Seconds Pro | Deep custom timers, pay once | $7.99 once | Yes | Yes |
 | SmartWOD Timer | CrossFit: AMRAP, EMOM, For Time | Free; Premium from $2.99/mo | Yes | Yes |
 | Box Timer | A free WOD clock, no upsell | Free, no purchases | No | None found |
 | Apple Workout app | Free custom intervals on the Watch | Free, built in | Yes | No |
@@ -75,7 +75,7 @@ On Apple Watch, the built-in Workout app lets you build a custom workout with wo
 
 Peak Interval is our app, on iPhone, Apple Watch and Android. Instead of building each interval by hand, you can [import a screenshot or photo](/blog/posts/import-workout-from-screenshot), [share an Instagram or TikTok workout](/blog/posts/import-instagram-tiktok-workout) or [say it out loud](/blog/posts/speak-your-workout), and Peak builds the timer. From a Reel or TikTok it also loops a clip of each move above the countdown, so you can follow along. You can still build by hand, with nested rounds and a name for every phase.
 
-On Apple Watch it runs on the Watch itself, with a tap on the wrist at every phase change and live heart rate. It times intervals; it does not measure distance or upload to Strava, so runners who rely on those should stay with Intervals Pro. It is free to download, with Peak Pro at $2.99 a month or $29.99 a year (one-week free trial on yearly).
+On Apple Watch it runs on the Watch itself, with a tap on the wrist at every phase change and live heart rate. It times intervals; it does not measure distance or upload to Strava, so runners who rely on those should stay with Intervals Pro. It is free to download, with Peak Pro at $2.99 a month or $29.99 a year (one-week free trial on yearly for new subscribers).
 
 **Pick it if** you need Android, or your workouts come from social posts, screenshots or a coach's message.
 

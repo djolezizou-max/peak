@@ -3,7 +3,7 @@ title: "Apps That Turn Instagram and TikTok Workouts Into Timers (2026): 8 Compa
 seoTitle: "Instagram & TikTok Workout to Timer Apps (2026)"
 description: "8 apps that turn a saved Instagram Reel, TikTok or workout screenshot into a timer or plan, compared on video import, demo clips, Apple Watch and Android."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-27"
 featured_image: "/assets/blog/import-instagram-tiktok-workout.jpg"
 image_alt: "A saved Instagram workout turned into an interval timer on a phone"
 layout: "post.liquid"
@@ -52,7 +52,7 @@ If the Reel you saved is a timed circuit, a log-first app makes you do the timin
 
 Peak Interval is our app, on iPhone, Apple Watch and Android. Share an Instagram or TikTok workout to Peak and it reads the post, times every move, and cuts a short clip from the creator's video for each exercise. When you run it, that clip loops above the countdown, and rest shows what's next. If it picked the wrong part of the video, you can choose another. You can also import a [screenshot or photo](/blog/posts/import-workout-from-screenshot) or [say the workout out loud](/blog/posts/speak-your-workout), and every import opens as an editable workout first.
 
-On Apple Watch the workout runs on the Watch itself, with a tap on the wrist at every phase change and live heart rate. It is rated 4.8 from about 360 ratings. It is free to download, and the free version lets you save one workout and run three sessions. Peak Pro is $2.99 a month or $29.99 a year, with a one-week free trial on the yearly plan.
+On Apple Watch the workout runs on the Watch itself, with a tap on the wrist at every phase change and live heart rate. It is rated 4.8 from about 360 ratings. It is free to download, and the free version lets you save one workout and run three sessions. Peak Pro is $2.99 a month or $29.99 a year, with a one-week free trial on the yearly plan for new subscribers.
 
 **Pick it if** your saved workouts are timed circuits and you want to follow the creator without going back to the Reel. More on how it works in [Follow-Along Workouts](/blog/posts/follow-along-workouts).
 

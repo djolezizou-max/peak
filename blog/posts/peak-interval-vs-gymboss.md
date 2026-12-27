@@ -8,14 +8,14 @@ image_alt: "A small plain black device clipped to the waistband of navy running 
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
-updated: "2026-12-26"
+updated: "2026-12-27"
 faq:
   - q: "Is a Gymboss or Peak Interval better?"
     a: "Keep a Gymboss if your training is the same two intervals every time and you want a clip-on timer that lasts months on one AAA battery. Pick Peak Interval if your sessions have named exercises, more than two kinds of interval, or rest that changes between rounds, and you already train with an iPhone or Apple Watch."
   - q: "Does Peak Interval buzz like a Gymboss?"
     a: "Yes, on Apple Watch. Peak Interval taps your wrist at every phase change and shows the phase name and time left. A Gymboss buzzes on your hip and does not need a phone or a watch."
   - q: "How much does Peak Interval cost?"
-    a: "Peak Interval is free to download on iPhone, Apple Watch and Android. The free version lets you save one workout and run three sessions. Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan. A Gymboss is hardware, sold separately."
+    a: "Peak Interval is free to download on iPhone, Apple Watch and Android. The free version lets you save one workout and run three sessions. Peak Pro is $2.99 a month or $29.99 a year, with a free one-week trial on the annual plan for new subscribers. A Gymboss is hardware, sold separately."
 ---
 
 The Gymboss is the timer a lot of people started with: a small box clipped to your waistband that beeps and vibrates when an interval ends. It does not need your phone, it runs on one AAA battery, and you never wonder if a notification will stop it halfway through a round.
