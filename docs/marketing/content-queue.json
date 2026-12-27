@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "fitness-timer-clock",
-      "theme": "Fitness timer clock: one countdown for the whole block, which cannot run rounds of work and rest",
-      "hook": "The clock on the box counts one number down and stops. A 30/15 or an eight-round circuit needs the next round to start on its own.",
-      "query": "fitness timer clock",
-      "evidence": "Reddit scrape MISSING. Web search fallback. Gym-timer guides split a single countdown, one block that then stops, from an interval timer that loops work and rest and starts the next round itself. Keyword Planner puts this head term at high competition, so the post has to answer which of those two clocks the search is asking for.",
-      "pain_quotes": [
-        "The fitness clock counted down once and then waited for me to start it again",
-        "I needed eight rounds, and the clock only knew the total time",
-        "Between stations I wanted the next interval to begin without walking back to press start"
-      ],
-      "category": "Buying Guides",
-      "distinctFrom": "The queued exercise-timer-clock scored 0.09 against this wording. That theme is one large countdown you can read during the rep you are already doing. gym-wall-timer-vs-timer-app is whether a wall display is worth buying. This answers the product called a fitness timer clock: it is often a single countdown, and that is the wrong tool once the session is rounds of work and rest.",
-      "searchEvidence": "fitness timer clock, 320/mo, competition HIGH",
-      "imagePrompt": "A person standing in a garage gym looking toward a plain dark rectangle high on the wall, a barbell on the floor, side light, the rectangle turned so no digits show, no clocks or readable screens"
-    },
-    {
       "slug": "peak-interval-vs-timerplus",
       "theme": "Peak Interval vs TimerPlus: the bootcamp timer that stopped being free",
       "hook": "It ran the class for years. Then it would not start until someone paid monthly or bought a lifetime unlock.",
