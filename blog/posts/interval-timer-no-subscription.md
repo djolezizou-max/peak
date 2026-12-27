@@ -37,7 +37,7 @@ There are really three pricing models, and each suits a different person.
 
 ## How to check before you install
 
-The App Store and Google Play listings both show an "In-App Purchases" section. Open it before installing. A list with only monthly and yearly prices tells you there is no way to pay once. A "Lifetime" or "Unlock" entry tells you there is.
+The App Store and Google Play listings both show an "In-App Purchases" section. Open it before installing. A list with only monthly and yearly prices tells you there is no way to pay once. A "Lifetime" or "Unlock" entry suggests there is, but old options can stay on the list, so confirm the price inside the app.
 
 Then read the screenshots for words like "Pro", "Premium" or a small lock icon. Developers almost always show the paid features in the screenshots, which makes the screenshots a reliable map of what the free tier does not include.
 
