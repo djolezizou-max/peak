@@ -3,6 +3,7 @@ title: "Interval Timers Without a Subscription: What the Free Tiers Actually Tak
 seoTitle: "Interval Timer Without a Subscription: Free Tier Limits"
 description: "Most interval timers are free to install and charge monthly for what you need by week two. How to spot the limits before you hit them, and when to pay once."
 date: "2026-10-07"
+updated: "2026-12-27"
 featured_image: "/assets/blog/interval-timer-no-subscription.png"
 image_alt: "A phone lying face down on a worn wooden gym bench beside a blue water bottle and a coiled skipping rope in soft window light"
 layout: "post.liquid"
@@ -44,7 +45,7 @@ Finally, build your real week in the first session — every workout you actuall
 
 ## Where Peak Interval sits
 
-Peak Interval is free to download, and Peak Pro is a subscription, monthly or annual, with a free one-week trial on the annual plan. There is no one-time purchase, so if paying once is your priority, it is not the right pick; the free version is enough to test whether the workflow suits you before you pay anything.
+Peak Interval is free to download, and Peak Pro is a subscription, monthly or annual, with a free one-week trial on the annual plan for new subscribers. The $19.99 one-time purchase on the App Store listing is an older option the app no longer offers. So if paying once is your priority, it is not the right pick; the free version is enough to test whether the workflow suits you before you pay anything.
 
 Run the same checks on it that you would on any other timer. The features worth testing are the ones that matter once training has shape: saved workouts built from multiple phases, prep and rest blocks, distinct audio and haptic cues per phase, and the Apple Watch flow that lets the phone stay in your bag.
 

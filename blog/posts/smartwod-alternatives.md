@@ -3,7 +3,7 @@ title: "SmartWOD Alternatives (2026): 5 WOD and Interval Timers, Including Ours"
 seoTitle: "SmartWOD Timer Alternatives (2026): 5 Compared"
 description: "SmartWOD Timer alternatives: Box Timer, TimerWOD, Seconds Pro, GymNext and Peak Interval compared on price, ads, Apple Watch support and Android versions."
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-27"
 featured_image: "/assets/blog/ai-peak-interval-vs-smartwod.png"
 image_alt: "Split image: a man on a gym bench checking his Apple Watch, and a man crouched chalking his hands beside a loaded barbell"
 layout: "post.liquid"
@@ -43,7 +43,7 @@ If you train in CrossFit-style formats and the ads don't bother you, it is hard 
 |---|---|---|---|---|---|
 | Box Timer | Free WOD clock on iPhone | Free, no purchases | No | No | None found |
 | TimerWOD | Free WOD clock on Android | Free | No (says ad-free) | n/a | Yes |
-| Seconds Pro | Deep custom timers, pay once | $7.99 once | None listed | Yes | Seconds (free version) |
+| Seconds Pro | Deep custom timers, pay once | $7.99 once | None listed | Yes | Yes |
 | GymNext Flex Timer | Boxes with a Flex wall clock | Free; Pro $8.99/mo or $79.99/yr | None listed | Yes | Yes |
 | Peak Interval | Multi-phase interval plans, importing workouts | Free (1 saved workout, 3 plays); Pro $2.99/mo or $29.99/yr | No | Yes, standalone | Yes |
 
@@ -75,7 +75,7 @@ GymNext's app controls the Flex LED wall clock over Bluetooth and also works as 
 
 Peak Interval is our app, on iPhone, Apple Watch and Android, with no ads. You build a session from phases (prep, work, rest, cooldown), nest repeated rounds, and name every move, so a circuit reads as "Burpees, 40s" rather than "Interval 3". Or skip the building: [import a screenshot](/blog/posts/import-workout-from-screenshot), [share an Instagram or TikTok workout](/blog/posts/import-instagram-tiktok-workout) or [say it out loud](/blog/posts/speak-your-workout). On the Watch it runs on its own, with a tap on the wrist at each change and live heart rate.
 
-It has no AMRAP score log or For Time leaderboard, so for box-style WODs SmartWOD is still the better tool. It is free to download, with Peak Pro at $2.99 a month or $29.99 a year (one-week free trial on yearly).
+It has no AMRAP score log or For Time leaderboard, so for box-style WODs SmartWOD is still the better tool. It is free to download, with Peak Pro at $2.99 a month or $29.99 a year (one-week free trial on yearly for new subscribers).
 
 **Pick it if** your sessions are HIIT circuits and interval plans, or you collect workouts from creators and coaches. Head-to-head: [Peak Interval vs SmartWOD](/blog/posts/peak-interval-vs-smartwod).
 

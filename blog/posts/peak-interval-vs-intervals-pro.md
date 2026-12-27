@@ -3,7 +3,7 @@ title: "Peak Interval vs Intervals Pro (2026): Which Interval Timer Fits You?"
 seoTitle: "Peak Interval vs Intervals Pro (2026)"
 description: "Peak Interval vs Intervals Pro compared on importing workouts, Apple Watch, running features, Android and price, with a plain answer on who should pick which."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-27"
 featured_image: "/assets/blog/ai-peak-interval-vs-seconds-pro.png"
 image_alt: "Comparison cover image for two interval timer apps"
 layout: "post.liquid"
@@ -17,7 +17,7 @@ faq:
   - q: "Which one is on Android?"
     a: "Peak Interval is on Google Play. We found no Android version of Intervals Pro."
   - q: "How much do they cost?"
-    a: "Both are free to download. Intervals Pro's subscription is $2.99 a month or $19.99 a year. Peak Pro is $2.99 a month or $29.99 a year, with a one-week free trial on the yearly plan. Prices are from the US App Store."
+    a: "Both are free to download. Intervals Pro's subscription is $2.99 a month or $19.99 a year. Peak Pro is $2.99 a month or $29.99 a year, with a one-week free trial on the yearly plan for new subscribers. Prices are from the US App Store."
   - q: "Who wrote this comparison?"
     a: "We make Peak Interval, so we have tried to be specific about where Intervals Pro is the better choice."
 ---
@@ -40,7 +40,7 @@ We make Peak Interval. Details on Intervals Pro come from its App Store listing,
 | Standalone Apple Watch | Yes | Yes |
 | Android | Yes | None found |
 | App Store rating | 4.8 (about 360) | 4.8 (about 14,000) |
-| Price | Free (1 saved workout, 3 plays); $2.99/mo or $29.99/yr, 1-week trial on yearly | Free; $2.99/mo or $19.99/yr |
+| Price | Free (1 saved workout, 3 plays); $2.99/mo or $29.99/yr, 1-week trial on yearly for new subscribers | Free; $2.99/mo or $19.99/yr |
 
 ## Where Intervals Pro wins
 

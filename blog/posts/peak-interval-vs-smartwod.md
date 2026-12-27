@@ -3,7 +3,7 @@ title: "Peak Interval vs SmartWOD Timer: WOD Clock or Interval Planner?"
 seoTitle: "Peak Interval vs SmartWOD Timer (2026)"
 description: "Peak Interval vs SmartWOD Timer: formats, ads, pricing, Apple Watch and Android compared, plus an honest take on which suits WODs and which suits intervals."
 date: "2026-07-11"
-updated: "2026-12-11"
+updated: "2026-12-27"
 featured_image: "/assets/blog/ai-peak-interval-vs-smartwod.png"
 image_alt: "Split image: a man on a gym bench checking his Apple Watch, and a man crouched chalking his hands beside a loaded barbell"
 layout: "post.liquid"
@@ -17,7 +17,7 @@ faq:
   - q: "Does either app have ads?"
     a: "SmartWOD's free version is listed as containing advertising on the US App Store; Premium or an Ad-Free purchase removes them. Peak Interval has no ads."
   - q: "How much do they cost?"
-    a: "SmartWOD Timer is free with ads, with Premium from $2.99 a month and a $89.99 lifetime option. Peak Interval is free to download (one saved workout, three plays), with Peak Pro at $2.99 a month or $29.99 a year and a one-week free trial on yearly. Peak has no lifetime purchase."
+    a: "SmartWOD Timer is free with ads, with Premium from $2.99 a month and a $89.99 lifetime option. Peak Interval is free to download (one saved workout, three plays), with Peak Pro at $2.99 a month or $29.99 a year and a one-week free trial on yearly for new subscribers. The app does not offer a lifetime purchase."
 ---
 
 **Pick SmartWOD Timer if you train box-style WODs; pick Peak Interval if your sessions are interval plans with named moves, or you collect workouts from Instagram, TikTok and screenshots.** Both run on iPhone, Apple Watch and Android. SmartWOD speaks AMRAP, EMOM and For Time and logs your scores. Peak builds multi-phase timers where every move has a name, and can build them for you from a photo, a post or your voice.
