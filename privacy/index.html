@@ -6,13 +6,13 @@
     <title>Privacy Policy - Peak Intervals</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Peak Interval privacy policy: what data the app collects, how Apple HealthKit information is used and stored, and the choices you have over your own data.">
+    <meta name="description" content="Peak Interval privacy policy: what data the app collects, how voice, photo import and the AI Coach use Google Gemini, how health data is handled, and your choices.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.peakintervalapp.com/privacy">
 
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Privacy Policy - Peak Intervals">
-    <meta property="og:description" content="Peak Interval privacy policy: what data we collect, how we use Apple HealthKit, and how your information is handled.">
+    <meta property="og:description" content="Peak Interval privacy policy: what data we collect, how voice, photos and the AI Coach use Google Gemini, and how your information is handled.">
     <meta property="og:url" content="https://www.peakintervalapp.com/privacy">
     <meta property="og:image" content="https://www.peakintervalapp.com/assets/app_icon.png">
     <meta property="og:type" content="website">
@@ -25,7 +25,7 @@
 {% include "site-header.liquid", active: "" %}
     <main class="container doc">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last Updated: December 15, 2026</p>
+        <p class="last-updated">Last Updated: December 27, 2026</p>
 
         <div class="section">
             <h2>Introduction</h2>
@@ -35,10 +35,11 @@
         <div class="section">
             <h2>Data We Collect</h2>
             <ul>
-                <li><strong>Purchase Information:</strong> We process App Store purchase data to validate your subscription or one-time purchase status.</li>
+                <li><strong>Purchase Information:</strong> We process App Store and Google Play purchase data to validate your subscription or one-time purchase status.</li>
                 <li><strong>Usage Data:</strong> Basic app usage information such as workout play count is stored locally on your device.</li>
-                <li><strong>Workout Data:</strong> Your custom workout configurations are stored locally on your device.</li>
-                <li><strong>Health Data:</strong> With your permission, we access Apple HealthKit data including heart rate, active energy burned, basal energy burned, and workout records. This data is used solely to enhance your workout experience and is never sent to external servers.</li>
+                <li><strong>Workout Data:</strong> Your workouts, workout history and settings are stored on your device. If iCloud sync is on (iPhone) or Android Backup is on, a copy is also kept in your own iCloud or Google account. We do not keep a copy of your workout library on our servers.</li>
+                <li><strong>AI Feature Data:</strong> When you speak a workout, import a photo or a link, use the AI Coach or turn on spoken exercise names, what you provide is sent off your device to create the result. See <a href="#ai-features">AI Features</a>.</li>
+                <li><strong>Health Data:</strong> With your permission, we access Apple HealthKit data including heart rate, active energy burned, basal energy burned, and workout records. This data is used solely to enhance your workout experience. It is not sent to our servers or to our AI features. On iPhone, a heart rate shown on screen can appear in a screen recording; see <a href="#analytics">Analytics and Advertising</a>.</li>
             </ul>
         </div>
 
@@ -46,9 +47,9 @@
             <h2>How We Collect Data</h2>
             <ul>
                 <li><strong>App Store:</strong> We use StoreKit to process and validate purchases.</li>
-                <li><strong>Local Storage:</strong> Workout configurations and usage data are stored locally using iOS's UserDefaults.</li>
+                <li><strong>Local Storage:</strong> Workouts, history, settings and usage counts are stored in the app's private storage on your device.</li>
                 <li><strong>Apple HealthKit:</strong> With your explicit permission, we read and write health data using Apple's HealthKit framework. Authorization is requested just-in-time when you start your first workout, and you can grant or deny access at any time.</li>
-                <li><strong>No External Servers:</strong> We do not collect or store any data on external servers. All health data remains on your device and within Apple's Health ecosystem.</li>
+                <li><strong>Our Servers and Providers:</strong> Some features need the internet and send data to our servers or to the companies that help us run them. <a href="#ai-features">AI Features</a> and <a href="#analytics">Analytics and Advertising</a> say what is sent and to whom.</li>
             </ul>
         </div>
 
@@ -79,7 +80,7 @@
                 </ul>
                 <h3>How Health Data Is Handled</h3>
                 <ul>
-                    <li>All health data stays on your device and within Apple's Health ecosystem. We never transmit health data to external servers.</li>
+                    <li>Data we read from Apple Health stays on your device and within Apple's Health ecosystem. We do not send it to our servers or to our AI features. The one exception is what is visible on screen: a heart rate or calorie count shown in the app can appear in a <a href="#analytics">screen recording</a>.</li>
                     <li>Heart rate data is streamed from Apple Watch to iPhone during workouts via a direct device-to-device connection (WatchConnectivity). It is not sent over the internet.</li>
                     <li>You can enable or disable Apple Health integration at any time in the app's Settings.</li>
                     <li>If you deny HealthKit permissions or disable the integration, the app functions normally without any health features — no data is collected or written.</li>
@@ -110,14 +111,62 @@
             </div>
         </div>
 
+        <div class="section" id="ai-features">
+            <h2>AI Features (Voice, Photos, AI Coach)</h2>
+            <p>Some features use artificial intelligence, mainly <strong>Google Gemini</strong>. They are optional: nothing is sent to them until you use them, and you can always build a workout by hand instead. The app has no user account, so none of these requests include your name or email address, unless you type, say or photograph them yourself.</p>
+            <div class="subsection">
+                <h3>Speaking a Workout</h3>
+                <ul>
+                    <li>The app asks for microphone access and listens only while the voice screen is open. On Android it also stops when you leave the app. On iPhone, close the screen to stop it.</li>
+                    <li>Each phrase you say is sent as audio to Google Gemini, through Google's Firebase service, together with the workout so far and your last few phrases as text. Gemini sends back the updated workout.</li>
+                    <li>We do not store the recordings, on your device or on our servers.</li>
+                    <li>You can turn off microphone access at any time in your device's settings.</li>
+                </ul>
+                <h3>Importing a Workout from a Photo</h3>
+                <ul>
+                    <li>The photo or screenshot you choose is sent to our server, which passes it to Google Gemini to read the workout in it. If our server can't be used, the iPhone app may send the photo to Gemini directly.</li>
+                    <li>We do not store the photo on our servers. Our server logs can include the name of the workout that was read from it.</li>
+                    <li>Only the picture you take, choose or share is sent, not the rest of your photo library.</li>
+                </ul>
+                <h3>AI Coach</h3>
+                <ul>
+                    <li>When you use the AI Coach, we send your message, the recent conversation, your coach preferences (such as fitness level, goal, equipment, available time and <strong>any injuries you select</strong>), the workout on screen, the names and exercises of up to 10 of your saved workouts, and your app version and language to our server, which passes what is needed to Google Gemini.</li>
+                    <li><strong>We store a record of each coach request</strong> on our servers, hosted by Google Firebase: your message, your preferences including any injuries you select, the workout it created, and later changes to that workout. We use these records to check and improve the coach.</li>
+                    <li>The records are linked to a random ID created for the app on your device, not to your name or email address. We also count requests per ID to apply a daily limit.</li>
+                    <li>Please don't include medical details or other sensitive information in your messages. The coach does not give medical advice.</li>
+                </ul>
+                <h3>Importing from Instagram or TikTok</h3>
+                <ul>
+                    <li>The link you share is sent to our server, which fetches the post, sometimes with the help of Apify, and checks and reads its caption, video or photos with Google Gemini and TypeSafe.</li>
+                    <li>We store a record of each import, linked to the same random ID: the link, the post's account name and caption, and the workout we read from it.</li>
+                </ul>
+                <h3>Spoken Exercise Names</h3>
+                <ul>
+                    <li>If you turn on spoken exercise names with an AI voice, your exercise names are sent to our server, which uses a text-to-speech service from Google or, on iPhone, ElevenLabs to turn them into audio.</li>
+                    <li>The audio files contain only the spoken names, with nothing about who asked for them. They are kept online for up to 90 days so the app can download them again, and anyone who had a file's exact link could play it.</li>
+                </ul>
+                <h3>How Google Handles This Data</h3>
+                <ul>
+                    <li>We use the paid Gemini service. Under <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google's terms</a> for it, Google does not use what we send, or Gemini's answers, to improve its products. Google keeps them for a limited time to detect abuse and meet legal obligations.</li>
+                    <li>All of this data is encrypted while it is sent (HTTPS). We do not sell it.</li>
+                </ul>
+                <h3>How Long We Keep It and How to Delete It</h3>
+                <ul>
+                    <li>Voice recordings and photos: not kept by us.</li>
+                    <li>AI Coach and link import records: there is no fixed end date. We keep them while they help us improve these features. This includes coach conversations saved by older versions of the iPhone app.</li>
+                    <li>To ask us to delete your records, <a href="/contact">contact us</a>. Because they carry only a random ID, tell us roughly when you used the feature and what you asked for, so we can find them. Deleting the app does not delete them.</li>
+                </ul>
+            </div>
+        </div>
+
         <div class="section">
             <h2>Data Storage and Protection</h2>
-            <p>All data is stored locally on your device using iOS's built-in security features.</p>
+            <p>Your workouts, history and settings are stored on your device, protected by the built-in security of iOS or Android. The records described in <a href="#ai-features">AI Features</a> are stored on Google Firebase, where other users of the app cannot read them.</p>
             <p>We use:</p>
             <ul>
-                <li>Standard iOS encryption for local data storage</li>
-                <li>Apple's StoreKit for secure purchase processing</li>
-                <li>No external databases or servers are used</li>
+                <li>The standard iOS and Android protection for data stored on your device</li>
+                <li>Apple's StoreKit and Google Play Billing for secure purchase processing</li>
+                <li>Encrypted connections (HTTPS) for data sent to our servers and providers</li>
             </ul>
         </div>
 
@@ -136,7 +185,9 @@
             <h2>User Rights</h2>
             <p>You can:</p>
             <ul>
-                <li>Delete all app data by deleting the app</li>
+                <li>Delete the data stored on your device by deleting the app (copies in your own iCloud or Google backup are managed in that account)</li>
+                <li>Ask us to delete AI Coach and import records by <a href="/contact">contacting us</a></li>
+                <li>Turn off microphone or camera access in your device's settings</li>
                 <li>Reset purchase status through App Store settings</li>
                 <li>Manage subscriptions through your Apple ID settings</li>
                 <li>Enable or disable Apple Health integration in the app's Settings</li>
@@ -145,10 +196,11 @@
             </ul>
         </div>
 
-        <div class="section">
+        <div class="section" id="analytics">
             <h2>Analytics and Advertising</h2>
-            <p>We use analytics to understand how the app is used and to improve it. Both apps report to <a href="https://amplitude.com/privacy" target="_blank" rel="noopener">Amplitude</a> and to <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Analytics for Firebase</a>. The iOS app also uses Facebook, AppsFlyer and Google Ads measurement to understand which advertising brought someone to the app.</p>
-            <p>These tools record app events &mdash; screens opened, a workout started or saved, a subscription purchased &mdash; together with your device type, operating system version, country and language, and an identifier assigned to your installation of the app. On Android, Google Analytics for Firebase may also use your device's advertising ID for analytics and advertising measurement; you can reset or delete it at any time in <strong>Settings &rarr; Google &rarr; Ads</strong>. On iOS, tracking for advertising happens only if you allow it when asked.</p>
+            <p>We use analytics to understand how the app is used and to improve it. Both apps report to <a href="https://amplitude.com/privacy" target="_blank" rel="noopener">Amplitude</a> and to <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Analytics for Firebase</a>. The iOS app also uses Facebook, AppsFlyer, RevenueCat and Google Ads measurement to understand which advertising brought someone to the app.</p>
+            <p>These tools record app events &mdash; screens opened, a workout started or saved, a subscription purchased &mdash; together with workout details such as workout and exercise names, your device type, operating system version, country and language, and an identifier assigned to your installation of the app. On Android, Google Analytics for Firebase may also use your device's advertising ID for analytics and advertising measurement; you can reset or delete it at any time in <strong>Settings &rarr; Google &rarr; Ads</strong>. On iOS, tracking for advertising happens only if you allow it when asked.</p>
+            <p>On iPhone, Amplitude also makes <strong>screen recordings</strong> of how the app is used, which are kept for 30 days. Text you type into a field is hidden, but other things on screen can be visible, such as workout names, your AI Coach conversation, and your heart rate or calories.</p>
             <p>We do not sell your data, and we use these providers only to measure and improve our own app.</p>
         </div>
 
@@ -160,6 +212,11 @@
                 <li>One-time purchase option</li>
             </ul>
             <p>All purchases are processed through Apple's App Store.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>For any question about your privacy, or to ask us to delete data, use our <a href="/contact">contact form</a>.</p>
         </div>
 
         <div class="section">
