@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "peak-interval-vs-timerplus",
-      "theme": "Peak Interval vs TimerPlus: the bootcamp timer that stopped being free",
-      "hook": "It ran the class for years. Then it would not start until someone paid monthly or bought a lifetime unlock.",
-      "query": "timerplus app no longer free",
-      "evidence": "Reddit scrape MISSING (Apify trudax/reddit-scraper-lite timed out, 0 items). Web search fallback. On 29 October 2026 in r/HIIT, a person who leads a weekly workplace bootcamp found TimerPlus would not open the class without a monthly fee or a lifetime purchase. Others who had used it for years said the same, and one had already left because the timer lagged. On X, someone asked for a free interval timer that does not start charging after a few uses.",
-      "pain_quotes": [
-        "I opened the timer I had used for years and it would not start the class unless I paid",
-        "The charge showed up with no warning after a couple of weeks away",
-        "I had already dropped it because a lag threw off the round"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "Closest scored neighbour is best-free-interval-timer-apps at 0.13, the roundup of what each free tier still allows. The queued peak-interval-vs-peak-timer is a different iPhone app that the query peak timer finds. interval-timer-no-subscription is the general pattern of free tiers that run out in week two. This is one named app, TimerPlus, that had been free and then blocked the timer behind a subscription or a lifetime unlock.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Pain signal from reddit.com/r/HIIT/comments/1xir72z (29 October 2026) and an X post asking for a free interval timer that does not charge after a few uses (337 impressions).",
-      "imagePrompt": "A small group resting between stations in a workplace gym, a phone face down on a chair, water bottles on the floor, overhead light, no clocks or readable screens"
-    },
-    {
       "slug": "e90s-timer",
       "theme": "E90S timer: a new station every 90 seconds, and the fifth one can be a full rest",
       "hook": "Nine minutes is six starts, not nine. A one-minute EMOM preset walks you into the wrong station.",
