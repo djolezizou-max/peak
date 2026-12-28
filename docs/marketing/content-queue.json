@@ -159,6 +159,118 @@
       "distinctFrom": "best-apple-watch-interval-timer at 0.20 compares five Watch timers. apple-watch-workout-app-intervals-vs-timer-app is where the stock builder runs out. apple-watch-interval-haptics-weak is a tap you cannot feel. The queued apple-watch-split-alerts-interval-timer is a spoken mile announcement that swallows the interval cue. This answers the summary screen that stays up for about ten seconds at every interval change until you tap it.",
       "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume. Pain signal from reddit.com/r/AppleWatchFitness/comments/1j8q1x6 (March 2025) on an interval transition screen that stays up until a tap.",
       "imagePrompt": "A runner glancing at a wrist with the watch face turned away, winter gloves in one hand, a path at dawn, no clocks or readable screens"
+    },
+    {
+      "slug": "squats-vs-hiit",
+      "theme": "Squats vs HIIT: heavy squat sets with minutes of rest, against short hard efforts on a repeating clock",
+      "hook": "A squat session is a few hard reps and a long sit. A HIIT clock starts the next effort whether the sit is finished or not.",
+      "query": "squats vs hiit",
+      "evidence": "Search Console near-miss: squats vs hiit, 133 impressions, position 7.8, currently ranking on hiit-methods-comparison, which never mentions the squat. The reverse query hiit vs squats has 56 impressions at position 7.5 on the same page. Reddit scrape MISSING this week (Apify timed out, 0 items). Web search fallback treated heavy squats with long rest as strength work, not as the same clock as HIIT.",
+      "pain_quotes": [
+        "I was not sure a squat day counted as my hard session, or whether I still needed intervals",
+        "The squat rest ran three minutes, and a 30-on 15-off clock did not match that",
+        "I wanted one clock for the lift and a different one for the conditioning"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "Closest scored neighbour is the queued bench-press-vs-hiit at 0.33. That is a press on a bench, with the bar leaving the rack. This is a squat: the bar is on the back, the sit is between heavy sets, and the question is whether that session is the same clock as HIIT. hiit-methods-comparison compares HIIT, Tabata, SIT and HIIS and never mentions squats. barre-vs-hiit is holds and pulses at a rail. The queued hiit-vs-dead-hangs is one timed grip hold.",
+      "searchEvidence": "squats vs hiit, 133 impressions, position 7.8",
+      "imagePrompt": "A lifter standing in a squat rack after a set, a loaded barbell on the hooks, chalk on the floor, afternoon gym light, no clocks or readable screens"
+    },
+    {
+      "slug": "hiit-vs-barbell-rows",
+      "theme": "HIIT vs barbell rows: short hard efforts on a repeating clock, against heavy pulling sets with minutes of rest",
+      "hook": "A row session is a few hard pulls and a long sit. HIIT starts the next effort when the rest ends.",
+      "query": "hiit vs barbell rows",
+      "evidence": "Search Console near-miss: hiit vs barbell rows, 27 impressions, position 7.3, currently ranking on hiit-methods-comparison, which never mentions a row. barbell rows vs hiit has 5 impressions at position 9.0 on the same page. Reddit scrape MISSING this week. Web search fallback treated heavy rows as strength sets with long rest, not as interval conditioning.",
+      "pain_quotes": [
+        "I finished a row session and could not tell whether that counted as HIIT",
+        "The rest after a heavy row ran minutes, and a short HIIT rest did not match that",
+        "I wanted to know whether the pull was the conditioning, or a separate lift"
+      ],
+      "category": "Comparisons",
+      "distinctFrom": "hiit-methods-comparison at 0.16 compares HIIT, Tabata, SIT and HIIS and never mentions a barbell row. The queued bench-press-vs-hiit is a press off the bench. The queued squats-vs-hiit is a squat with the bar on the back. This answers whether a barbell row, heavy pulls with minutes of rest, is the same clock as HIIT.",
+      "searchEvidence": "hiit vs barbell rows, 27 impressions, position 7.3",
+      "imagePrompt": "A lifter bent over a barbell on a gym floor after a row, plates still on the bar, chalk on the hands, side light, no clocks or readable screens"
+    },
+    {
+      "slug": "repeat-timer",
+      "theme": "Repeat timer: one countdown that starts the next round on its own, with no separate rest to set",
+      "hook": "A phone countdown stops at zero. A repeat timer runs the same length again until the rounds are done.",
+      "query": "repeat timer",
+      "evidence": "Keyword Planner: repeat timer, 1600/mo, competition LOW. Reddit scrape MISSING this week. Web search fallback: people set one length, a round count, and a start delay, then need the same countdown to start again without picking the phone up. A stock countdown stops and waits.",
+      "pain_quotes": [
+        "The countdown hit zero and sat there until I picked the phone up and started it again",
+        "I wanted the same minute five times, and I had to restart it after every round",
+        "A work-and-rest interval was more clock than the session needed"
+      ],
+      "category": "HIIT Fundamentals",
+      "distinctFrom": "hill-repeat-timer at 0.31 is a climb, then a jog down long enough to cover that hill. fitness-timer-clock is one countdown that stops at the end of a block, and it already says a 30/15 needs the next round to start. 30-second-interval-timer is a cue every 30 seconds. This answers the search repeat timer: one length, a round count, and the same countdown starting again with no separate rest to set.",
+      "searchEvidence": "repeat timer, 1600/mo, competition LOW",
+      "imagePrompt": "A person holding a plank on a mat in a bright room, a phone lying face down beside the mat, morning light, no clocks or readable screens"
+    },
+    {
+      "slug": "repeating-interval-timer",
+      "theme": "Repeating interval timer: a work and rest pair that loops for the rounds you set, with no tap between rounds",
+      "hook": "A single countdown stops. A repeating interval timer starts the next work or rest on its own.",
+      "query": "repeating interval timer",
+      "evidence": "Keyword Planner: repeating interval timer, 50/mo, competition LOW. Used because the brief's remaining in-lane rows under 0.50 were already queued or blocked. Reddit scrape MISSING this week. Web search fallback: people want work and rest to keep alternating for a set number of rounds without resetting the clock by hand.",
+      "pain_quotes": [
+        "The work ended and the rest never started until I tapped the phone",
+        "I set the rounds and still had to restart the pair after every rest",
+        "A timer that only repeats one length did not know when the rest was supposed to begin"
+      ],
+      "category": "Buying Guides",
+      "distinctFrom": "interval-timer-repeating-sets at 0.24 is a block that itself repeats, five rounds inside three outer rounds. The queued repeat-timer is one length starting again, with no separate rest. 30-15-interval-timer is one specific pair, thirty on and fifteen off. This answers the search repeating interval timer: a work and rest pair that loops for the rounds you set, with no tap between rounds.",
+      "searchEvidence": "repeating interval timer, 50/mo, competition LOW",
+      "imagePrompt": "An athlete standing with hands on hips between efforts in a garage gym, a kettlebell on the floor, afternoon light, no clocks or readable screens"
+    },
+    {
+      "slug": "apple-watch-pre-interval-alert",
+      "theme": "Apple Watch pre-interval alert: a heads-up a few seconds before the interval starts or ends",
+      "hook": "The watch taps at the boundary. By then the hard effort has already started or already ended.",
+      "query": "apple watch pre interval alert",
+      "evidence": "Reddit scrape MISSING this week (Apify run timed out, 0 items). Web search fallback: a May 2026 r/AppleWatchFitness thread said the writer missed Garmin's five-second heads-up, and that Apple Watch plus the apps they tried only alerted at the interval boundary. A June 2026 r/AppleWatch thread said the same gap on a track session: a subtle tap at the change, and no audible countdown in the last seconds.",
+      "pain_quotes": [
+        "The tap arrived at the change, and I was already late to start the next effort",
+        "I kept looking down because nothing warned me the interval was about to end",
+        "I wanted a few seconds of warning, not a tap after the boundary"
+      ],
+      "category": "App Features",
+      "distinctFrom": "best-apple-watch-interval-timer at 0.11 compares five Watch timers. apple-watch-interval-haptics-weak is a tap you cannot feel. The queued apple-watch-split-alerts-interval-timer is a spoken mile announcement that swallows the interval cue. The queued apple-watch-interval-transition-screen is a summary that stays up after the change. This answers a Watch that only alerts at the boundary, with no heads-up in the last few seconds.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in the brief. Pain signal from reddit.com/r/AppleWatchFitness/comments/1t19usr (May 2026) and reddit.com/r/AppleWatch/comments/1ua4o6t (June 2026) on missing pre-interval alerts.",
+      "imagePrompt": "A runner on an outdoor track glancing down at a wrist with the watch face turned away, early light, no clocks or readable screens"
+    },
+    {
+      "slug": "apple-watch-interval-announcements-stop",
+      "theme": "Apple Watch interval announcements stop: the first intervals speak, then the watch only taps",
+      "hook": "The opening rounds talk through the AirPods. Later rounds only buzz, and the change is easy to miss.",
+      "query": "apple watch interval announcements",
+      "evidence": "Reddit scrape MISSING this week. Web search fallback: an August 2026 r/AppleWatchFitness thread said a running interval workout announced the first few intervals, then only vibrated, possibly after a volume change on the phone. A comment on a related thread said AirPods hold one device, and once the phone takes them the watch cannot speak.",
+      "pain_quotes": [
+        "The first intervals spoke, and later ones only buzzed",
+        "I changed the music volume and the spoken cue never came back",
+        "I wanted the watch to keep announcing even after the phone took the headphones"
+      ],
+      "category": "App Features",
+      "distinctFrom": "best-apple-watch-interval-timer at 0.19 compares five Watch timers. apple-watch-interval-timer-without-phone is what still runs once the phone is in a locker. apple-watch-interval-haptics-weak is a tap you cannot feel from the first round. The queued apple-watch-split-alerts-interval-timer is a mile announcement that swallows the cue. This answers announcements that work for the first intervals and then stop, leaving only a tap.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in the brief. Pain signal from reddit.com/r/AppleWatchFitness/comments/1vs2de4 (August 2026) on interval announcements that stop mid-run.",
+      "imagePrompt": "A runner on a quiet road with one earbud in, a watch turned so the face is hidden, late light, no clocks or readable screens"
+    },
+    {
+      "slug": "pull-day-workout-timer",
+      "theme": "Pull day workout timer: named exercises and a rest that starts itself, saved so tomorrow is one tap",
+      "hook": "Rest drifts, and a pull day that should take ninety minutes runs past two hours.",
+      "query": "pull day workout timer",
+      "evidence": "Reddit scrape MISSING this week. Web search fallback: a November 2026 r/FTMFitness thread said rest between sets kept stretching a garage session past two hours, and the writer wanted tomorrow's pull day saved with the exercises and the rest times, started with one tap.",
+      "pain_quotes": [
+        "The session ran past two hours because the rest between sets kept growing",
+        "I wanted tomorrow's pull day saved, with each exercise and its rest already on the clock",
+        "Setting a new countdown after every set was how the rest drifted"
+      ],
+      "category": "Workout Guides",
+      "distinctFrom": "rest-timer-between-sets at 0.16 is how to time one rest so it does not drift. interval-timer-with-set-counter is a set that ends when the reps are done, then a timed rest. creating-saving-custom-hiit-workouts is how to save a HIIT preset. interval-timer-that-shows-exercise-names is the label on the current move. This answers a saved pull day: named lifts, a rest that starts itself, and one tap tomorrow.",
+      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in the brief. Pain signal from reddit.com/r/FTMFitness/comments/1y42tzd (November 2026) on rest drift and wanting a saved pull-day timer.",
+      "imagePrompt": "A lifter sitting on a bench after a pull, a barbell on the floor, chalk on the hands, garage gym light, no clocks or readable screens"
     }
   ],
   "retired": [
