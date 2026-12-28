@@ -58,7 +58,7 @@ Installing one does not install the other. They do not share workouts.
 
 ## The short version
 
-Peak Timer is the iPhone app the query finds. Peak Interval is the one with the Watch, the iPad and Android, and with a workout you can bring in from a photo or a post. Read the developer name before you subscribe. The prices above are what the US App Store listed on 18 December 2026.
+Peak Timer is the iPhone app the query finds. Peak Interval is the one with the Watch, the iPad and Android, and with a workout you can bring in from a photo or a post. Read the developer name before you subscribe. The prices above are what the US App Store listed on 18 December 2026. For other interval timer apps, see [best interval timer apps](/blog/posts/best-interval-timer-apps).
 
 <div class="cta-box">
     <h3>Want the Watch app?</h3>

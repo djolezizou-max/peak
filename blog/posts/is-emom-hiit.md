@@ -9,7 +9,7 @@ tags: "posts"
 category: "HIIT Fundamentals"
 ---
 
-You finished twenty minutes of EMOM, your heart rate spent most of it above 160, and you are now trying to work out whether to write it in the box marked HIIT or the box marked strength. Nobody at the gym agrees. Half the internet says EMOM is HIIT by definition, the other half says it is conditioning, and both sides say it with total confidence.
+You finished twenty minutes of EMOM, your heart rate spent most of it above 160, and you are now trying to work out whether to write it in the box marked HIIT or the box marked strength. Nobody at the gym agrees. Half the internet says EMOM is HIIT by definition, the other half says it is conditioning, and both sides say it with total confidence. If you still need the clock rule itself, [EMOM meaning](/blog/posts/emom-meaning) is every minute on the minute: a set starts at the top of the minute, and the rest is whatever that minute leaves.
 
 The confusion is not your fault. EMOM and AMRAP are CrossFit vocabulary, invented in gyms to describe how a session is scored. HIIT is lab vocabulary, invented to describe what a session does to your cardiovascular system. They are two different kinds of word, so asking whether one is the other only has an answer once you decide which definition you are using — and that decision quietly changes how you should set your timer.
 

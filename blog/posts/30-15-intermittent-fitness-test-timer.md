@@ -1,8 +1,9 @@
 ---
-title: "30-15 Intermittent Fitness Test Timer: Faster Every Stage"
-seoTitle: "30-15 Intermittent Fitness Test Timer"
-description: "A 30-15 intermittent fitness test timer runs 30-second 40m shuttles and 15 seconds of walking, 0.5 km/h faster each stage. Peak Interval says the speed."
+title: "30-15 Intermittent Fitness Test Timer: IFT Stages Get Faster"
+seoTitle: "30-15 Intermittent Fitness Test (IFT) Timer"
+description: "The 30-15 intermittent fitness test is 30-second 40m shuttles and 15 seconds of walking, starting at 8 km/h and rising 0.5 km/h. How to time every stage."
 date: "2026-12-01"
+updated: "2026-12-28"
 featured_image: "/assets/blog/30-15-intermittent-fitness-test-timer.png"
 image_alt: "Athletes walking slowly on an indoor court between cones after a shuttle, one person still breathing hard"
 layout: "post.liquid"
@@ -10,9 +11,9 @@ tags: "posts"
 category: "HIIT Fundamentals"
 ---
 
-You set 30 seconds on and 15 seconds off, and the session stayed at one speed. Every stage asked for the same pace. A repeating 30/15 pair holds that pace for as long as you let it run.
+**The 30-15 intermittent fitness test (30-15 IFT) is a shuttle test for athletes and coaches: 30 seconds of 40m runs, 15 seconds of walking, then the next stage is faster.** Martin Buchheit describes it as starting at 8 km/h and rising 0.5 km/h each stage. The beeps inside those 30 seconds are the pace. A beep at the start of the run tells you to go. The beeps after it tell you which line is due.
 
-The 30-15 intermittent fitness test speeds up. Martin Buchheit describes it as 30 seconds of 40m shuttles and 15 seconds of walking, starting at 8 km/h and rising 0.5 km/h each stage. The beeps inside those 30 seconds are the pace. A beep at the start of the run tells you to go. The beeps after it tell you which line is due.
+A repeating 30 seconds on and 15 seconds off at one speed is a different session. That clock never asks for the next stage. The 30-15 IFT is the rise.
 
 ## The beeps inside the 30 seconds set the pace
 

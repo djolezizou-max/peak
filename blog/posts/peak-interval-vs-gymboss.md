@@ -59,7 +59,7 @@ The trade-off is battery and dependence on a device that does a hundred other th
 
 ## The short version
 
-A Gymboss is a very good answer to "beep me every 20 and 10 seconds," and nothing on a phone beats it for simplicity or battery life. Once your workouts have names, more than two blocks and rest that changes between rounds, you are fighting its buttons. That is where a saved workout on your wrist with a cue for every phase takes over.
+A Gymboss is a very good answer to "beep me every 20 and 10 seconds," and nothing on a phone beats it for simplicity or battery life. Once your workouts have names, more than two blocks and rest that changes between rounds, you are fighting its buttons. That is where a saved workout on your wrist with a cue for every phase takes over. For the other phone timers, see [best interval timer apps](/blog/posts/best-interval-timer-apps).
 
 <div class="cta-box">
     <h3>Outgrown two intervals?</h3>

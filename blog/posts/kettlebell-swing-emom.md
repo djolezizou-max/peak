@@ -26,7 +26,7 @@ The swings were not the problem. The rest was. Without a structure, you either r
 
 ## Why an EMOM suits a fixed swing count
 
-EMOM means every minute on the minute: you start a set at the top of each minute and rest for whatever is left. For swings that is close to ideal. A swing set is short and explosive, the quality drops fast once you are fatigued, and the main thing that keeps quality high is consistent rest between sets.
+EMOM means every minute on the minute: you start a set at the top of each minute and rest for whatever is left. The full definition, including E2MOM and E3MOM, is in [EMOM meaning](/blog/posts/emom-meaning). For swings that format is close to ideal. A swing set is short and explosive, the quality drops fast once you are fatigued, and the main thing that keeps quality high is consistent rest between sets.
 
 The simplest version is 10 swings every minute for 10 minutes. That is 100 swings in exactly 10 minutes. Ten good two-handed swings take roughly 15 to 20 seconds, which leaves 40 seconds or more to breathe before the next minute starts. You finish the session having done every set fresh enough to keep your hips doing the work.
 

@@ -76,7 +76,7 @@ The free limit matters for a weekly class. Three plays is enough to build the bo
 
 ## The short version
 
-TimerPlus still downloads free on the US App Store. The developer site says continued use requires paid access, and class leaders have reported a paywall on play. Peak Interval still lets you download the app, save one workout, and run three sessions before Peak Pro. Check the offer on the phone that will run the class, then start the timer you can actually open.
+TimerPlus still downloads free on the US App Store. The developer site says continued use requires paid access, and class leaders have reported a paywall on play. Peak Interval still lets you download the app, save one workout, and run three sessions before Peak Pro. Check the offer on the phone that will run the class, then start the timer you can actually open. If you are still choosing among several interval timer apps, [best interval timer apps](/blog/posts/best-interval-timer-apps) is the side-by-side.
 
 <div class="cta-box">
     <h3>Need a class timer you can start today?</h3>

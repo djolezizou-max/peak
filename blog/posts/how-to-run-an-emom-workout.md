@@ -10,7 +10,7 @@ tags: "posts"
 category: "HIIT Fundamentals"
 ---
 
-EMOM takes one sentence to explain. Every minute on the minute, you start a set of work, and whatever time is left over is your rest. Twenty minutes, twenty sets, done.
+EMOM takes one sentence to explain. Every minute on the minute, you start a set of work, and whatever time is left over is your rest. Twenty minutes, twenty sets, done. The longer definition, including E2MOM and E3MOM, is in [EMOM meaning](/blog/posts/emom-meaning).
 
 The trouble is that the sentence hides the only decision that matters. Pick a rep count that takes fifty seconds and you have written yourself twenty minutes of continuous grinding with ten-second breaks, which is not an EMOM, it is a slow AMRAP with extra steps. Pick one that takes twenty and the session is too easy to be worth the twenty minutes. Almost everything people dislike about EMOM traces back to that number, not to the format.
 

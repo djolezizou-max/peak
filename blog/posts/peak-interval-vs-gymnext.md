@@ -58,7 +58,7 @@ Pricing is the other difference. Peak Interval is free to download, and Peak Pro
 
 ## The short version
 
-GymNext is a hardware company with a very capable app, and it is the obvious choice if there is a Flex on your wall. If there is not, you are using the remote without the device. Peak Interval is built for exactly that solo case: a saved workout, cues for every phase, and no hardware to buy.
+GymNext is a hardware company with a very capable app, and it is the obvious choice if there is a Flex on your wall. If there is not, you are using the remote without the device. Peak Interval is built for exactly that solo case: a saved workout, cues for every phase, and no hardware to buy. The rest of the field is in [best interval timer apps](/blog/posts/best-interval-timer-apps).
 
 <div class="cta-box">
     <h3>No wall clock? Run it from your wrist</h3>

@@ -11,7 +11,7 @@ category: "Buying Guides"
 
 The best EMOM timer should make one thing easy: hitting the minute cleanly every time.
 
-EMOM workouts are simple, but that simplicity is exactly why the timer matters. If the cues are unclear or the setup feels clunky, the whole workout loses rhythm.
+EMOM workouts are simple, but that simplicity is exactly why the timer matters. If the cues are unclear or the setup feels clunky, the whole workout loses rhythm. If the word itself is still fuzzy, [EMOM meaning](/blog/posts/emom-meaning) is the definition: start a set at the top of each minute and rest for whatever is left.
 
 ## What an EMOM timer needs
 

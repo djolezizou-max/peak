@@ -10,7 +10,7 @@ tags: "posts"
 category: "Specialized HIIT Training"
 ---
 
-You stepped onto the stair climber wanting something simple: two minutes hard, one minute easy, repeat. The console offered you Fat Burn, Hill, Random and an Interval program that jumps between two levels it chose itself, on a schedule it also chose. So you picked manual, and now you are glancing down every 20 seconds to see how long is left in the push.
+You stepped onto the stair climber wanting something simple: two minutes hard, one minute easy, repeat. If you are training on a real staircase instead, the [stair climbing workout plan](/blog/posts/stair-hiit-workouts) uses timed climbs and walks back down. The console offered you Fat Burn, Hill, Random and an Interval program that jumps between two levels it chose itself, on a schedule it also chose. So you picked manual, and now you are glancing down every 20 seconds to see how long is left in the push.
 
 That glance is the problem. On a stair climber you are already fighting the urge to lean on the rails, and every look at the console pulls your shoulders forward and your weight onto your hands. The machine is good at turning steps. It is bad at running your plan.
 

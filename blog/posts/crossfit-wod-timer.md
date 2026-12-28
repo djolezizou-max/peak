@@ -10,7 +10,7 @@ tags: "posts"
 category: "Specialized HIIT Training"
 ---
 
-The class has the wall clock. It is counting down their 15-minute AMRAP while you are in the corner doing your own conditioning piece, or it is open gym and nobody has set it at all. So you prop your phone on a plate, open the stopwatch, and try to do EMOM arithmetic in your head between thrusters.
+The class has the wall clock. It is counting down their 15-minute AMRAP while you are in the corner doing your own conditioning piece, or it is open gym and nobody has set it at all. So you prop your phone on a plate, open the stopwatch, and try to do EMOM arithmetic in your head between thrusters. If EMOM itself is the unclear part, [EMOM meaning](/blog/posts/emom-meaning) is the one-minute rule before you set the clock.
 
 That works for one workout. It falls apart the day you want a For Time with a cap, then an AMRAP, then a finisher EMOM, because a stopwatch knows one thing and a CrossFit week asks for three. Here is how to set up each one on a device you own, so the wall clock stops being the thing you plan around.
 

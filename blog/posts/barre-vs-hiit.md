@@ -1,18 +1,40 @@
 ---
 title: "Barre vs HIIT: Holds and Pulses on One Clock, Hard Efforts on the Other"
-seoTitle: "Barre vs HIIT: Holds and Pulses vs Hard Efforts"
-description: "Barre clocks mix a cardio minute with holds and pulses. A HIIT timer repeats hard work and a short rest. They are different sessions. Set each in Peak Interval."
+seoTitle: "Barre vs HIIT: Holds vs Hard Interval Efforts"
+description: "Barre vs HIIT comes down to the clock. Barre uses holds and pulses; HIIT repeats hard work and short rest. See the difference and how to time each session."
 date: "2026-12-26"
+updated: "2026-12-28"
 featured_image: "/assets/blog/barre-vs-hiit.png"
 image_alt: "A person holding a shallow squat at a ballet barre in a bright studio, one hand on the rail, a phone lying face down on the wooden floor"
 layout: "post.liquid"
 tags: "posts"
 category: "Comparisons"
+faq:
+  - q: "Is barre the same as HIIT?"
+    a: "No. A barre class spends most of the hour on holds and small pulses at the rail, with short cardio pieces in between. HIIT repeats a hard effort and a short rest. A barre cardio minute can feel hard, and the session is still barre."
+  - q: "Can a barre class count as a HIIT workout?"
+    a: "Only the cardio pieces look like HIIT, and they are a small share of the hour. If most of the time is a hold or a pulse, log it as barre. If most of the time is a repeating hard effort with a short rest, log it as HIIT."
+  - q: "Should I use a 30/15 timer for barre?"
+    a: "No. A barre hold often wants 45 seconds or a full minute. A 30-on, 15-off timer beeps you out of the squat while the class would still be pulsing. Time barre holds with their own lengths, and keep 30/15 for a HIIT pair."
+  - q: "Can I do barre and HIIT in the same week?"
+    a: "Yes. Keep them on separate clocks. Run the HIIT pair on its own day, or first in a mixed hour, then switch to named holds and pulses. One repeating 30/15 cannot carry both."
 ---
+
+**Barre vs HIIT is a difference in the work the clock is timing.** Barre spends the strength window on holds and small pulses at the rail, with short cardio pieces in between. HIIT repeats a hard effort and a short rest. A barre class can feel hard. The clock that ran it is still a class clock built around holds.
 
 You finished a barre class and wondered whether that hour counted as HIIT, or whether you still needed a separate session. The cardio pieces were a few sprint blocks. Between them the class stayed at the rail for longer barre work and small pulses. Then you opened a 30-on, 15-off timer at home, and the clock asked for a different session than the one you had just done.
 
-Barre vs HIIT is a clock question. A barre cardio block can give you a minute of bigger movement, then a strength window of holds and pulses. A HIIT clock repeats a hard effort and a short rest. Those two setups need different timers.
+## Barre vs HIIT at a glance
+
+| | Barre | HIIT |
+|---|---|---|
+| Main work | Holds and pulses at the rail | Hard efforts, about 80 to 95% |
+| Typical piece | 45 to 60 seconds of a hold, or a short cardio minute | 20 seconds to 4 minutes hard, then a planned rest |
+| Rest | A short reset so you can change feet and hands | Short enough that the next effort can still be hard |
+| What most of the hour is | Time under a hold | Repeating work and rest |
+| Clock that fits | Named holds, pulses and cardio pieces, each with its own length | One work-rest pair, repeated |
+
+The useful test is what the clock is asking you to do for most of the session. If most of the time is a hold or a pulse at the rail, you are in barre work. If most of the time is a repeating hard effort with a short rest, you are on a HIIT clock.
 
 ## A barre block spends its time on holds and pulses
 
@@ -26,9 +48,7 @@ People leave that class unsure what to log. One barre cardio class a week felt l
 
 A HIIT timer is built around a pair. Thirty seconds hard, fifteen seconds easy, then the same pair again. [A 30/15 interval timer](/blog/posts/30-15-interval-timer) holds one pace for that pair. The rest is planned, and the next hard effort starts when the rest ends.
 
-[HIIT methods compared](/blog/posts/hiit-methods-comparison) walks through HIIT, Tabata, sprint intervals, and stepping intervals. Those methods differ in how long the hard piece lasts and how long the rest lasts. They share the same idea: a hard effort, a recovery, and another hard effort. That page never mentions barre, because barre is a different question.
-
-The useful test is what the clock is asking you to do for most of the session. If most of the time is a hold or a pulse at the rail, you are in barre work. If most of the time is a repeating hard effort with a short rest, you are on a HIIT clock.
+[HIIT methods compared](/blog/posts/hiit-methods-comparison) walks through HIIT, Tabata, sprint intervals, and stepping intervals. Those methods differ in how long the hard piece lasts and how long the rest lasts. They share the same idea: a hard effort, a recovery, and another hard effort. That page is the comparison of interval methods. This page is barre versus HIIT.
 
 ## A 30/15 timer fights a class built from holds
 

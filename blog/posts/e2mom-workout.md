@@ -10,7 +10,7 @@ tags: "posts"
 category: "HIIT Fundamentals"
 ---
 
-You have done EMOMs, and you know the deal: a set starts at the top of every minute and you rest whatever is left. Then a workout says "E2MOM 20" and you realise the rules are the same but the problem is not. Two minutes is a lot of clock. Put too little in it and you are standing around for 80 seconds. Put too much in it and you are still going when the next window opens.
+You have done EMOMs, and you know the deal: a set starts at the top of every minute and you rest whatever is left. If that one-minute rule is still new, start with [EMOM meaning](/blog/posts/emom-meaning). Then a workout says "E2MOM 20" and you realise the rules are the same but the problem is not. Two minutes is a lot of clock. Put too little in it and you are standing around for 80 seconds. Put too much in it and you are still going when the next window opens.
 
 The other snag is the timer. Most EMOM timers are built around a one-minute window, so people end up running E2MOM off the gym wall clock, counting even minutes in their head. This guide covers what actually belongs in a two-minute window, how much of it, and how to set the clock so you never have to count.
 

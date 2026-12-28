@@ -59,7 +59,7 @@ If you want the fastest route from workout structure to a timer you can actually
 
 ## Bottom line
 
-Peak Interval vs Seconds Pro comes down to complexity versus speed. For many users, especially people who value Apple Watch flow and fast workout setup, Peak Interval is the more practical choice.
+Peak Interval vs Seconds Pro comes down to complexity versus speed. For many users, especially people who value Apple Watch flow and fast workout setup, Peak Interval is the more practical choice. If you are still comparing the wider field, [best interval timer apps](/blog/posts/best-interval-timer-apps) puts seven options side by side.
 
 <div class="cta-box">
     <h3>Try the faster workflow</h3>
