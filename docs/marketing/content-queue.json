@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "e90s-timer",
-      "theme": "E90S timer: a new station every 90 seconds, and the fifth one can be a full rest",
-      "hook": "Nine minutes is six starts, not nine. A one-minute EMOM preset walks you into the wrong station.",
-      "query": "e90s timer",
-      "evidence": "Reddit scrape MISSING. Web search fallback. A WODconnect piece writes every 90 seconds for 9 minutes as six sets: a 200m row, then max wall balls in what is left. East Dallas CrossFit posts E90S as four work stations and a fifth window that is entirely rest, repeated for several sets. A 60-second EMOM preset cannot land those starts.",
-      "pain_quotes": [
-        "I set fifteen minutes and got fifteen starts, and the workout only had ten",
-        "The rest was a whole 90-second station, not whatever was left after the row",
-        "A one-minute beep put me on the next movement while the class was still in the window"
-      ],
-      "category": "HIIT Fundamentals",
-      "distinctFrom": "Closest scored neighbour is the queued 400s-on-the-2-minute-timer at 0.26. That is a track send-off every two minutes, and the rest is whatever the 400 leaves. emom-meaning at 0.25 defines E90S and shows that a 15-minute E90S is ten repeats of 1:30. It does not say what to do when the 90 seconds rotate through different stations and one of them is a full rest. e2mom-workout fills a two-minute window with one kind of work.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Pain signal from a WODconnect 6x90s row-and-wall-ball and East Dallas CrossFit E90S station workouts.",
-      "imagePrompt": "An athlete stepping away from a rower toward a wall ball in a garage gym, the rower monitor turned away, afternoon light through a high window, no clocks or readable screens"
-    },
-    {
       "slug": "cindy-amrap-timer",
       "theme": "Cindy timer: a 20-minute AMRAP of 5 pull-ups, 10 push-ups and 15 squats",
       "hook": "The clock is one 20-minute countdown. The score is rounds plus the reps of the round you did not finish, and that count is the part people lose.",
