@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "cindy-amrap-timer",
-      "theme": "Cindy timer: a 20-minute AMRAP of 5 pull-ups, 10 push-ups and 15 squats",
-      "hook": "The clock is one 20-minute countdown. The score is rounds plus the reps of the round you did not finish, and that count is the part people lose.",
-      "query": "cindy workout timer",
-      "evidence": "Reddit scrape MISSING. Web search fallback. CrossFit.com posts Cindy as as many rounds as possible in 20 minutes of 5 pull-ups, 10 push-ups and 15 squats, scored as rounds and reps. Timers built for it exist because the round count disappears once you are mid-set.",
-      "pain_quotes": [
-        "I finished the 20 minutes and could not say whether I was on round 14 or 15",
-        "I remembered the squats and not how many pull-ups I had left in the broken round",
-        "A beep every minute does not match a 20-minute clock with no minute structure"
-      ],
-      "category": "Workout Guides",
-      "distinctFrom": "murph-workout-timer at 0.27 uses 5, 10 and 15 as a way to split the middle of Murph between two miles. Cindy is only that triplet, for 20 minutes, and the score is rounds plus reps. best-amrap-timer is how to choose a countdown with checkpoints. This is the benchmark itself: one 20:00 cap and a score you can still write down.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Setup from crossfit.com/cindy, a 20-minute AMRAP of 5 pull-ups, 10 push-ups and 15 squats.",
-      "imagePrompt": "A person at the bottom of a push-up on a rubber gym floor, a pull-up bar out of focus behind them, chalk on their hands, a phone face down near the wall, no clocks or readable screens"
-    },
-    {
       "slug": "cooper-test-timer",
       "theme": "Cooper test timer: run for 12 minutes, and the score is how far you got",
       "hook": "An interval timer splits the 12 minutes into efforts. The test is one block, and the result is the distance at the final signal.",
