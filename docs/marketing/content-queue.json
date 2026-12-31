@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "cooper-test-timer",
-      "theme": "Cooper test timer: run for 12 minutes, and the score is how far you got",
-      "hook": "An interval timer splits the 12 minutes into efforts. The test is one block, and the result is the distance at the final signal.",
-      "query": "cooper test timer",
-      "evidence": "Reddit scrape MISSING. Web search fallback. Kenneth Cooper's field test is 12 minutes of running as far as possible, usually on a 400m track, and the result is the distance. Timer pages built for it are a single 12:00 clock, a halfway cue, and a way to add the last partial lap. A repeating interval timer never produces that distance.",
-      "pain_quotes": [
-        "I used a lap interval and the test wants one 12-minute block",
-        "When the signal went I did not know how far past the line I was",
-        "A beep every 30 seconds is a different workout from a run that only ends at 12:00"
-      ],
-      "category": "Specialized HIIT Training",
-      "distinctFrom": "Closest scored neighbour is the published wingate-test-timer at 0.28. That is one 30-second all-out bike sprint, timed around when the load goes on. beep-test-timer shortens every 20m shuttle until two failures. This is twelve minutes of running on a track, and the score is metres, not a level and not a sprint time.",
-      "searchEvidence": "Reddit MISSING this week. No impressions or keyword volume in this brief. Protocol is Cooper's 12-minute run: one 12:00 clock, and the score is the distance at the stop.",
-      "imagePrompt": "A runner stopped on an outdoor track lane just past a white line, hands on hips, early morning light, a watch turned so the face is hidden, no clocks or readable screens"
-    },
-    {
       "slug": "bench-press-vs-hiit",
       "theme": "Bench press vs HIIT: heavy sets with minutes of rest, against short hard efforts on a repeating clock",
       "hook": "A bench session is a few hard reps and a long sit. A HIIT clock starts the next effort whether you have finished sitting or not.",
