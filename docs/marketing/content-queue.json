@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "bench-press-vs-hiit",
-      "theme": "Bench press vs HIIT: heavy sets with minutes of rest, against short hard efforts on a repeating clock",
-      "hook": "A bench session is a few hard reps and a long sit. A HIIT clock starts the next effort whether you have finished sitting or not.",
-      "query": "bench press vs hiit",
-      "evidence": "Search Console near-miss: bench press vs hiit, 62 impressions, position 6.9, currently ranking on hiit-methods-comparison, which never mentions the bench. Reddit scrape MISSING this week. Web search fallback found the query treated as strength work versus conditioning, not as two names for the same session.",
-      "pain_quotes": [
-        "I was not sure a bench day counted as my hard session, or whether I still needed intervals",
-        "The bench rest ran three minutes, and a 30-on 15-off clock did not match that",
-        "I wanted one clock for the lift and a different one for the conditioning"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "Closest scored neighbour is alarm-clock-vs-weight-bench at 0.24, which is one beep that can end one rest on the bench. hiit-methods-comparison compares HIIT, Tabata, SIT and HIIS and never mentions the bench press. hiit-for-powerlifters is how a lifter adds conditioning without losing the squat, bench and deadlift. This answers whether a bench-press session, heavy sets with minutes of rest, is the same clock as HIIT.",
-      "searchEvidence": "bench press vs hiit, 62 impressions, position 6.9",
-      "imagePrompt": "A lifter sitting on a flat bench after a set, a loaded barbell on the rack behind, chalk on the floor, afternoon gym light, no clocks or readable screens"
-    },
-    {
       "slug": "hiit-vs-dead-hangs",
       "theme": "HIIT vs dead hangs: short hard efforts with planned rest, against one timed grip hold",
       "hook": "A dead hang is one hold until the grip fails. HIIT is a clock that starts the next hard effort after a planned rest.",
