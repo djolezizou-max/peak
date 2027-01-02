@@ -1,22 +1,6 @@
 {
   "themes": [
     {
-      "slug": "hiit-vs-dead-hangs",
-      "theme": "HIIT vs dead hangs: short hard efforts with planned rest, against one timed grip hold",
-      "hook": "A dead hang is one hold until the grip fails. HIIT is a clock that starts the next hard effort after a planned rest.",
-      "query": "hiit vs dead hangs",
-      "evidence": "Search Console near-miss: hiit vs dead hangs, 30 impressions, position 8.9, currently ranking on hiit-methods-comparison, which never mentions a hang. Reddit scrape MISSING this week. Web search fallback treated dead hangs as a timed grip hold for strength and mobility, not as an interval session.",
-      "pain_quotes": [
-        "I hung until my grip went and called it intervals, and the clock never asked for a second hard effort",
-        "A 30-on 15-off timer did not match one long hold",
-        "I wanted to know whether the hang was the conditioning, or a separate timed drill"
-      ],
-      "category": "Comparisons",
-      "distinctFrom": "hiit-methods-comparison at 0.14 compares HIIT, Tabata, SIT and HIIS and never mentions a dead hang. hangboard-repeaters-timer is 7 seconds on and 3 off, six times, on a hangboard. This answers whether a dead hang, one timed grip hold, is HIIT, and which clock each one needs. The queued bench-press-vs-hiit is a barbell strength set, not a hang.",
-      "searchEvidence": "hiit vs dead hangs, 30 impressions, position 8.9",
-      "imagePrompt": "A person hanging from a pull-up bar in a garage gym, feet off the floor, chalk on the hands, a mat below, side light, no clocks or readable screens"
-    },
-    {
       "slug": "cross-fit-timer",
       "theme": "CrossFit timer: a Tabata preset is not enough once the week also has an EMOM and an AMRAP",
       "hook": "A clock that only knows 20 seconds on and 10 off cannot start a 12-minute AMRAP or a set every minute.",
